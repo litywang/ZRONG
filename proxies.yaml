@@ -1,53 +1,38 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[WEB]5-VM'
+- client-fingerprint: chrome
+  name: '[WEB]1-VL'
   network: ws
   port: 443
-  server: opc-jp.sharecentre.online
+  server: 8.6.112.0
   skip-cert-verify: true
-  sni: opc-jp.sharecentre.online
+  sni: 8.6.112.0
+  tls: true
+  type: vless
+  udp: true
+  uuid: 369686d3-3758-42e6-af32-36fcc2f425dc
+  ws-opts:
+    headers:
+      Host: worker3.laneje8316.workers.dev
+- alterId: 1
+  cipher: auto
+  name: '[WEB]62-VM'
+  network: ws
+  port: 443
+  server: ophelia.mom
+  skip-cert-verify: true
+  sni: ophelia.mom
   tls: true
   type: vmess
   udp: true
-  uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
     headers:
-      Host: opc-jp.sharecentre.online
-    path: /shirker
-- client-fingerprint: chrome
-  name: 🇹🇭1-VL
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  skip-cert-verify: true
-  type: vless
-  udp: true
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
-- name: '[WEB]39-HY2'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 31.58.118.183
-  skip-cert-verify: true
-  sni: dc1.evilnet.lat
-  type: hysteria2
-  udp: true
-- name: '[WEB]42-HY2'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: dc1.evilnet.lat
-  skip-cert-verify: true
-  sni: dc1.evilnet.lat
-  type: hysteria2
-  udp: true
+      Host: ophelia.mom
+    path: linkvws
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 929bd1552ca3
-  name: '[WEB]21-VL'
+  name: '[WEB]48-VL'
   network: grpc
   port: 443
   reality-opts:
@@ -61,66 +46,8 @@ proxies:
   type: vless
   udp: true
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-- grpc-opts:
-    grpc-service-name: 5b79e8a94241
-  name: '[WEB]79-VL'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  server: 109.66.98.46
-  servername: 15b171g.nl7.h1clayd.click
-  skip-cert-verify: false
-  sni: 15b171g.nl7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - client-fingerprint: chrome
-  name: '[WEB]19-VL'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: XBfCioniAKXgKYBUVnvBXu80AIaIa4SpAB3w8qeF7Gk
-    short-id: 1be1bd931c98c84a
-  server: bg3.univesalsrv.com
-  skip-cert-verify: true
-  sni: bg3.univesalsrv.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f35965a-9a9b-45fd-ba32-987296dfb6be
-- client-fingerprint: chrome
-  name: '[WEB]24-VL'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: k-vH6pkyAv26L1_dXKOFhp0Kesur9-FCUDoj-IIpVhc
-    short-id: 51f45d4fd58cc319
-  server: bg4.univesalsrv.com
-  skip-cert-verify: true
-  sni: bg4.univesalsrv.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f35965a-9a9b-45fd-ba32-987296dfb6be
-- client-fingerprint: chrome
-  name: '[WEB]54-VL'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
-  server: 196.196.149.4
-  skip-cert-verify: true
-  sni: ec5a2bg.es2.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-- client-fingerprint: chrome
-  name: '[WEB]76-VL'
+  name: '[WEB]42-VL'
   network: grpc
   port: 443
   reality-opts:
@@ -134,47 +61,105 @@ proxies:
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - client-fingerprint: chrome
-  name: '[WEB]84-VL'
+  name: '[WEB]46-VL'
   network: grpc
   port: 443
   reality-opts:
-    public-key: XlAgXmtfWd-q1ONGwuDdA4x7J3g_jHgqqPE1nK5f6D4
-    short-id: 12fc100d0217c44e
-  server: 13.141.37.75
+    public-key: TZVMqglhHzteJ6t34mtku75LKzXNq0CB6glKYMAH6zg
+    short-id: 8e07337954f9823f
+  server: 89.35.14.33
   skip-cert-verify: true
-  sni: 9d8461g.nl18.h1clayd.click
+  sni: md4.univesalsrv.com
   tls: true
   type: vless
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 2f35965a-9a9b-45fd-ba32-987296dfb6be
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇳🇱1-VL
+  name: '[WEB]60-VL'
+  network: grpc
   port: 443
   reality-opts:
-    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
-    short-id: 99b8d353e73e0b27
-  server: 155.94.135.176
+    public-key: XBfCioniAKXgKYBUVnvBXu80AIaIa4SpAB3w8qeF7Gk
+    short-id: 1be1bd931c98c84a
+  server: bg3.univesalsrv.com
   skip-cert-verify: true
-  sni: www.blokker.nl
+  sni: bg3.univesalsrv.com
   tls: true
   type: vless
   udp: true
-  uuid: 08c66d85-3958-48f7-9292-b09585e21774
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇬🇧1-VL
+  uuid: 2f35965a-9a9b-45fd-ba32-987296dfb6be
+- client-fingerprint: firefox
+  name: '[WEB]10-VL'
   port: 443
   reality-opts:
-    public-key: VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo
-    short-id: 4a1fc9b79d8314d4
-  server: uk5c.0a0.uk
-  skip-cert-verify: true
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 5d0319t.nl7.h1clayd.click
+  servername: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  sni: 5d0319t.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: '[WEB]27-VL'
+  port: 443
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  server: 66.90.116.78
+  servername: www.apple.com
+  skip-cert-verify: false
   sni: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+- client-fingerprint: firefox
+  name: '[WEB]54-VL'
+  port: 443
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da
+  server: 79.182.72.116
+  servername: 4cbbbbt.nl28.hopnode.icu
+  skip-cert-verify: false
+  sni: 4cbbbbt.nl28.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]55-VL'
+  port: 443
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
+  server: 196.196.148.187
+  servername: 33999at.de22.hopnode.icu
+  skip-cert-verify: false
+  sni: 33999at.de22.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺1-VL
+  port: 443
+  reality-opts:
+    public-key: lHCkAu_DOVFtE-iL2JGrPt44QeTCFijXuRfuGaSni3Q
+    short-id: 9e4eced6e98ed4d4
+  server: yt.orpheous.ru
+  skip-cert-verify: true
+  sni: yt.orpheous.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d2bac5e-6ff9-45c9-844e-6bfc5a384a42
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇷🇺2-VL
@@ -190,353 +175,378 @@ proxies:
   udp: true
   uuid: 5d8cf280-e0f4-4539-b35c-7ff90659c0d0
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]2-VL'
-  port: 443
-  reality-opts:
-    public-key: KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo
-    short-id: 48900d5e744ad448
-  server: ultrafi2.scalenot.com
-  skip-cert-verify: true
-  sni: ultrafi2.scalenot.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a9326747-fcd9-466d-b451-9495457edfae
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: 🇷🇺3-VL
   port: 443
   reality-opts:
-    public-key: Oedjnl0q4B5pQLHepJ-oprEr6zV9B6YCPL2ehJwPUFA
-  server: ee.n3ton.com
+    public-key: 8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho
+    short-id: 2f49bccf11150ef2
+  server: 83.168.71.216
   skip-cert-verify: true
-  sni: cdn.bivud.ru
+  sni: ads.x5.ru
   tls: true
   type: vless
   udp: true
-  uuid: 7e64146c-89bc-4b18-a297-114749933f6c
+  uuid: a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺4-VL
+  name: 🇮🇷5-VL
   port: 443
   reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-  server: 161.97.160.224
+    public-key: gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ
+  server: leviko-de8619.shopingggg.ir
   skip-cert-verify: true
-  sni: passport.yandex.ru
+  sni: usw.org
   tls: true
   type: vless
   udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  uuid: 1faf34a0-4182-73c4-9db7-545d5ed49723
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: 🇷🇺5-VL
   port: 443
   reality-opts:
-    public-key: _KW3heutvbzbrT2m8YUKoyjj0LzRuZZRYRJ1eS3U2Tw
-    short-id: 1390632cb141834f
-  server: 144.31.215.114
+    public-key: 8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho
+    short-id: 2f49bccf11150ef2
+  server: tg.riotvpn.eu
   skip-cert-verify: true
-  sni: c12.qwyak.ru
+  sni: ads.x5.ru
   tls: true
   type: vless
   udp: true
-  uuid: 558b26f6-061b-4079-9b84-ca13b3e90ae3
+  uuid: a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a
+- client-fingerprint: chrome
+  name: '[WEB]6-VL'
+  port: 443
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  server: 71b840t.de40.hopnode.icu
+  skip-cert-verify: true
+  sni: 71b840t.de40.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]8-VL'
+  name: 🇮🇷9-VL
   port: 443
   reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-  server: 45.144.112.55
+    public-key: E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A
+    short-id: e254ee3a57dfab7d
+  server: nl.zweshop.ir
   skip-cert-verify: true
-  sni: yahoo.com
+  sni: play.google.com
   tls: true
   type: vless
   udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: chrome
-  name: '[WEB]10-VL'
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 85.117.240.159
-  skip-cert-verify: true
-  sni: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 6cfb3672-d519-4d7e-b38c-7043bc896fff
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]17-VL'
+  name: 🇮🇷13-VL
   port: 443
   reality-opts:
-    public-key: -O8QFkqeMAc6TzQp6eY1s38my_8jhBd7HDHxNki6QlY
-  server: 178.128.112.70
+    public-key: 1lMHY_oEqthg10oDrHSq9gSwYdqqNb6ZQc9JEewyzVk
+    short-id: bc7c4660adb53714
+  server: de.lesss.ir
   skip-cert-verify: true
-  sni: www.amazon.com
+  sni: play.google.com
   tls: true
   type: vless
   udp: true
-  uuid: 9206ae06-88ee-49b1-a558-531ade80fcaa
+  uuid: f23fb93e-7668-49f4-935e-dc18b9e18f8e
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]18-VL'
+  name: '[WEB]15-VL'
   port: 443
   reality-opts:
-    public-key: KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw
-    short-id: c1f4f0440051d708
-  server: 13.143.184.179
+    public-key: JeaMU58AmMJ2JqJ-QGotRFua9DYxxveqw7I_XMWCu34
+    short-id: 2da3ecc3ad9a323b
+  server: 139.59.191.88
   skip-cert-verify: true
-  sni: assets-sh-8.worlds-aii-agents.com
+  sni: www.stanford.edu
   tls: true
   type: vless
   udp: true
-  uuid: 08af031d-a1a8-4e1c-be3b-f99c89d428b3
-- client-fingerprint: chrome
-  name: '[WEB]25-VL'
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 48.103.230.79
-  skip-cert-verify: true
-  sni: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- client-fingerprint: chrome
-  name: '[WEB]28-VL'
-  port: 443
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  server: 212.2.39.52
-  skip-cert-verify: true
-  sni: 8d3887t.nl25.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: a6c5f4c7-073f-416b-b5e3-4a86ec2d9f22
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]29-VL'
+  name: '[WEB]23-VL'
   port: 443
   reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-  server: 212.2.36.103
+    public-key: Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28
+    short-id: 52c723e0fad49689
+  server: 152.70.58.201
   skip-cert-verify: true
-  sni: aa4de5t.se-p1.hopnode.icu
+  sni: www.nvidia.com
   tls: true
   type: vless
   udp: true
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  uuid: 8892e34a-339b-4526-b88d-cf68c516231c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[WEB]30-VL'
   port: 443
   reality-opts:
-    public-key: H5CXI4RvEWW0TFPvFrnF1iX-05Y57ZYMMngjmkMfv24
-    short-id: 711ad7f475c35e5e
-  server: cloud.figmafound.org
+    public-key: ZnlCl_Jc2dV5-KK_ymmMcEDoe5lPyZ-5z_LGMRoiNTU
+    short-id: b87063a35aaa942e
+  server: 51.255.71.16
   skip-cert-verify: true
-  sni: cloud.figmafound.org
+  sni: www.booking.com
   tls: true
   type: vless
   udp: true
-  uuid: 71b91642-93ed-4923-8cab-877e19bfc2d6
-- client-fingerprint: chrome
-  name: '[WEB]33-VL'
-  port: 443
-  reality-opts:
-    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-    short-id: 0b33dbeefa773325
-  server: 82.24.145.46
-  skip-cert-verify: true
-  sni: e842det.lv1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+  uuid: 43488128-319e-f480-64ea-0acdc712e2a8
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]34-VL'
+  name: '[WEB]32-VL'
   port: 443
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  server: 79.182.72.146
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  server: 178.254.168.56
   skip-cert-verify: true
-  sni: 6eceedt.tr2.safetunn.shop
+  sni: brointelengence.com
   tls: true
   type: vless
   udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[WEB]44-VL'
   port: 443
   reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  server: nl4.nfnpx.online
+    public-key: rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs
+    short-id: 4fa44664f6a566d3
+  server: gesmankos.sadiepinki.com
   skip-cert-verify: true
-  sni: nl4.nfnpx.online
+  sni: gesmankos.sadiepinki.com
   tls: true
   type: vless
   udp: true
-  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
+  uuid: c5694dc5-39fd-4a92-8430-3837baa522a3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]47-VL'
+  name: '[WEB]50-VL'
   port: 443
   reality-opts:
-    public-key: Ords51JNoMCICcXCPQZB1jFomc6F_NJOGaWlzwOQdSQ
-    short-id: e01dac1e58b01023
-  server: 185.115.163.252
+    public-key: nwx6T8kh95ooU72LBbBE70wu5u99ZJ7_aA4tLPkrOFw
+    short-id: 4d22dda1f98fd072
+  server: 136.148.86.170
   skip-cert-verify: true
-  sni: wavecove.net
+  sni: nl2b.manulconnect.org
   tls: true
   type: vless
   udp: true
-  uuid: 32c2f01f-72ee-4a76-a341-1d7f35216ba8
-- client-fingerprint: chrome
-  name: '[WEB]68-VL'
-  port: 443
-  reality-opts:
-    public-key: BvR2i3CJEL9QwNAWKqkkHY3rnqJdOFLyKw5DZ9sA2C8
-    short-id: 812609fa663c57fb
-  server: 213.130.137.40
-  skip-cert-verify: true
-  sni: panel.freesavesafe.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b5ca5ab3-8cbc-4ac3-89da-9cd360589ecb
+  uuid: 5cbc49cc-b18a-414c-8491-5aed339a0223
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]87-VL'
+  name: '[WEB]53-VL'
   port: 443
   reality-opts:
-    public-key: lews1n_fypGexd_dMofEO4Vy1ULsFeVIFa90MMY3pm4
-    short-id: 3992cc7fb9fcbe58
-  server: 129.101.98.60
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+  server: tarakan.belka.tv
   skip-cert-verify: true
-  sni: ru7e2bab87cc39.eu-cdn539.com
+  sni: tarakan.belka.tv
   tls: true
   type: vless
   udp: true
-  uuid: e75ad2eb-6c1f-45ce-8023-f5f10875df66
+  uuid: ebc5fb17-d57c-40b0-8512-026328de3b94
+- client-fingerprint: chrome
+  name: '[WEB]58-VL'
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+  server: 185.223.57.113
+  skip-cert-verify: true
+  sni: db66aft.ch1.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]90-VL'
+  name: '[WEB]89-VL'
   port: 443
   reality-opts:
-    public-key: sh1Y8SZ3DlOjWzho6BarJ8xTfBeSTSZnyrlYdl6APFk
-    short-id: 3f0f2f4e
-  server: hhhhh.apruxdomain.lol
+    public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
+    short-id: 14cb261561314187
+  server: lve.chick-chirik.com
   skip-cert-verify: true
-  sni: hhhhh.apruxdomain.lol
+  sni: lv-forward-test.chick-chirik.com
   tls: true
   type: vless
   udp: true
-  uuid: c4512a04-c2db-4996-bcb5-9fab168c348a
+  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
+- client-fingerprint: chrome
+  name: '[WEB]94-VL'
+  port: 443
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  server: 55661dt.nl15.fenwould.pics
+  skip-cert-verify: true
+  sni: 55661dt.nl15.fenwould.pics
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]92-VL'
-  port: 443
+  name: 🇮🇷3-VL
+  port: 8443
   reality-opts:
-    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
-    short-id: e632bdae512b4ccc
-  server: 138.124.250.114
+    public-key: JtA0d5K6Jnmg35oWP9SDOsc1ceuqaxOsNg33fiPHJQs
+  server: 6.bmi.ir.asopardaz.ir
   skip-cert-verify: true
-  sni: se01.oasisv.su
+  sni: hostgator.com
   tls: true
   type: vless
   udp: true
-  uuid: a33f8c9f-d24b-40db-845a-eef7dcd8ac8c
+  uuid: b223d6cf-6f94-4889-8bcf-263c15881006
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]95-VL'
-  port: 443
-  reality-opts:
-    public-key: ZqN10cSeXVbT4yUI6TG-GsZuccFu086eaeUzYD1ewFc
-    short-id: 90d0d4c1682fa8c2
-  server: gefast.truetunnel.xyz
-  skip-cert-verify: true
-  sni: gefast.truetunnel.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc1ad038-0df5-4bdc-b942-a8415570fbf9
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]98-VL'
-  port: 443
-  reality-opts:
-    public-key: jJL6_Mg1oY5gX6RRRBu_BgoW-pkDQnfajYVEQ3qg_m4
-    short-id: f61b0a5407ee1ccb
-  server: 45.145.15.34
-  skip-cert-verify: true
-  sni: nemicro504.gangtype.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-- client-fingerprint: chrome
-  name: 🇷🇺2-VL-1
+  name: '[WEB]5-VL'
   network: grpc
-  port: 34812
+  port: 9090
   reality-opts:
-    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-    short-id: 8643513c64b7f35e
-  server: 187.52.45.179
+    public-key: PjrfeECmiwCprZuCEwKnBMHR-DrMsJD3grImGepVpE0
+    short-id: 875f583f92dbd40e
+  server: cl.northbookway.shop
   skip-cert-verify: true
-  sni: cz2.jetstoreapp.ru
+  sni: play.google.com
   tls: true
   type: vless
   udp: true
-  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
+  uuid: 4e2246aa-e475-4522-bb64-b30078ae24d2
 - client-fingerprint: chrome
-  name: '[WEB]67-VL'
-  port: 2053
+  name: 🇮🇷6-VL
+  port: 8443
   reality-opts:
-    public-key: Ej2H5ucT7qKegYcT8wODdlxa-cLHr7F4hDVUHzAhcnc
-    short-id: 5b8a942318178e7b
-  server: 57.131.38.163
+    public-key: MYeG5kHdzNLE4aQzoO84NL_x0W2NC-voYGUTi1sO93s
+    short-id: 866620a6c222c04c
+  server: us2.devmixa.ir
   skip-cert-verify: true
-  sni: www.apple.com
+  sni: aparat.com
   tls: true
   type: vless
   udp: true
-  uuid: d4b08cd6-0903-411a-9dac-45dbdf5c9712
-- flow: xtls-rprx-vision
-  name: '[WEB]3-VL'
-  port: 52014
+  uuid: b9ec45d9-0e0e-41e7-9807-937eebe982fd
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇮🇷6-VL-1
+  port: 8443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.232
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
+    public-key: JtA0d5K6Jnmg35oWP9SDOsc1ceuqaxOsNg33fiPHJQs
+  server: 66.bmi.ir.asopardaz.ir
+  skip-cert-verify: true
+  sni: hostgator.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: aabfa4e8-c32b-4f41-b980-36819d9d8ed5
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[WEB]9-VL'
+  port: 8443
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+  server: durov.sky-vault.top
+  skip-cert-verify: true
+  sni: durov.sky-vault.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+- client-fingerprint: chrome
+  name: 🇮🇷16-VL
+  port: 8443
+  reality-opts:
+    public-key: nF3z4aJfhgxDF1_O4S912pY8jF-lKJwZ_U82j0Yt8Sw
+    short-id: 4d0e66a8
+  server: usa.rehan-iogsar.ir
+  skip-cert-verify: true
+  sni: USA.rehan-iogsar.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: eab90eed-4f0f-4160-baac-f9e64fbb5a35
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]34-VL'
+  port: 8443
+  reality-opts:
+    public-key: 1SCVqx_7s9OAUBQwBXNpLkHsUuCz88hbdYdXdVIp5GE
+    short-id: a294e6ef57920b32
+  server: 80.173.69.130
+  skip-cert-verify: true
+  sni: www.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 62deeb41-1e34-49e7-9b95-a06f31adce47
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]38-VL'
+  port: 8443
+  reality-opts:
+    public-key: PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA
+    short-id: 3a6b5256
+  server: 43.165.5.26
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 745ea82b-6b0b-4e43-9647-1e395cfe7b52
+- client-fingerprint: chrome
+  name: 🇮🇷8-VL
+  port: 8880
+  reality-opts:
+    public-key: nF3z4aJfhgxDF1_O4S912pY8jF-lKJwZ_U82j0Yt8Sw
+    short-id: 5af7be18adb1ab8e
+  server: uk-lb.rehan-iogsar.ir
+  skip-cert-verify: true
+  sni: ENG.rehan-iogsar.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: eab90eed-4f0f-4160-baac-f9e64fbb5a35
+- client-fingerprint: chrome
+  name: '[WEB]71-VL'
+  port: 8080
+  reality-opts:
+    public-key: KHABFK7MKq5lTLc4fIx8VN0F5qkYtExdP-kpn_g_RV0
+    short-id: 5c2b610c2abc2e94
+  server: gpu.mehranpccomp.com
+  skip-cert-verify: true
+  sni: aparat.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 27adf238-8358-482a-b72f-b3139d497cf3
+- client-fingerprint: chrome
+  name: '[WEB]72-VL'
+  port: 8080
+  reality-opts:
+    public-key: KHABFK7MKq5lTLc4fIx8VN0F5qkYtExdP-kpn_g_RV0
+    short-id: 3c343e3610846327
+  server: fa.mehranpccomp.com
+  skip-cert-verify: true
+  sni: aparat.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 27adf238-8358-482a-b72f-b3139d497cf3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]4-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 172.111.38.129
+  server: 38.114.120.242
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -546,12 +556,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]15-VL'
+  name: '[WEB]6-VL-1'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 172.111.38.48
+  server: 185.176.206.7
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -561,22 +571,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]15-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 81.22.36.7
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]19-VL-1'
+  name: '[WEB]14-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -591,7 +586,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]20-VL'
+  name: '[WEB]16-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -604,14 +599,13 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]21-VL-1'
+- flow: xtls-rprx-vision
+  name: '[WEB]17-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 38.91.100.190
+  server: 178.93.91.7
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -621,12 +615,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]27-VL'
+  name: '[WEB]19-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 68.67.199.133
+  server: 151.247.44.16
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -636,52 +630,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]31-VL'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 216.122.186.43
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]33-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 68.67.199.43
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]34-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 169.197.141.183
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]43-VL'
+  name: '[WEB]21-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -696,7 +645,37 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]55-VL'
+  name: '[WEB]21-VL-1'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.85.245.7
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]22-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.114.88
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]32-VL-1'
   port: 46977
   reality-opts:
     public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
@@ -710,12 +689,12 @@ proxies:
   uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]58-VL'
+  name: '[WEB]35-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.201.25
+  server: 64.204.147.124
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -725,12 +704,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]59-VL'
+  name: '[WEB]38-VL-1'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.201.34
+  server: 172.111.38.48
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -740,12 +719,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]62-VL'
+  name: '[WEB]39-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.201.52
+  server: 172.111.38.129
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -755,12 +734,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]70-VL'
+  name: '[WEB]47-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 176.116.34.16
+  server: 169.197.141.183
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -770,12 +749,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]72-VL'
+  name: '[WEB]48-VL-1'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.61
+  server: 173.232.186.16
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -785,12 +764,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]73-VL'
+  name: '[WEB]49-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.133
+  server: 38.91.100.190
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -799,13 +778,73 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]52-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 31.56.102.16
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]56-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.16
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]57-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.43
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]69-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 81.22.36.7
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: '[WEB]75-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.124
+  server: 40.27.216.34
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -820,7 +859,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.34
+  server: 40.27.216.79
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -835,22 +874,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.7
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]80-VL'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.25
+  server: 207.210.125.34
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -860,27 +884,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]82-VL'
+  name: '[WEB]79-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.192.61
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]84-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.192.34
+  server: 176.116.32.7
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -890,195 +899,59 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]85-VL'
-  port: 52014
+  name: 🇷🇺1-VL-1
+  port: 10443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 172.252.128.43
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]86-VL'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 172.252.128.25
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]87-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 45.86.49.7
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]90-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 50.3.39.52
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]94-VL'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 185.164.175.97
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]97-VL'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 185.164.175.115
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺1-VL
-  port: 9098
-  reality-opts:
-    public-key: uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA
-    short-id: 34a4c32f
-  server: 130.193.35.57
+    public-key: R7JsqyhoOhCwb9tke0466sBIdpFcEU7jN6QgM3sw_ic
+    short-id: ab5108b3bcbb4d85
+  server: 194.59.40.85
   skip-cert-verify: true
-  sni: promelec.ru
+  sni: edge.bruhvpn.ru
   tls: true
   type: vless
   udp: true
-  uuid: 4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859
+  uuid: c69d7ecb-a6f6-4785-89a9-3198bf21f8ba
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]2-VL-1'
-  port: 52014
+  name: 🇮🇷1-VL
+  port: 5508
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.124
+    public-key: lQbgwNDYw6Zbjdim0JtXUarzb-3GSjDvtX6FJYZD9Qo
+    short-id: 65e2b88e9a71f2e9
+  server: zeus-2.yaghoote-sabz.ir
   skip-cert-verify: true
-  sni: cloudflare.com
+  sni: www.hetzner.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]12-VL'
-  port: 23545
+  name: 🇮🇷5-VL-1
+  port: 3000
   reality-opts:
-    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
-    short-id: 4c9499e6fc251e0c
-  server: 45.15.186.177
+    public-key: 8V62XfzNYJwXlqohC2kJ7LKOj-anP94cIFSroSA_SiU
+    short-id: 574c3f184f6035a3
+  server: iran2.iraniannimdown.ir
   skip-cert-verify: true
-  sni: fi-1.udpstream.shop
+  sni: aparat.com
   tls: true
   type: vless
   udp: true
-  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
+  uuid: 4bd61c35-e4e8-4972-910e-b150bfece628
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]16-VL'
-  port: 52014
+  name: 🇮🇷7-VL
+  port: 34562
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 216.106.176.180
+    public-key: XA38yaPccZcxcXuBha_PolFKj9vdbWtQKchyZQB2YFM
+  server: tr.parsclad.ir
   skip-cert-verify: true
-  sni: cloudflare.com
+  sni: api.semiconductor.samsung.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5cb7f8c7-e52d-474e-b6d6-441ef92eba17
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]20-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 38.91.101.177
-  skip-cert-verify: true
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]25-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 216.122.186.34
-  skip-cert-verify: true
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]40-VL'
-  port: 8444
-  reality-opts:
-    public-key: kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY
-    short-id: ae8011590fe847fa
-  server: 143.246.219.3
-  skip-cert-verify: true
-  sni: www.bt.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 240cb330-efc6-4d06-b5de-eb5fa8c7cc47
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]42-VL'
+  name: '[WEB]8-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -1091,82 +964,117 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]43-VL-1'
-  port: 20443
+  name: 🇮🇷8-VL-1
+  port: 2012
   reality-opts:
-    public-key: fJIuraYizktl0cy4eL5Ecw6BV3bOq0lwsn3JD903WVM
-    short-id: 0e95806fab22ba5e
-  server: 48.102.240.249
+    public-key: 2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE
+    short-id: 2d530eb0927d527d
+  server: star-tunn4.nuzqav.ir
   skip-cert-verify: true
-  sni: uk.rawivpn.com
+  sni: play.google.com
   tls: true
   type: vless
   udp: true
-  uuid: e8a2d53f-82e9-4f80-ba5b-9157e2e57184
+  uuid: 844cfb6c-032d-47df-a82a-70da35edf600
 - client-fingerprint: chrome
-  name: '[WEB]46-VL'
-  port: 32202
+  name: 🇮🇷9-VL-1
+  port: 30864
   reality-opts:
-    public-key: bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc
-    short-id: f57d8f26
-  server: 62.210.24.143
+    public-key: XpgQfqnjfAa1EWRakPjEnATjtdGqcTMVQpol3rUC_zY
+    short-id: dc98acf3942dce02
+  server: nl.vip.brelux.ir
   skip-cert-verify: true
-  sni: www.amazon.com
+  sni: play.google.com
   tls: true
   type: vless
   udp: true
-  uuid: 28148be2-61a7-4f36-8adb-030cc9f82bd0
+  uuid: b087c058-71dc-4645-86ef-1fee5cd9c524
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]48-VL'
-  port: 9443
+  name: 🇮🇷12-VL
+  port: 18139
   reality-opts:
-    public-key: V-cWjK_GZ0PTJ3wnUHgwey_dNWI6_QNXsC9CdmA0mVI
-    short-id: 408c85938839e89f
-  server: 201.58.189.223
+    public-key: vyPK3J9-0mxe6Qk_SH--oJHR3r7Zzqzl3K9aQoVOo30
+    short-id: 3dc509d2bae69071
+  server: gr2.devmixa.ir
   skip-cert-verify: true
-  sni: po2.hys.braidx.tech
+  sni: play.google.com
   tls: true
   type: vless
   udp: true
-  uuid: 28491261-b8df-4cb1-91eb-9844a66a9811
+  uuid: b9ec45d9-0e0e-41e7-9807-937eebe982fd
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]49-VL'
-  port: 20443
+  name: 🇮🇷15-VL
+  port: 12190
   reality-opts:
-    public-key: Kecnyfo5tp4bTxQbEPjHUHtAQTEXmkIV8xkxRgBS0lY
-    short-id: 43042ab688a5db44
-  server: 85.93.12.0
+    public-key: 33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM
+    short-id: 8101b9ba16eb77c7
+  server: grq3.sublinkplas.ir
   skip-cert-verify: true
-  sni: de2.meow1one.com
+  sni: delivery.mp.microsoft.com
   tls: true
   type: vless
   udp: true
-  uuid: bc0daeea-0ca5-4b28-91c7-361efb0c6de9
+  uuid: 008f3673-cb1f-4c52-9d05-e6c6b75e3b7e
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]62-VL-1'
-  port: 9543
+  name: 🇮🇷17-VL
+  port: 12435
   reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  server: 146.103.40.224
+    public-key: 2RaKSYaA14q_6GUzWgyXkmlFb8rBLQ-bz65Jd002PWg
+    short-id: eb02150f126df107
+  server: germany.brelux.ir
   skip-cert-verify: true
-  sni: storage.yandexcloud.net
+  sni: play.google.com
   tls: true
   type: vless
   udp: true
-  uuid: 920b3cd9-4f82-4669-bbd2-d4a28b9052c6
+  uuid: b087c058-71dc-4645-86ef-1fee5cd9c524
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]75-VL-1'
+  name: 🇮🇷18-VL
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.208.186.7
+  server: leviko-sk5890.shopingggg.ir
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: 🇮🇷20-VL
+  port: 1030
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+  server: p11real2.greewebservices.ir
+  skip-cert-verify: true
+  sni: play.googleapis.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
+- client-fingerprint: chrome
+  name: 🇮🇷21-VL
+  port: 1040
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+  server: p11real3.greewebservices.ir
+  skip-cert-verify: true
+  sni: play.googleapis.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇮🇷22-VL
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: leviko-ua6265.shopingggg.ir
   skip-cert-verify: true
   sni: cloudflare.com
   tls: true
@@ -1175,54 +1083,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]93-VL'
-  port: 8445
-  reality-opts:
-    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
-    short-id: e632bdae512b4ccc
-  server: 81.90.29.121
-  skip-cert-verify: true
-  sni: nl03.oasisv.su
-  tls: true
-  type: vless
-  udp: true
-  uuid: a5da7ea2-d145-4b69-a377-406565828f18
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]26-VL'
+  name: '[WEB]29-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 216.122.186.25
-  skip-cert-verify: true
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]28-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 68.67.199.160
-  skip-cert-verify: true
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]30-VL-1'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 68.67.199.70
+  server: 147.90.31.7
   skip-cert-verify: true
   sni: cloudflare.com
   tls: true
@@ -1231,13 +1097,68 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]71-VL'
+  name: '[WEB]39-VL-1'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 62.93.166.164
+  server: 91.146.124.16
   skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]49-VL-1'
+  port: 14443
+  reality-opts:
+    public-key: A7jp09RzW0qdxfqH-lZmibA6WZRseImQ8tqwuRix2B4
+    short-id: e2d87e9815c5a3cf
+  server: 139.100.213.138
+  skip-cert-verify: true
+  sni: 139.100.213.138
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fa24e05-b703-4c42-b521-b7bddbacd476
+- client-fingerprint: chrome
+  name: '[WEB]63-VL'
+  port: 30584
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+    short-id: 67ece882d65d0f1a
+  server: 45.38.143.210
+  skip-cert-verify: true
+  sni: m.vk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+- client-fingerprint: chrome
+  name: '[WEB]76-VL'
+  port: 24491
+  reality-opts:
+    public-key: rSwagWdAlSt5E-bgKuHkQRJjHNSDPN8LUfCs3W4zEDs
+    short-id: 6fdd178d020ac8a1
+  server: 185.53.143.115
+  skip-cert-verify: true
+  sni: www.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8a0f9977-65ae-470b-abce-91c803a7f4ca
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]101-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 68.67.199.214
+  servername: cloudflare.com
+  skip-cert-verify: false
   sni: cloudflare.com
   tls: true
   type: vless
@@ -1246,25 +1167,56 @@ proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[WEB]102-VL'
-  port: 443
-  reality-opts:
-    public-key: -_uRo1H7IXfjlYtLTWN63WbKfXXwKsA8WMol22nnRi0
-    short-id: 5394193559b3b1d8
-  server: 144.31.128.146
-  skip-cert-verify: true
-  sni: dub1.angelsleep9.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: df97ce68-477f-4484-94c7-79eccab7319d
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]102-VL-1'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.43
+  server: 68.67.199.70
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]103-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 68.67.199.124
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]104-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 68.67.199.115
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]105-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 68.67.199.250
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -1279,7 +1231,22 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.97
+  server: 68.67.199.43
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]107-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 68.67.199.196
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -1294,7 +1261,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 207.210.125.34
+  server: 68.67.199.133
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -1302,14 +1269,44 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]109-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 68.67.199.106
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]110-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 68.67.199.205
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[WEB]111-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.115
+  server: 216.122.186.43
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -1317,14 +1314,14 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]112-VL'
+  name: '[WEB]113-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.88
+  server: 173.232.182.97
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -1339,36 +1336,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.169
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]116-VL'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.52
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]117-VL'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   server: 173.232.182.79
   servername: cloudflare.com
   skip-cert-verify: false
@@ -1379,7 +1346,52 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[WEB]118-VL'
+  name: '[WEB]115-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.88
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]119-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.115
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]120-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.249.164.7
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]121-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -1394,12 +1406,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]123-VL'
+  name: '[WEB]122-VL'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.249.164.7
+  server: 173.232.182.52
   servername: cloudflare.com
   skip-cert-verify: false
   sni: cloudflare.com
@@ -1408,55 +1420,440 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
-  name: '[WEB]11-VL'
-  network: ws
-  port: 443
-  server: cfip.1323123.xyz
-  skip-cert-verify: true
-  sni: vps.181110.xyz
+  flow: xtls-rprx-vision
+  name: '[WEB]124-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.249.164.43
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: cf63446e-f6b7-4d34-b7ed-d8648eeed0f7
-  ws-opts:
-    headers:
-      Host: vps.181110.xyz
-    path: /cf63446e-vl
-- client-fingerprint: chrome
-  name: '[WEB]60-VL'
-  network: ws
-  port: 443
-  server: 146.70.233.51
-  skip-cert-verify: true
-  sni: tgproxy-0db41f.onrender.com
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]125-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.43
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: b4eaf2d7-eb7c-42da-860e-651f5213641d
-  ws-opts:
-    headers:
-      Host: tgproxy-0db41f.onrender.com
-    path: /ws/b4eaf2d7-eb7c-42da-860e-651f5213641d
-- client-fingerprint: chrome
-  name: '[WEB]81-VL'
-  network: ws
-  port: 443
-  server: 91.92.143.196
-  skip-cert-verify: true
-  sni: tgproxy-0db41f.onrender.com
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]126-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.169
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: b4eaf2d7-eb7c-42da-860e-651f5213641d
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]127-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.79
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]131-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 50.3.39.52
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]132-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.192.61
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[WEB]133-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.34
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]135-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.124
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]136-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.43
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]137-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.34
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]138-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.7
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]139-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.61
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]143-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.43
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]144-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.192.34
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]145-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.52
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]146-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.133
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]147-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.34
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]148-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.25
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[WEB]151-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.16
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]155-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.86.49.7
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: 🇮🇷1-VL-1
+  network: ws
+  port: 443
+  server: wwww.qarvian.ir
+  skip-cert-verify: true
+  sni: firefox.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 153900df-5824-4b55-98c4-418c5baea523
   ws-opts:
     headers:
-      Host: tgproxy-0db41f.onrender.com
-    path: /ws/b4eaf2d7-eb7c-42da-860e-651f5213641d
+      Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
 - client-fingerprint: chrome
-  name: '[WEB]57-VL'
+  name: 🇮🇷2-VL
+  network: ws
+  port: 443
+  server: c-1.mrcloudi.ir
+  skip-cert-verify: true
+  sni: jsv-p-de1.donick.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: c26fe2f0-5c69-000B-8a1a-bf116ceb9215
+  ws-opts:
+    path: /?ed=2560
+- client-fingerprint: chrome
+  name: '[WEB]22-VL-1'
+  network: ws
+  port: 443
+  server: 167.17.70.66
+  skip-cert-verify: true
+  sni: fr-free.fastestrelay.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  ws-opts:
+    path: /700gvl
+- client-fingerprint: chrome
+  name: '[WEB]25-VL'
+  network: ws
+  port: 443
+  server: 151.101.56.7
+  skip-cert-verify: true
+  sni: ssl.fastly.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e0454af2-6fe9-4983-a55d-05e1da202602
+  ws-opts:
+    headers:
+      Host: italyan.global.ssl.fastly.net.
+    path: /
+- client-fingerprint: chrome
+  name: '[WEB]31-VL'
+  network: ws
+  port: 443
+  server: 151.101.56.6
+  skip-cert-verify: true
+  sni: ssl.fastly.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cc3ec459-8d76-4066-ab4b-2614608f1afb
+  ws-opts:
+    headers:
+      Host: c12.com
+    path: /?TELEGRAM--KANAL--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray
+- client-fingerprint: chrome
+  name: '[WEB]45-VL'
+  network: ws
+  port: 443
+  server: 188.114.98.198
+  skip-cert-verify: true
+  sni: guduz-tmvr.fggf2026.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
+  ws-opts:
+    headers:
+      Host: guduz-tmvr.fggf2026.workers.dev
+    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
+- client-fingerprint: chrome
+  name: '[WEB]87-VL'
+  network: ws
+  port: 443
+  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  skip-cert-verify: true
+  sni: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
+  ws-opts:
+    headers:
+      Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+    path: /ffeb22b7540ede98
+- client-fingerprint: chrome
+  name: '[WEB]90-VL'
+  network: ws
+  port: 443
+  server: wallweb-f078.shipzo.tech
+  skip-cert-verify: true
+  sni: wallweb-f078.shipzo.tech
+  tls: true
+  type: vless
+  udp: true
+  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
+  ws-opts:
+    headers:
+      Host: wallweb-f078.shipzo.tech
+    path: /vless
+- client-fingerprint: chrome
+  name: '[WEB]95-VL'
+  network: ws
+  port: 443
+  server: 109.224.231.4
+  skip-cert-verify: true
+  sni: wallweb-c24d-3e0d-2uwfg2.cranl.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
+  ws-opts:
+    headers:
+      Host: wallweb-c24d-3e0d-2uwfg2.cranl.net
+    path: /vless
+- client-fingerprint: chrome
+  name: '[WEB]28-VL'
   network: ws
   port: 8443
-  server: 188.215.31.134
+  server: 31.57.109.126
   servername: alphefedo7865.pages.dev
   skip-cert-verify: false
   sni: alphefedo7865.pages.dev
@@ -1469,7 +1866,7 @@ proxies:
       Host: alphefedo7865.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '[WEB]77-VL-1'
+  name: '[WEB]36-VL'
   network: ws
   port: 8443
   server: 84.247.171.77
@@ -1485,7 +1882,72 @@ proxies:
       Host: alphefedo7865.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '[WEB]54-VL-1'
+  name: 🇮🇷4-VL
+  network: ws
+  port: 2096
+  server: ip.feywebsite.ir
+  skip-cert-verify: true
+  sni: 07e357aa7e747ca4.hOzHeEn.Ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: ad356e93-cc14-417d-9f4e-32376d03f5b7
+  ws-opts:
+    headers:
+      Host: greattehran.hozheen.ir
+    path: /ws
+- client-fingerprint: chrome
+  name: 🇮🇷12-VL-1
+  network: grpc
+  port: 443
+  server: www.zula.ir
+  skip-cert-verify: true
+  sni: V2ray-Napsternet-Irancell-Iran-Fair.Varzesh3-CDN.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58ea8326-65e1-4848-9ee6-cb6bc8753ba5
+- client-fingerprint: chrome
+  name: '[WEB]33-VL'
+  network: grpc
+  port: 443
+  server: 89.105.195.149
+  skip-cert-verify: true
+  sni: data.mediacorphub.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1653818d-532e-46be-b825-384107fb7c3a
+- client-fingerprint: chrome
+  name: '[WEB]34-VL-1'
+  network: ws
+  port: 2083
+  server: 104.16.7.70
+  skip-cert-verify: true
+  sni: site.check-looks.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+- client-fingerprint: chrome
+  name: '[WEB]35-VL-1'
+  network: ws
+  port: 2083
+  server: 188.114.99.137
+  skip-cert-verify: true
+  sni: site.check-looks.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+- client-fingerprint: chrome
+  name: '[WEB]36-VL-1'
   network: ws
   port: 2083
   server: 104.17.145.43
@@ -1500,21 +1962,7 @@ proxies:
       Host: site.check-looks.space
     path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
 - client-fingerprint: chrome
-  name: '[WEB]56-VL'
-  network: ws
-  port: 2083
-  server: 104.16.7.70
-  skip-cert-verify: true
-  sni: site.check-looks.space
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-- client-fingerprint: chrome
-  name: '[WEB]56-VL-1'
+  name: '[WEB]37-VL'
   network: grpc
   port: 443
   server: 179.254.166.6
@@ -1525,7 +1973,20 @@ proxies:
   udp: true
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
 - client-fingerprint: chrome
-  name: '[WEB]63-VL'
+  name: '[WEB]40-VL'
+  network: ws
+  port: 2083
+  server: 140.225.209.182
+  skip-cert-verify: true
+  sni: speedtestmark.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
+  ws-opts:
+    path: /vless-ws
+- client-fingerprint: chrome
+  name: '[WEB]42-VL-1'
   network: ws
   port: 2083
   server: 188.114.97.6
@@ -1539,88 +2000,171 @@ proxies:
     headers:
       Host: site.check-looks.space
 - client-fingerprint: chrome
-  name: '[WEB]64-VL'
+  flow: xtls-rprx-vision
+  name: 🇮🇷23-VL
   network: ws
-  port: 2083
-  server: 188.114.99.137
+  port: 8080
+  server: dash.lunetcloud.ir
   skip-cert-verify: true
-  sni: site.check-looks.space
+  sni: dash.lunetcloud.ir
   tls: true
   type: vless
   udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  uuid: 57f944cb-8e5c-4eff-bbf3-9feef66a8e29
   ws-opts:
     headers:
-      Host: site.check-looks.space
+      Host: dash.lunetcloud.ir
+    path: /
 - client-fingerprint: chrome
-  name: '[WEB]96-VL'
+  name: '[WEB]6-VL-2'
   network: ws
-  port: 8443
-  server: 74m6p37e.easyiran.org
-  skip-cert-verify: true
-  sni: 74m6p37e.easyiran.org
+  port: 26418
+  server: 154.31.112.237
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  skip-cert-verify: false
+  sni: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
   tls: true
   type: vless
   udp: true
-  uuid: 849b0eac-dbdb-42a5-9812-d6e8f8e142f7
+  uuid: 3bc49f62-2cc0-4d2c-90ef-1460b7ca6a01
   ws-opts:
     headers:
-      Host: 74m6p37e.easyiran.org
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[WEB]16-VL-1'
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+    path: /@Marisa_kristi
+- client-fingerprint: chrome
+  name: 🇬🇧1-VL
   port: 443
-  server: 109.66.98.59
+  server: 196.240.4.31
   skip-cert-verify: true
-  sni: e9cc2et.se-p1.hopnode.icu
+  sni: 08a64dd6.ferrin.uk
   tls: true
   type: vless
   udp: true
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
-- client-fingerprint: firefox
-  name: '[WEB]20-VL-2'
-  port: 443
-  server: 79.182.72.116
-  skip-cert-verify: true
-  sni: 4cbbbbt.nl28.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-- client-fingerprint: firefox
-  name: '[WEB]70-VL-1'
-  port: 443
-  server: 13.141.51.162
-  skip-cert-verify: true
-  sni: 55661dt.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 08a64dd6-44ed-4b95-ab1f-bce3618b7730
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]6-VL'
+  name: 🇩🇪1-VL
   port: 443
-  server: 83.168.122.242
+  server: static.29.149.13.49.clients.your-server.de
   skip-cert-verify: true
-  sni: pine-cabinet-l26.river-fishing.org
+  sni: static.60.196.78.5.clients.your-server.de
   tls: true
   type: vless
   udp: true
-  uuid: 3328f319-dc53-4d89-99b7-fa3168382aad
+  uuid: 7622bb86-4fba-41a6-82d5-7203fc838186
 - client-fingerprint: chrome
-  name: '[WEB]11-VL-1'
+  name: '[WEB]2-VL'
   port: 443
-  server: 146.75.57.238
+  server: bb.1x7.ccwu.cc
   skip-cert-verify: true
-  sni: cdn.akamai.steamstatic.com
+  sni: bb.1x7.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: b59d913d-e686-4e89-b37b-00b56de6f7ba
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+- client-fingerprint: chrome
+  name: 🇬🇧2-VL
+  port: 443
+  server: 196.240.5.25
+  skip-cert-verify: true
+  sni: 96c7d0b7.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
+  name: 🇮🇷3-VL-1
+  port: 443
+  server: uk-tunned.nexavps.ir
+  skip-cert-verify: true
+  sni: uk-tunned.nexavps.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47c5636b-1819-4517-9814-484b7a01352d
+- client-fingerprint: chrome
+  name: 🇮🇷4-VL-1
+  network: ws
+  port: 5007
+  server: vip3.xorpel.ir
+  skip-cert-verify: true
+  sni: manh.restaurantcloud.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4260e2f0-a5f0-46b1-a9cb-03e64c5f7d84
+  ws-opts:
+    path: /?ed=2056
+- client-fingerprint: chrome
+  name: 🇮🇷7-VL-1
+  network: ws
+  port: 5020
+  server: vvip9.xorpel.ir
+  skip-cert-verify: true
+  sni: rate.luzqen.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4260e2f0-a5f0-46b1-a9cb-03e64c5f7d84
+  ws-opts:
+    path: /?ed=2056
+- client-fingerprint: chrome
+  name: 🇮🇷10-VL
+  network: ws
+  port: 5005
+  server: am-y.qevmar.ir
+  skip-cert-verify: true
+  sni: msq.celluno.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4260e2f0-a5f0-46b1-a9cb-03e64c5f7d84
+  ws-opts:
+    path: /?ed=2056
+- client-fingerprint: chrome
+  name: '[WEB]19-VL-1'
+  port: 443
+  server: 94.241.172.107
+  skip-cert-verify: true
+  sni: 94.241.172.107
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+- client-fingerprint: chrome
+  name: 🇮🇷19-VL
+  port: 443
+  server: ip1.avngshop.ir
+  skip-cert-verify: true
+  sni: decdn3.gymyoga.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66d4ea4d-e5dd-4c5f-aae3-ff6af5180656
+- client-fingerprint: chrome
   name: '[WEB]31-VL-1'
+  port: 443
+  server: onhit.shalanax.com
+  skip-cert-verify: true
+  sni: teams.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 59413788-5d3f-4860-8fbb-d411b82cb4eb
+- client-fingerprint: chrome
+  name: '[WEB]54-VL-1'
+  port: 443
+  server: 66.163.113.9
+  skip-cert-verify: true
+  sni: kuruish.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]57-VL-1'
   port: 443
   server: lt.google-service765.com
   skip-cert-verify: true
@@ -1631,38 +2175,17 @@ proxies:
   uuid: 7eea7347-c6dc-41e0-bf10-8dd0f750984e
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇬🇧2-VL
+  name: '[WEB]24-VL'
   port: 8443
-  server: 196.198.111.234
+  server: 165.231.104.220
   skip-cert-verify: true
-  sni: 6b128932-v4.cervantes.org.uk
+  sni: admin.adhara.gripe
   tls: true
   type: vless
   udp: true
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  uuid: ec4d4019-f8a4-4507-9f23-7abbdacfde6d
 - client-fingerprint: chrome
-  name: '[WEB]69-VL'
-  port: 8443
-  server: 162.19.244.198
-  skip-cert-verify: true
-  sni: usa.fortunate.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: b1671405-ffaa-4aed-811b-40855d3be66a
-- client-fingerprint: chrome
-  name: '[WEB]83-VL'
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  skip-cert-verify: true
-  sni: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  udp: true
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- client-fingerprint: chrome
-  name: '[WEB]6-TR'
+  name: '[WEB]4-TR'
   password: UX82473651
   port: 443
   server: 94.177.131.173
@@ -1672,101 +2195,245 @@ proxies:
   tls: true
   type: trojan
   udp: true
-- name: '[WEB]27-TR'
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  port: 443
-  server: 47.250.84.25
-  skip-cert-verify: true
-  sni: 47.250.84.25
-  tls: true
-  type: trojan
-  udp: true
 - client-fingerprint: chrome
-  name: '[WEB]37-TR'
-  password: humanity
+  name: '[WEB]28-TR'
+  password: UX82473651
   port: 443
-  server: www.multiplydose.com
-  skip-cert-verify: true
-  sni: www.multiplydose.com
+  server: logical-kodiak.otter826.click
+  servername: logical-kodiak.otter826.click
+  skip-cert-verify: false
+  sni: logical-kodiak.otter826.click
   tls: true
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: '[WEB]63-TR'
-  password: 8bS8vVC5CQ2GsckhMh8IT1jv
+- name: '[WEB]1-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
-  server: 193.124.46.65
+  server: 161.118.213.45
   skip-cert-verify: true
-  sni: 193.124.46.65
+  sni: hhcm.hhxaf.cc.cd
   tls: true
   type: trojan
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]1-VL'
-  port: 52014
-  server: 178.93.212.115
+- name: '[WEB]4-TR-1'
+  password: 4f2c305b-9a03-4493-b3e4-2dff2f1af8c9
+  port: 443
+  server: 103.168.56.77
   skip-cert-verify: true
-  sni: cloudflare.com
+  sni: 103.168.56.77
   tls: true
-  type: vless
+  type: trojan
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]82-VL-1'
-  port: 52014
-  server: 202.50.253.25
+- name: '[WEB]10-TR'
+  password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272
+  port: 443
+  server: 185.44.76.188
   skip-cert-verify: true
-  sni: cloudflare.com
+  sni: 185.44.76.188
   tls: true
-  type: vless
+  type: trojan
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: '[WEB]11-TR'
+  password: 02e653c9-7c93-46a9-999d-11834bd0c577
+  port: 443
+  server: 132.145.51.172
+  skip-cert-verify: true
+  sni: 132.145.51.172
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]16-TR'
+  password: 0f5e6d9a-49af-4bc0-b04b-503102382144
+  port: 443
+  server: 51.195.219.173
+  skip-cert-verify: true
+  sni: ukt1.sshocean.net
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]59-TR'
+  password: 63779501-4c22-4a03-83d3-9f611b227e7b
+  port: 443
+  server: cnamemc1.cdncisco4.co
+  skip-cert-verify: true
+  sni: c1mc.cdncisco4.co
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]64-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 172.237.13.221
+  skip-cert-verify: true
+  sni: hhcm.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]65-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 108.160.132.178
+  skip-cert-verify: true
+  sni: hhcm.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]67-TR'
+  password: ND91608427
+  port: 443
+  server: 18.179.31.199
+  skip-cert-verify: true
+  sni: 18.179.31.199
+  tls: true
+  type: trojan
+  udp: true
 - name: '[WEB]68-TR'
-  password: dHv013vydkcElOjBP24jhj
-  port: 8443
-  server: 107.174.218.92
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 124.156.208.160
   skip-cert-verify: true
-  sni: 107.174.218.92
+  sni: hhcm.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]70-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 96.126.130.217
+  skip-cert-verify: true
+  sni: tjsp.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]75-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 156.246.91.9
+  skip-cert-verify: true
+  sni: hhcm.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]79-TR'
+  password: 14bdba6dede262387ebdebaa706e1c90
+  port: 443
+  server: trs12.bolab.net
+  skip-cert-verify: true
+  sni: trs12.bolab.net
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]81-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 158.247.199.106
+  skip-cert-verify: true
+  sni: hhcm.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]82-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 118.218.10.159
+  skip-cert-verify: true
+  sni: tjsp.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]83-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 54.180.151.15
+  skip-cert-verify: true
+  sni: hhcm.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]86-TR'
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 216.236.38.234
+  skip-cert-verify: true
+  sni: hhcm.hhxaf.cc.cd
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]91-TR'
+  password: SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ
+  port: 443
+  server: 219.76.13.181
+  skip-cert-verify: true
+  sni: arbettp.freetrade.link
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]92-TR'
+  password: 5de2dfab-28e4-4773-b0d3-8d43da0d9ac3
+  port: 443
+  server: cnamemc.ciscocdn1.live
+  skip-cert-verify: true
+  sni: c3mc.ciscocdn1.live
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇮🇷2-VL-1
+  port: 8181
+  server: tun.pannexo.ir
+  skip-cert-verify: true
+  sni: tun2.pannexo.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 21d557b8-36cd-4e5b-983f-e94e933001a3
+- client-fingerprint: chrome
+  name: '[WEB]41-VL'
+  port: 28993
+  server: 48.102.140.2
+  skip-cert-verify: true
+  sni: leepanel.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92165fb6-300f-41a2-8a46-5317c9a12496
+- name: '[WEB]66-TR'
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  sni: www.microsoft.com
   tls: true
   type: trojan
   udp: true
 - alterId: 0
   cipher: auto
-  name: '[WEB]4-VM'
+  name: '[WEB]2-VM'
   network: ws
   port: 443
-  server: 54.72img.xyz
+  server: sgp.kapok.buzz
   skip-cert-verify: true
-  sni: 54.72img.xyz
+  sni: sgp.kapok.buzz
   tls: true
   type: vmess
   udp: true
-  uuid: 81d93f62-15a2-4994-adb9-0b5d906aac7e
+  uuid: c1bac6b8-934a-44e2-9cf2-ee0db1fc1c85
   ws-opts:
     headers:
-      Host: 54.72img.xyz
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[WEB]8-VM'
-  network: ws
-  port: 443
-  server: 146.59.70.146
+      Host: sgp.kapok.buzz
+    path: /4befdd8a6/
+- name: '[WEB]11-TR-1'
+  password: b640d791-ff83-4300-b509-c2a02f97f167
+  port: 80
+  server: uk1.trojanvh.xyz
   skip-cert-verify: true
-  sni: yichueng.org
+  sni: uk1.trojanvh.xyz
   tls: true
-  type: vmess
+  type: trojan
   udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: yichueng.org
-    path: linkvws
 - alterId: 0
   cipher: auto
-  name: '[WEB]10-VM'
+  name: '[WEB]45-VM'
   network: ws
   port: 443
   server: 34.72img.xyz
@@ -1782,39 +2449,23 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[WEB]12-VM'
+  name: '[WEB]46-VM'
   network: ws
   port: 443
-  server: 36.72img.xyz
+  server: 169.197.141.159
   skip-cert-verify: true
-  sni: 36.72img.xyz
+  sni: avgobeat.org
   tls: true
   type: vmess
   udp: true
-  uuid: 81d93f62-15a2-4994-adb9-0b5d906aac7e
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: 36.72img.xyz
-    path: /
+      Host: avgobeat.org
+    path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '[WEB]13-VM'
-  network: ws
-  port: 443
-  server: cold-dawn-9246.fly.dev
-  skip-cert-verify: true
-  sni: cold-dawn-9246.fly.dev
-  tls: true
-  type: vmess
-  udp: true
-  uuid: ea4909ef-7ca6-4b46-bf2e-6c07896ef338
-  ws-opts:
-    headers:
-      Host: cold-dawn-9246.fly.dev
-    path: /ea4909ef-7ca6-4b46-bf2e-6c07896ef338-vm
-- alterId: 0
-  cipher: auto
-  name: '[WEB]14-VM'
+  name: '[WEB]47-VM'
   network: ws
   port: 443
   server: 38.72img.xyz
@@ -1830,173 +2481,132 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[WEB]14-VM-1'
+  name: '[WEB]56-VM'
   network: ws
   port: 443
-  server: 146.59.85.226
+  server: fkyyg.mmzhk.website
   skip-cert-verify: true
-  sni: pelang.org
+  sni: fkyyg.mmzhk.website
   tls: true
   type: vmess
   udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: df86d394-e937-4777-819d-f71389595696
   ws-opts:
     headers:
-      Host: pelang.org
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: '[WEB]24-VM'
-  network: ws
-  port: 443
-  server: www.gptcloudai.com
-  skip-cert-verify: true
-  sni: www.gptcloudai.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
-  ws-opts:
-    path: /truth
-- alterId: 0
-  cipher: auto
-  name: '[WEB]26-VM'
-  network: ws
-  port: 443
-  server: khvwycch.cymlr.xyz
-  skip-cert-verify: true
-  sni: khvwycch.cymlr.xyz
-  tls: true
-  type: vmess
-  udp: true
-  uuid: db39ef95-4245-418a-84c0-14c202f29bc6
-  ws-opts:
-    headers:
-      Host: khvwycch.cymlr.xyz
-    path: /videnset
-- alterId: 0
-  cipher: auto
-  name: '[WEB]57-VM'
-  network: ws
-  port: 443
-  server: 188.114.96.2
-  skip-cert-verify: true
-  sni: www.windowsmsidownloads.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
-  ws-opts:
-    headers:
-      Host: www.windowsmsidownloads.com
-    path: /truth
-- alterId: 64
-  cipher: auto
-  name: '[WEB]58-VM'
-  network: ws
-  port: 443
-  server: 37.120.142.250
-  skip-cert-verify: true
-  sni: www.82210771.xyz
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: www.82210771.xyz
-    path: /path/191019072927
+      Host: fkyyg.mmzhk.website
+    path: /
 - alterId: 0
   cipher: auto
   name: '[WEB]61-VM'
   network: ws
   port: 443
-  server: 57.129.59.200
+  server: aidrivercat.org
   skip-cert-verify: true
-  sni: serkat.org
+  sni: aidrivercat.org
   tls: true
   type: vmess
   udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
     headers:
-      Host: serkat.org
+      Host: aidrivercat.org
     path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[WEB]64-VM'
-  network: ws
-  port: 443
-  server: 57.129.24.130
-  skip-cert-verify: true
-  sni: serkat.org
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: serkat.org
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: '[WEB]65-VM'
-  network: ws
-  port: 443
-  server: 57.129.28.214
-  skip-cert-verify: true
-  sni: kampong.org
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: kampong.org
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: '[WEB]73-VM'
-  network: ws
-  port: 443
-  server: 57.129.25.23
-  skip-cert-verify: true
-  sni: yichueng.org
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: yichueng.org
-    path: linkvws
 - alterId: 0
   cipher: auto
   name: '[WEB]85-VM'
   network: ws
   port: 443
-  server: 199.247.23.31
+  server: 94.128.12.238
   skip-cert-verify: true
-  sni: 199.247.23.31
+  sni: sazgar.serveirc.com
   tls: true
   type: vmess
   udp: true
-  uuid: c13277ce-cda6-4d01-cedc-1e3605a0eb72
+  uuid: ecba5b33-f768-4d8a-b004-b29e8e5c676f
   ws-opts:
-    path: /12796?ed=2048
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]103-VL'
+    headers:
+      Host: sazgar.serveirc.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[WEB]88-VM'
+  network: ws
   port: 443
-  server: kejeci.hagrid-connected.com
+  server: 9.72img.xyz
   skip-cert-verify: true
-  sni: kejeci.hagrid-connected.com
+  sni: 9.72img.xyz
   tls: true
+  type: vmess
+  udp: true
+  uuid: 81d93f62-15a2-4994-adb9-0b5d906aac7e
+  ws-opts:
+    headers:
+      Host: 9.72img.xyz
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[WEB]93-VM'
+  network: ws
+  port: 443
+  server: uk.xlkjjs.top
+  skip-cert-verify: true
+  sni: uk.xlkjjs.top
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6ea22ab5-2923-3feb-827c-79e4b8cd3f38
+  ws-opts:
+    headers:
+      Host: uk.xlkjjs.top
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[WEB]26-VM'
+  network: ws
+  port: 2083
+  server: 51.15.19.206
+  skip-cert-verify: true
+  sni: 51.15.19.206
+  tls: true
+  type: vmess
+  udp: true
+  uuid: d8d8b6c0-2ec6-11ee-b836-205c6d5f5d78
+  ws-opts:
+    path: /V2RayyNGvpn
+- name: '[WEB]8-TR'
+  password: 85dd0cc3-fa1b-49be-9e38-a56e8d76ab4b
+  port: 20047
+  server: sclass-01.catcat321.com
+  servername: hk.catxstar.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]77-TR'
+  password: d050aca3-9df2-4461-90ec-92373c1d7636
+  port: 44184
+  server: v2jp.k1.ssnss.live
+  skip-cert-verify: true
+  sni: v2jp.k1.ssnss.live
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '[WEB]33-VL-1'
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  skip-cert-verify: true
   type: vless
   udp: true
-  uuid: 954f7311-ebff-411e-ac47-188ad1f7e3cb
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
 - client-fingerprint: chrome
-  name: '[WEB]1-VL-1'
+  name: '[WEB]37-VL-1'
   network: ws
   port: 8080
   server: 104.16.148.244
@@ -2009,20 +2619,19 @@ proxies:
       Host: free.nadun.store
     path: /
 - client-fingerprint: chrome
-  name: 🇹🇱1-VL
+  name: '[WEB]41-VL-1'
   network: ws
-  port: 2052
-  server: 104.18.109.147
+  port: 8080
+  server: 104.19.173.68
   skip-cert-verify: true
   type: vless
   udp: true
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  uuid: 2500e602-671c-4654-a602-c518b7282167
   ws-opts:
     headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
+      Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev
 - client-fingerprint: chrome
-  name: '[WEB]61-VL'
+  name: '[WEB]43-VL'
   network: ws
   port: 2052
   server: 172.67.118.45
@@ -2034,19 +2643,34 @@ proxies:
     headers:
       Host: eu02.123450908.xyz
     path: /rain1226
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[WEB]101-VL'
-  port: 52014
-  server: 178.83.114.88
+- client-fingerprint: chrome
+  name: '[WEB]3-VL'
+  network: ws
+  port: 14430
+  server: 13.140.56.100
   skip-cert-verify: true
-  sni: cloudflare.com
-  tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  ws-opts:
+    headers:
+      Host: 13.140.56.100
+    path: /vless
 - client-fingerprint: chrome
-  name: '[WEB]35-VL'
+  name: 🇮🇷14-VL
+  network: ws
+  port: 2032
+  server: turkey.nyanners.ir
+  skip-cert-verify: true
+  type: vless
+  udp: true
+  uuid: 555bd59a-07db-4f19-868a-6f514d06947f
+  ws-opts:
+    headers:
+      Host: turkey.nyanners.ir
+    path: /audio
+- client-fingerprint: chrome
+  name: '[WEB]18-VL'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -2057,34 +2681,29 @@ proxies:
   ws-opts:
     path: /
 - client-fingerprint: chrome
-  name: '[WEB]9-VL-1'
-  port: 443
-  server: 87.58.159.20
+  name: '[WEB]40-VL-1'
+  network: ws
+  port: 12403
+  server: 66.33.22.234
   skip-cert-verify: true
   type: vless
   udp: true
-  uuid: awlix_ir
+  uuid: aaf616f4-5401-471a-b9c9-d2709e8404c9
+  ws-opts:
+    path: /
 - client-fingerprint: chrome
-  name: '[WEB]52-VL'
-  port: 443
-  server: 194.238.79.149
+  name: '[WEB]27-VL-1'
+  port: 2083
+  server: 144.31.174.8
   skip-cert-verify: true
   type: vless
   udp: true
-  uuid: bb48557d-6406-4b2a-b371-86876221eee6
-- client-fingerprint: chrome
-  name: '[WEB]35-VL-1'
-  port: 443
-  server: 5.8.93.203
-  skip-cert-verify: true
-  type: vless
-  udp: true
-  uuid: dcd76488-b856-490f-8a0c-29a11dd0d522
+  uuid: b1704bbb-554d-49bc-94c0-79dc786cd817
 - alterId: 0
   cipher: auto
-  name: '[WEB]17-VM'
+  name: '[WEB]3-VM'
   port: 11371
-  server: 82.47.148.15
+  server: 87.82.61.114
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -2094,9 +2713,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]18-VM'
-  port: 1270
-  server: 82.47.148.8
+  name: '[WEB]5-VM'
+  port: 11371
+  server: 87.82.61.51
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -2106,78 +2725,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]19-VM'
-  port: 1270
-  server: 38.91.100.98
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]21-VM'
-  port: 1270
-  server: 82.47.148.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]23-VM'
-  port: 1270
-  server: 140.150.199.50
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]26-VM-1'
-  port: 1270
-  server: 82.47.148.35
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]27-VM'
-  port: 1270
-  server: 163.8.44.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]28-VM'
-  port: 1270
-  server: 82.47.148.26
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]29-VM'
+  name: '[WEB]7-VM'
   port: 11371
   server: 82.47.148.6
   servername: xmfhlpy.com
@@ -2189,20 +2737,105 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]31-VM'
+  name: '[WEB]7-VM-1'
+  port: 1270
+  server: 87.82.61.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]8-VM'
+  port: 1270
+  server: 82.47.148.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]9-VM'
+  port: 1270
+  server: 163.8.44.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]9-VM-1'
+  port: 1270
+  server: 87.82.61.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]10-VM'
+  port: 1270
+  server: 82.47.148.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]11-VM'
+  port: 11371
+  server: 82.47.148.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]12-VM'
+  port: 1270
+  server: 82.47.148.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]13-VM'
+  port: 1270
+  server: 82.47.148.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]15-VM'
   port: 11371
   server: 82.47.148.33
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]66-VM'
-  port: 11371
-  server: 76.9.109.33
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -2212,33 +2845,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]66-VM-1'
-  port: 11371
-  server: 84.75.165.6
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]71-VM'
-  port: 11371
-  server: 185.204.92.6
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]74-VM'
+  name: '[WEB]20-VM'
   port: 1270
-  server: 45.43.206.125
-  skip-cert-verify: true
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2246,7 +2857,43 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]74-VM-1'
+  name: '[WEB]20-VM-1'
+  port: 11371
+  server: 178.93.91.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]50-VM'
+  port: 11371
+  server: 31.56.102.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]51-VM'
+  port: 11371
+  server: 31.56.102.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]52-VM'
   port: 11371
   server: 202.50.253.33
   servername: xmfhlpy.com
@@ -2258,9 +2905,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]78-VM'
+  name: '[WEB]53-VM'
   port: 11371
-  server: 151.247.88.78
+  server: 31.56.102.33
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -2270,9 +2917,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]80-VM'
+  name: '[WEB]55-VM'
   port: 11371
-  server: 176.126.194.6
+  server: 40.27.216.6
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -2282,88 +2929,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]81-VM'
-  port: 1270
-  server: 158.173.4.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]83-VM'
-  port: 1270
-  server: 158.173.4.208
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]88-VM'
-  port: 1270
-  server: 176.126.194.26
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]91-VM'
-  port: 11371
-  server: 185.116.172.15
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]91-VM-1'
-  port: 11371
-  server: 202.50.253.132
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]92-VM'
-  port: 11371
-  server: 40.27.216.69
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]93-VM'
-  port: 1270
-  server: 40.27.216.26
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]97-VM'
+  name: '[WEB]58-VM'
   port: 1270
   server: 40.27.216.53
   servername: xmfhlpy.com
@@ -2375,10 +2941,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]1-VM'
+  name: '[WEB]59-VM'
   port: 1270
-  server: 172.111.130.8
-  skip-cert-verify: true
+  server: 178.93.212.224
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2386,21 +2953,47 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]4-VM-1'
+  name: '[WEB]60-VM'
+  port: 1270
+  server: 178.93.212.152
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]61-VM-1'
+  port: 1270
+  server: 178.93.212.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]62-VM-1'
   port: 11371
-  server: 136.176.200.6
-  skip-cert-verify: true
-  sni: 136.176.200.6
+  server: 178.93.212.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]13-VM-1'
+  name: '[WEB]63-VM'
   port: 11371
-  server: 168.222.66.15
-  skip-cert-verify: true
+  server: 178.93.212.150
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2408,65 +3001,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]17-VM-1'
-  port: 1270
-  server: 172.111.38.55
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]18-VM-1'
-  port: 1270
-  server: 142.202.48.98
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]22-VM'
-  port: 1270
-  server: 38.91.101.71
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]22-VM-1'
-  port: 1270
-  server: 168.222.66.17
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]29-VM-1'
-  port: 1270
-  server: 216.122.186.26
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]33-VM'
+  name: '[WEB]64-VM'
   port: 11371
-  server: 87.83.1.6
-  skip-cert-verify: true
+  server: 178.93.212.168
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2474,121 +3013,24 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]34-VM'
+  name: '[WEB]65-VM'
+  port: 1270
+  server: 178.93.212.170
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]66-VM'
   port: 11371
-  server: 151.247.44.6
-  skip-cert-verify: true
+  server: 178.93.212.105
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]36-VM'
-  port: 1270
-  server: 147.90.31.8
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]36-VM-1'
-  port: 1270
-  server: 169.197.141.231
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]39-VM'
-  port: 1270
-  server: 162.251.62.27
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]45-VM'
-  port: 1270
-  server: 158.173.142.208
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]45-VM-1'
-  port: 1270
-  server: 64.204.147.107
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]50-VM'
-  port: 11371
-  server: 178.208.178.6
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]51-VM'
-  port: 11371
-  server: 212.135.83.6
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]53-VM'
-  port: 1270
-  server: 149.34.243.244
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]55-VM'
-  port: 11371
-  server: 188.191.111.36
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]65-VM-1'
-  port: 1270
-  server: 188.208.51.8
-  skip-cert-verify: true
-  sni: 188.208.51.8
   tls: true
   type: vmess
   udp: true
@@ -2597,8 +3039,21 @@ proxies:
   cipher: auto
   name: '[WEB]67-VM'
   port: 11371
-  server: 185.215.133.15
-  skip-cert-verify: true
+  server: 178.93.212.231
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]68-VM'
+  port: 1270
+  server: 178.93.212.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2608,8 +3063,93 @@ proxies:
   cipher: auto
   name: '[WEB]69-VM'
   port: 11371
-  server: 76.9.109.69
-  skip-cert-verify: true
+  server: 178.93.212.159
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]70-VM'
+  port: 11371
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]71-VM'
+  port: 11371
+  server: 40.27.216.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]72-VM'
+  port: 1270
+  server: 178.93.212.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]73-VM'
+  port: 11371
+  server: 178.93.212.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]73-VM-1'
+  port: 11371
+  server: 185.164.175.151
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]74-VM'
+  port: 1270
+  server: 178.93.212.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]74-VM-1'
+  port: 11371
+  server: 185.164.175.60
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2619,8 +3159,9 @@ proxies:
   cipher: auto
   name: '[WEB]76-VM'
   port: 11371
-  server: 45.43.206.150
-  skip-cert-verify: true
+  server: 40.27.216.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2628,10 +3169,83 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]79-VM'
+  name: '[WEB]80-VM'
+  port: 11371
+  server: 178.93.212.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]80-VM-1'
+  port: 11371
+  server: 185.164.175.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]81-VM'
   port: 1270
-  server: 185.242.5.234
-  skip-cert-verify: true
+  server: 178.93.212.233
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]82-VM'
+  port: 11371
+  server: 178.93.212.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]83-VM'
+  port: 1270
+  server: 178.93.212.107
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]84-VM'
+  port: 11371
+  server: 178.93.212.222
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]85-VM-1'
+  port: 1270
+  server: 178.93.212.188
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2641,8 +3255,21 @@ proxies:
   cipher: auto
   name: '[WEB]86-VM'
   port: 11371
-  server: 178.95.224.6
-  skip-cert-verify: true
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]87-VM'
+  port: 11371
+  server: 178.93.212.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2651,130 +3278,10 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[WEB]88-VM-1'
-  port: 11371
-  server: 202.50.253.123
-  skip-cert-verify: true
-  sni: 202.50.253.123
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]94-VM'
   port: 1270
-  server: 40.27.216.17
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]96-VM'
-  port: 1270
-  server: 167.88.61.44
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]98-VM'
-  port: 1270
-  server: 157.254.251.17
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]99-VM'
-  port: 11371
-  server: 207.210.125.24
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]99-VM-1'
-  port: 11371
-  server: 185.164.175.42
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]100-VM'
-  port: 11371
-  server: 207.210.125.33
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]100-VM-1'
-  port: 1270
-  server: 81.22.36.8
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]5-VM-1'
-  port: 1270
-  server: 136.176.200.8
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]23-VM-1'
-  port: 11371
-  server: 82.47.142.6
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]32-VM'
-  port: 11371
-  server: 216.122.186.6
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]32-VM-1'
-  port: 1270
-  server: 62.93.166.148
-  skip-cert-verify: true
+  server: 178.93.212.143
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2783,9 +3290,70 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[WEB]89-VM'
+  port: 11371
+  server: 178.93.212.195
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]90-VM'
+  port: 11371
+  server: 178.93.212.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]91-VM'
+  port: 11371
+  server: 178.93.212.96
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]92-VM'
+  port: 11371
+  server: 178.93.212.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]93-VM-1'
   port: 1270
-  server: 50.3.39.17
-  skip-cert-verify: true
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]94-VM'
+  port: 11371
+  server: 178.93.212.177
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2795,15 +3363,76 @@ proxies:
   cipher: auto
   name: '[WEB]95-VM'
   port: 11371
-  server: 104.247.222.6
-  skip-cert-verify: true
+  server: 178.93.212.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]96-VM'
+  port: 1270
+  server: 178.93.212.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]97-VM'
+  port: 1270
+  server: 140.150.199.18
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]98-VM'
+  port: 1270
+  server: 140.150.199.50
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]99-VM'
+  port: 1270
+  server: 216.106.182.134
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]100-VM'
+  port: 1270
+  server: 66.185.30.186
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  name: '[WEB]47-VL-1'
+  name: '[WEB]30-VL-1'
   port: 2086
   server: 150.95.109.109
   skip-cert-verify: true
@@ -2811,39 +3440,60 @@ proxies:
   udp: true
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]5-VL'
-  port: 884
-  server: 5.83.134.143
+  name: '[WEB]51-VL'
+  port: 80
+  server: trx.koomeh.net
   skip-cert-verify: true
   type: vless
   udp: true
-  uuid: 5689463c-4137-4bab-9831-cb33b06aba3e
+  uuid: 5cdb2d1d-f01b-46a3-8f53-524750fa704e
 - client-fingerprint: chrome
-  name: '[WEB]41-VL'
-  port: 22223
-  server: 13.37.77.111
+  name: 🇮🇷11-VL
+  port: 1008
+  server: dubai.napsternetx.ir
   skip-cert-verify: true
   type: vless
   udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
+- client-fingerprint: chrome
+  name: 🇮🇷11-VL-1
+  port: 1017
+  server: hyz.napsternetx.ir
+  skip-cert-verify: true
+  type: vless
+  udp: true
+  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
+- client-fingerprint: chrome
+  name: 🇮🇷10-VL-1
+  port: 37291
+  server: fast.jexmuk.ir
+  skip-cert-verify: true
+  type: vless
+  udp: true
+  uuid: 6ba9547a-855b-4f37-932a-91b965ddb224
+- client-fingerprint: chrome
+  name: '[WEB]12-VL'
+  port: 4443
+  server: 57.129.131.200
+  skip-cert-verify: true
+  type: vless
+  udp: true
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - alterId: 0
   cipher: auto
-  name: '[WEB]7-VM'
+  name: '[WEB]1-VM'
   network: ws
   port: 443
-  server: 209.126.84.189
+  server: 173.249.199.27
   skip-cert-verify: true
   type: vmess
   udp: true
-  uuid: 2c981164-9b93-4bca-94ff-b78d3f8498d7
+  uuid: e5543efd-5400-3760-9bb6-02767728e888
   ws-opts:
-    headers:
-      Host: 209.126.84.189
-    path: /vmessws
+    path: /video
 - alterId: 0
   cipher: auto
-  name: 🇷🇺1-VM
+  name: 🇷🇺4-VM
   network: ws
   port: 80
   server: test2.flha.ru
@@ -2857,73 +3507,85 @@ proxies:
     path: /15f62abf-8cc9-4598-8d57-e4df7b499a84-vmess
 - alterId: 0
   cipher: auto
-  name: '[WEB]3-VM'
+  name: '[WEB]7-VM-2'
   network: ws
   port: 80
-  server: gg1.tanglu.xyz
+  server: 124.222.189.225
   skip-cert-verify: true
   type: vmess
   udp: true
-  uuid: 0db0a479-8993-4e5b-a002-629e9e0b40e5
+  uuid: a8c9ad5b-1f58-4234-b5fe-a895bee9a047
   ws-opts:
-    headers:
-      Host: o07.tgfaka.com
-    path: /api/v3/download.getFile
-- alterId: 0
-  cipher: auto
-  name: '[WEB]4-VM-2'
-  network: ws
-  port: 80
-  server: 94.130.184.57
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: c5e523e7-da73-40af-a4a9-c638720c30e1
-  ws-opts:
-    path: /graphql
-- alterId: 0
-  cipher: auto
-  name: '[WEB]6-VM'
-  network: ws
-  port: 80
-  server: twriyfjhhhh1.hfhfb.homes
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 2744bc46-8b19-40a5-9733-5bc819fa9553
-  ws-opts:
-    headers:
-      Host: app.dingtalk.com
-    path: /?ed
-- alterId: 0
-  cipher: auto
-  name: '[WEB]38-VM'
-  network: ws
-  port: 80
-  server: 147.135.112.248
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 973c2639-c9c2-484d-ae9b-3d68b2f30d9e
-  ws-opts:
-    headers:
-      Host: 147.135.112.248
     path: /
 - alterId: 0
   cipher: auto
-  name: '[WEB]59-VM'
+  name: '[WEB]13-VM-1'
   network: ws
   port: 80
-  server: 188.40.132.107
+  server: 57.128.164.21
   skip-cert-verify: true
   type: vmess
   udp: true
-  uuid: 4ddd24d6-d901-5e5f-9a7c-080015c2e246
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
   ws-opts:
-    path: /p3573l6m92h1ham3q23t
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
 - alterId: 0
   cipher: auto
-  name: '[WEB]60-VM'
+  name: '[WEB]14-VM'
+  network: ws
+  port: 80
+  server: 51.75.160.126
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: b739a204-ea0d-428b-bbf5-a632ec05edcf
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: '[WEB]17-VM'
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: kr02.a0a.xyz
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: '[WEB]18-VM'
+  network: ws
+  port: 80
+  server: 51.89.138.147
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 0f95cb36-4f7d-45be-b44d-d7a4f221ad49
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: '[WEB]43-VM'
+  network: ws
+  port: 80
+  server: 54.37.131.126
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  ws-opts:
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[WEB]44-VM'
   network: ws
   port: 80
   server: 104.16.0.1
@@ -2935,35 +3597,39 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws
-- alterId: 2
+- alterId: 0
   cipher: auto
-  name: '[WEB]72-VM'
+  name: '[WEB]78-VM'
   network: ws
   port: 80
-  server: 331tw.fans8.xyz
+  server: us80-3.sanfen001.pics
   skip-cert-verify: true
   type: vmess
   udp: true
-  uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
+  uuid: ed1e7cc5-e0cf-424a-8e28-70ca305f26d3
   ws-opts:
     headers:
-      Host: 331tw.fans8.xyz
-    path: /ray
-- name: '[WEB]41-HY2'
-  password: LT6U9Fzh3yQQNslcVrAcDtnz
-  port: 10000
-  server: 52.77.222.153
-  servername: sg-transit-1.nebulacloud.win
-  skip-cert-verify: false
-  sni: sg-transit-1.nebulacloud.win
-  type: hysteria2
-  udp: true
+      Host: us80-3.sanfen001.pics
+    path: /zh-cn/
 - alterId: 0
   cipher: auto
-  name: '[WEB]104-VM'
-  port: 11371
-  server: 173.232.182.168
+  name: '[WEB]84-VM-1'
+  network: ws
+  port: 80
+  server: 51.161.152.180
   skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 6174a585-9a14-4a30-81d4-076376325328
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: '[WEB]112-VM'
+  port: 1270
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -2971,7 +3637,43 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]110-VM'
+  name: '[WEB]116-VM'
+  port: 1270
+  server: 140.150.199.34
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]117-VM'
+  port: 1270
+  server: 173.232.182.143
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]118-VM'
+  port: 11371
+  server: 173.232.182.150
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]123-VM'
   port: 11371
   server: 173.232.182.96
   servername: xmfhlpy.com
@@ -2983,9 +3685,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]113-VM'
-  port: 1270
-  server: 66.185.30.186
+  name: '[WEB]128-VM'
+  port: 11371
+  server: 76.9.109.33
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -2995,9 +3697,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]115-VM'
+  name: '[WEB]129-VM'
   port: 11371
-  server: 173.232.182.123
+  server: 76.9.109.69
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -3007,9 +3709,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]125-VM'
-  port: 11371
-  server: 178.93.212.105
+  name: '[WEB]134-VM'
+  port: 1270
+  server: 158.173.4.8
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -3019,9 +3721,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]126-VM'
-  port: 11371
-  server: 178.93.212.96
+  name: '[WEB]140-VM'
+  port: 1270
+  server: 158.173.4.208
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -3031,21 +3733,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]101-VM'
-  port: 1270
-  server: 176.116.32.17
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]103-VM'
+  name: '[WEB]141-VM'
   port: 11371
-  server: 157.254.251.6
-  skip-cert-verify: true
+  server: 176.126.194.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -3053,10 +3745,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]104-VM-1'
+  name: '[WEB]142-VM'
   port: 11371
-  server: 81.22.36.6
-  skip-cert-verify: true
+  server: 176.126.194.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -3064,21 +3757,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]105-VM'
-  port: 1270
-  server: 173.232.182.143
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]107-VM'
+  name: '[WEB]149-VM'
   port: 11371
-  server: 173.232.182.150
-  skip-cert-verify: true
+  server: 176.126.194.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -3086,43 +3769,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]109-VM'
-  port: 1270
-  server: 173.232.182.161
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]119-VM'
-  port: 1270
-  server: 162.251.61.16
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]121-VM'
-  port: 1270
-  server: 92.113.194.8
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]122-VM'
+  name: '[WEB]150-VM'
   port: 11371
-  server: 92.113.194.15
-  skip-cert-verify: true
+  server: 176.126.194.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -3130,10 +3781,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]124-VM'
+  name: '[WEB]152-VM'
   port: 1270
-  server: 38.64.138.190
-  skip-cert-verify: true
+  server: 176.126.194.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -3141,21 +3793,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]127-VM'
+  name: '[WEB]153-VM'
   port: 1270
-  server: 173.208.207.210
-  skip-cert-verify: true
-  sni: 173.208.207.210
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[WEB]120-VM'
-  port: 1270
-  server: 38.128.66.249
-  skip-cert-verify: true
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   sni: xmfhlpy.com
   tls: true
   type: vmess
@@ -3163,16 +3805,33 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]7-VM-1'
-  port: 443
-  server: 94.130.25.155
+  name: '[WEB]154-VM'
+  port: 11371
+  server: 176.126.194.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]5-VM-1'
+  network: ws
+  port: 8081
+  server: 168.110.63.247
   skip-cert-verify: true
   type: vmess
   udp: true
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    headers:
+      Host: 168.110.63.247
+    path: /vless
 - alterId: 0
   cipher: auto
-  name: '[WEB]40-VM'
+  name: '[WEB]26-VM-1'
   network: ws
   port: 54327
   server: 8.222.172.146
@@ -3184,60 +3843,16 @@ proxies:
     headers:
       Host: 8.222.172.146
     path: /pages
-- alterId: 0
-  cipher: auto
-  name: '[WEB]49-VM'
-  network: ws
-  port: 35043
-  server: 156.245.232.239
+- client-fingerprint: chrome
+  name: '[WEB]130-VL'
+  port: 58
+  server: 129.146.138.113
   skip-cert-verify: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[WEB]11-VM'
-  network: ws
-  port: 8081
-  server: 168.110.63.247
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    path: /vless
-- alterId: 0
-  cipher: auto
-  name: '[WEB]89-VM-1'
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-- alterId: 0
-  cipher: auto
-  name: '[WEB]48-VM'
-  port: 18000
-  server: 149.88.23.202
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
 - cipher: aes-256-gcm
   name: '[WEB]2-SS'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.9
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[WEB]3-SS'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.18
@@ -3246,97 +3861,16 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '[WEB]7-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]8-SS'
-  password: '123456'
-  port: 5555
-  server: 47.74.17.125
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]9-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]10-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]12-SS'
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]13-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.16.102
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]14-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]15-SS'
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]16-SS'
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]22-SS'
-  password: '123456'
-  port: 5555
-  server: 8.209.245.25
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]23-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.151
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]24-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]25-SS'
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]30-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.189
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]32-SS'
+  name: '[WEB]3-SS'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.44.9
+  server: 136.176.200.9
+  skip-cert-verify: false
+  tls: false
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '[WEB]37-SS'
+  name: '[WEB]23-SS'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 155.117.215.9
@@ -3345,43 +3879,25 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '[WEB]38-SS'
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]44-SS'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]46-SS'
+  name: '[WEB]24-SS'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.209
+  skip-cert-verify: false
+  tls: false
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '[WEB]50-SS'
+  name: '[WEB]25-SS'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.106.74
+  server: 158.173.142.9
+  skip-cert-verify: false
+  tls: false
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '[WEB]51-SS'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]52-SS'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 152.233.3.33
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]53-SS'
+  name: '[WEB]29-SS'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 171.244.3.121
@@ -3393,566 +3909,622 @@ proxy-groups:
 - interval: 300
   name: '[START] Auto'
   proxies:
-  - '[WEB]5-VM'
-  - 🇹🇭1-VL
-  - '[WEB]39-HY2'
-  - '[WEB]42-HY2'
-  - '[WEB]21-VL'
-  - '[WEB]79-VL'
-  - '[WEB]19-VL'
-  - '[WEB]24-VL'
-  - '[WEB]54-VL'
-  - '[WEB]76-VL'
-  - '[WEB]84-VL'
-  - 🇳🇱1-VL
-  - 🇬🇧1-VL
-  - 🇷🇺2-VL
-  - '[WEB]2-VL'
-  - 🇷🇺3-VL
-  - 🇷🇺4-VL
-  - 🇷🇺5-VL
-  - '[WEB]8-VL'
+  - '[WEB]1-VL'
+  - '[WEB]62-VM'
+  - '[WEB]48-VL'
+  - '[WEB]42-VL'
+  - '[WEB]46-VL'
+  - '[WEB]60-VL'
   - '[WEB]10-VL'
-  - '[WEB]17-VL'
-  - '[WEB]18-VL'
-  - '[WEB]25-VL'
-  - '[WEB]28-VL'
-  - '[WEB]29-VL'
-  - '[WEB]30-VL'
-  - '[WEB]33-VL'
-  - '[WEB]34-VL'
-  - '[WEB]44-VL'
-  - '[WEB]47-VL'
-  - '[WEB]68-VL'
-  - '[WEB]87-VL'
-  - '[WEB]90-VL'
-  - '[WEB]92-VL'
-  - '[WEB]95-VL'
-  - '[WEB]98-VL'
-  - 🇷🇺2-VL-1
-  - '[WEB]67-VL'
-  - '[WEB]3-VL'
-  - '[WEB]9-VL'
-  - '[WEB]15-VL'
-  - '[WEB]15-VL-1'
-  - '[WEB]19-VL-1'
-  - '[WEB]20-VL'
-  - '[WEB]21-VL-1'
   - '[WEB]27-VL'
-  - '[WEB]31-VL'
-  - '[WEB]33-VL-1'
-  - '[WEB]34-VL-1'
-  - '[WEB]43-VL'
+  - '[WEB]54-VL'
   - '[WEB]55-VL'
+  - 🇷🇺1-VL
+  - 🇷🇺2-VL
+  - 🇷🇺3-VL
+  - 🇮🇷5-VL
+  - 🇷🇺5-VL
+  - '[WEB]6-VL'
+  - 🇮🇷9-VL
+  - 🇮🇷13-VL
+  - '[WEB]15-VL'
+  - '[WEB]23-VL'
+  - '[WEB]30-VL'
+  - '[WEB]32-VL'
+  - '[WEB]44-VL'
+  - '[WEB]50-VL'
+  - '[WEB]53-VL'
   - '[WEB]58-VL'
-  - '[WEB]59-VL'
-  - '[WEB]62-VL'
-  - '[WEB]70-VL'
+  - '[WEB]89-VL'
+  - '[WEB]94-VL'
+  - 🇮🇷3-VL
+  - '[WEB]5-VL'
+  - 🇮🇷6-VL
+  - 🇮🇷6-VL-1
+  - '[WEB]9-VL'
+  - 🇮🇷16-VL
+  - '[WEB]34-VL'
+  - '[WEB]38-VL'
+  - 🇮🇷8-VL
+  - '[WEB]71-VL'
   - '[WEB]72-VL'
-  - '[WEB]73-VL'
+  - '[WEB]4-VL'
+  - '[WEB]6-VL-1'
+  - '[WEB]14-VL'
+  - '[WEB]16-VL'
+  - '[WEB]17-VL'
+  - '[WEB]19-VL'
+  - '[WEB]21-VL'
+  - '[WEB]21-VL-1'
+  - '[WEB]22-VL'
+  - '[WEB]32-VL-1'
+  - '[WEB]35-VL'
+  - '[WEB]38-VL-1'
+  - '[WEB]39-VL'
+  - '[WEB]47-VL'
+  - '[WEB]48-VL-1'
+  - '[WEB]49-VL'
+  - '[WEB]52-VL'
+  - '[WEB]56-VL'
+  - '[WEB]57-VL'
+  - '[WEB]69-VL'
   - '[WEB]75-VL'
   - '[WEB]77-VL'
   - '[WEB]78-VL'
-  - '[WEB]80-VL'
-  - '[WEB]82-VL'
-  - '[WEB]84-VL-1'
-  - '[WEB]85-VL'
-  - '[WEB]86-VL'
-  - '[WEB]87-VL-1'
-  - '[WEB]90-VL-1'
-  - '[WEB]94-VL'
-  - '[WEB]97-VL'
-  - 🇷🇺1-VL
-  - '[WEB]2-VL-1'
-  - '[WEB]12-VL'
-  - '[WEB]16-VL'
-  - '[WEB]20-VL-1'
-  - '[WEB]25-VL-1'
-  - '[WEB]40-VL'
-  - '[WEB]42-VL'
-  - '[WEB]43-VL-1'
-  - '[WEB]46-VL'
-  - '[WEB]48-VL'
-  - '[WEB]49-VL'
-  - '[WEB]62-VL-1'
-  - '[WEB]75-VL-1'
-  - '[WEB]93-VL'
-  - '[WEB]26-VL'
-  - '[WEB]28-VL-1'
-  - '[WEB]30-VL-1'
-  - '[WEB]71-VL'
-  - '[WEB]102-VL'
-  - '[WEB]102-VL-1'
-  - '[WEB]106-VL'
-  - '[WEB]108-VL'
-  - '[WEB]111-VL'
-  - '[WEB]112-VL'
-  - '[WEB]114-VL'
-  - '[WEB]116-VL'
-  - '[WEB]117-VL'
-  - '[WEB]118-VL'
-  - '[WEB]123-VL'
-  - '[WEB]11-VL'
-  - '[WEB]60-VL'
-  - '[WEB]81-VL'
-  - '[WEB]57-VL'
-  - '[WEB]77-VL-1'
-  - '[WEB]54-VL-1'
-  - '[WEB]56-VL'
-  - '[WEB]56-VL-1'
+  - '[WEB]79-VL'
+  - 🇷🇺1-VL-1
+  - 🇮🇷1-VL
+  - 🇮🇷5-VL-1
+  - 🇮🇷7-VL
+  - '[WEB]8-VL'
+  - 🇮🇷8-VL-1
+  - 🇮🇷9-VL-1
+  - 🇮🇷12-VL
+  - 🇮🇷15-VL
+  - 🇮🇷17-VL
+  - 🇮🇷18-VL
+  - 🇮🇷20-VL
+  - 🇮🇷21-VL
+  - 🇮🇷22-VL
+  - '[WEB]29-VL'
+  - '[WEB]39-VL-1'
+  - '[WEB]49-VL-1'
   - '[WEB]63-VL'
-  - '[WEB]64-VL'
-  - '[WEB]96-VL'
-  - '[WEB]16-VL-1'
-  - '[WEB]20-VL-2'
-  - '[WEB]70-VL-1'
-  - '[WEB]6-VL'
-  - '[WEB]11-VL-1'
-  - '[WEB]31-VL-1'
+  - '[WEB]76-VL'
+  - '[WEB]101-VL'
+  - '[WEB]102-VL'
+  - '[WEB]103-VL'
+  - '[WEB]104-VL'
+  - '[WEB]105-VL'
+  - '[WEB]106-VL'
+  - '[WEB]107-VL'
+  - '[WEB]108-VL'
+  - '[WEB]109-VL'
+  - '[WEB]110-VL'
+  - '[WEB]111-VL'
+  - '[WEB]113-VL'
+  - '[WEB]114-VL'
+  - '[WEB]115-VL'
+  - '[WEB]119-VL'
+  - '[WEB]120-VL'
+  - '[WEB]121-VL'
+  - '[WEB]122-VL'
+  - '[WEB]124-VL'
+  - '[WEB]125-VL'
+  - '[WEB]126-VL'
+  - '[WEB]127-VL'
+  - '[WEB]131-VL'
+  - '[WEB]132-VL'
+  - '[WEB]133-VL'
+  - '[WEB]135-VL'
+  - '[WEB]136-VL'
+  - '[WEB]137-VL'
+  - '[WEB]138-VL'
+  - '[WEB]139-VL'
+  - '[WEB]143-VL'
+  - '[WEB]144-VL'
+  - '[WEB]145-VL'
+  - '[WEB]146-VL'
+  - '[WEB]147-VL'
+  - '[WEB]148-VL'
+  - '[WEB]151-VL'
+  - '[WEB]155-VL'
+  - 🇮🇷1-VL-1
+  - 🇮🇷2-VL
+  - '[WEB]22-VL-1'
+  - '[WEB]25-VL'
+  - '[WEB]31-VL'
+  - '[WEB]45-VL'
+  - '[WEB]87-VL'
+  - '[WEB]90-VL'
+  - '[WEB]95-VL'
+  - '[WEB]28-VL'
+  - '[WEB]36-VL'
+  - 🇮🇷4-VL
+  - 🇮🇷12-VL-1
+  - '[WEB]33-VL'
+  - '[WEB]34-VL-1'
+  - '[WEB]35-VL-1'
+  - '[WEB]36-VL-1'
+  - '[WEB]37-VL'
+  - '[WEB]40-VL'
+  - '[WEB]42-VL-1'
+  - 🇮🇷23-VL
+  - '[WEB]6-VL-2'
+  - 🇬🇧1-VL
+  - 🇩🇪1-VL
+  - '[WEB]2-VL'
   - 🇬🇧2-VL
-  - '[WEB]69-VL'
-  - '[WEB]83-VL'
-  - '[WEB]6-TR'
-  - '[WEB]27-TR'
-  - '[WEB]37-TR'
-  - '[WEB]63-TR'
-  - '[WEB]1-VL'
-  - '[WEB]82-VL-1'
+  - 🇮🇷3-VL-1
+  - 🇮🇷4-VL-1
+  - 🇮🇷7-VL-1
+  - 🇮🇷10-VL
+  - '[WEB]19-VL-1'
+  - 🇮🇷19-VL
+  - '[WEB]31-VL-1'
+  - '[WEB]54-VL-1'
+  - '[WEB]57-VL-1'
+  - '[WEB]24-VL'
+  - '[WEB]4-TR'
+  - '[WEB]28-TR'
+  - '[WEB]1-TR'
+  - '[WEB]4-TR-1'
+  - '[WEB]10-TR'
+  - '[WEB]11-TR'
+  - '[WEB]16-TR'
+  - '[WEB]59-TR'
+  - '[WEB]64-TR'
+  - '[WEB]65-TR'
+  - '[WEB]67-TR'
   - '[WEB]68-TR'
-  - '[WEB]4-VM'
+  - '[WEB]70-TR'
+  - '[WEB]75-TR'
+  - '[WEB]79-TR'
+  - '[WEB]81-TR'
+  - '[WEB]82-TR'
+  - '[WEB]83-TR'
+  - '[WEB]86-TR'
+  - '[WEB]91-TR'
+  - '[WEB]92-TR'
+  - 🇮🇷2-VL-1
+  - '[WEB]41-VL'
+  - '[WEB]66-TR'
+  - '[WEB]2-VM'
+  - '[WEB]11-TR-1'
+  - '[WEB]45-VM'
+  - '[WEB]46-VM'
+  - '[WEB]47-VM'
+  - '[WEB]56-VM'
+  - '[WEB]61-VM'
+  - '[WEB]85-VM'
+  - '[WEB]88-VM'
+  - '[WEB]93-VM'
+  - '[WEB]26-VM'
+  - '[WEB]8-TR'
+  - '[WEB]77-TR'
+  - '[WEB]33-VL-1'
+  - '[WEB]37-VL-1'
+  - '[WEB]41-VL-1'
+  - '[WEB]43-VL'
+  - '[WEB]3-VL'
+  - 🇮🇷14-VL
+  - '[WEB]18-VL'
+  - '[WEB]40-VL-1'
+  - '[WEB]27-VL-1'
+  - '[WEB]3-VM'
+  - '[WEB]5-VM'
+  - '[WEB]7-VM'
+  - '[WEB]7-VM-1'
   - '[WEB]8-VM'
+  - '[WEB]9-VM'
+  - '[WEB]9-VM-1'
   - '[WEB]10-VM'
+  - '[WEB]11-VM'
   - '[WEB]12-VM'
   - '[WEB]13-VM'
-  - '[WEB]14-VM'
-  - '[WEB]14-VM-1'
-  - '[WEB]24-VM'
-  - '[WEB]26-VM'
-  - '[WEB]57-VM'
-  - '[WEB]58-VM'
-  - '[WEB]61-VM'
-  - '[WEB]64-VM'
-  - '[WEB]65-VM'
-  - '[WEB]73-VM'
-  - '[WEB]85-VM'
-  - '[WEB]103-VL'
-  - '[WEB]1-VL-1'
-  - 🇹🇱1-VL
-  - '[WEB]61-VL'
-  - '[WEB]101-VL'
-  - '[WEB]35-VL'
-  - '[WEB]9-VL-1'
-  - '[WEB]52-VL'
-  - '[WEB]35-VL-1'
-  - '[WEB]17-VM'
-  - '[WEB]18-VM'
-  - '[WEB]19-VM'
-  - '[WEB]21-VM'
-  - '[WEB]23-VM'
-  - '[WEB]26-VM-1'
-  - '[WEB]27-VM'
-  - '[WEB]28-VM'
-  - '[WEB]29-VM'
-  - '[WEB]31-VM'
-  - '[WEB]66-VM'
-  - '[WEB]66-VM-1'
-  - '[WEB]71-VM'
-  - '[WEB]74-VM'
-  - '[WEB]74-VM-1'
-  - '[WEB]78-VM'
-  - '[WEB]80-VM'
-  - '[WEB]81-VM'
-  - '[WEB]83-VM'
-  - '[WEB]88-VM'
-  - '[WEB]91-VM'
-  - '[WEB]91-VM-1'
-  - '[WEB]92-VM'
-  - '[WEB]93-VM'
-  - '[WEB]97-VM'
-  - '[WEB]1-VM'
-  - '[WEB]4-VM-1'
-  - '[WEB]13-VM-1'
-  - '[WEB]17-VM-1'
-  - '[WEB]18-VM-1'
-  - '[WEB]22-VM'
-  - '[WEB]22-VM-1'
-  - '[WEB]29-VM-1'
-  - '[WEB]33-VM'
-  - '[WEB]34-VM'
-  - '[WEB]36-VM'
-  - '[WEB]36-VM-1'
-  - '[WEB]39-VM'
-  - '[WEB]45-VM'
-  - '[WEB]45-VM-1'
+  - '[WEB]15-VM'
+  - '[WEB]20-VM'
+  - '[WEB]20-VM-1'
   - '[WEB]50-VM'
   - '[WEB]51-VM'
+  - '[WEB]52-VM'
   - '[WEB]53-VM'
   - '[WEB]55-VM'
-  - '[WEB]65-VM-1'
-  - '[WEB]67-VM'
-  - '[WEB]69-VM'
-  - '[WEB]76-VM'
-  - '[WEB]79-VM'
-  - '[WEB]86-VM'
-  - '[WEB]88-VM-1'
-  - '[WEB]94-VM'
-  - '[WEB]96-VM'
-  - '[WEB]98-VM'
-  - '[WEB]99-VM'
-  - '[WEB]99-VM-1'
-  - '[WEB]100-VM'
-  - '[WEB]100-VM-1'
-  - '[WEB]5-VM-1'
-  - '[WEB]23-VM-1'
-  - '[WEB]32-VM'
-  - '[WEB]32-VM-1'
-  - '[WEB]89-VM'
-  - '[WEB]95-VM'
-  - '[WEB]47-VL-1'
-  - '[WEB]5-VL'
-  - '[WEB]41-VL'
-  - '[WEB]7-VM'
-  - 🇷🇺1-VM
-  - '[WEB]3-VM'
-  - '[WEB]4-VM-2'
-  - '[WEB]6-VM'
-  - '[WEB]38-VM'
+  - '[WEB]58-VM'
   - '[WEB]59-VM'
   - '[WEB]60-VM'
+  - '[WEB]61-VM-1'
+  - '[WEB]62-VM-1'
+  - '[WEB]63-VM'
+  - '[WEB]64-VM'
+  - '[WEB]65-VM'
+  - '[WEB]66-VM'
+  - '[WEB]67-VM'
+  - '[WEB]68-VM'
+  - '[WEB]69-VM'
+  - '[WEB]70-VM'
+  - '[WEB]71-VM'
   - '[WEB]72-VM'
-  - '[WEB]41-HY2'
-  - '[WEB]104-VM'
-  - '[WEB]110-VM'
-  - '[WEB]113-VM'
-  - '[WEB]115-VM'
-  - '[WEB]125-VM'
-  - '[WEB]126-VM'
-  - '[WEB]101-VM'
-  - '[WEB]103-VM'
-  - '[WEB]104-VM-1'
-  - '[WEB]105-VM'
-  - '[WEB]107-VM'
-  - '[WEB]109-VM'
-  - '[WEB]119-VM'
-  - '[WEB]121-VM'
-  - '[WEB]122-VM'
-  - '[WEB]124-VM'
-  - '[WEB]127-VM'
-  - '[WEB]120-VM'
-  - '[WEB]7-VM-1'
-  - '[WEB]40-VM'
-  - '[WEB]49-VM'
-  - '[WEB]11-VM'
-  - '[WEB]89-VM-1'
-  - '[WEB]48-VM'
+  - '[WEB]73-VM'
+  - '[WEB]73-VM-1'
+  - '[WEB]74-VM'
+  - '[WEB]74-VM-1'
+  - '[WEB]76-VM'
+  - '[WEB]80-VM'
+  - '[WEB]80-VM-1'
+  - '[WEB]81-VM'
+  - '[WEB]82-VM'
+  - '[WEB]83-VM'
+  - '[WEB]84-VM'
+  - '[WEB]85-VM-1'
+  - '[WEB]86-VM'
+  - '[WEB]87-VM'
+  - '[WEB]88-VM-1'
+  - '[WEB]89-VM'
+  - '[WEB]90-VM'
+  - '[WEB]91-VM'
+  - '[WEB]92-VM'
+  - '[WEB]93-VM-1'
+  - '[WEB]94-VM'
+  - '[WEB]95-VM'
+  - '[WEB]96-VM'
+  - '[WEB]97-VM'
+  - '[WEB]98-VM'
+  - '[WEB]99-VM'
+  - '[WEB]100-VM'
+  - '[WEB]30-VL-1'
+  - '[WEB]51-VL'
+  - 🇮🇷11-VL
+  - 🇮🇷11-VL-1
+  - 🇮🇷10-VL-1
+  - '[WEB]12-VL'
+  - '[WEB]1-VM'
+  - 🇷🇺4-VM
+  - '[WEB]7-VM-2'
+  - '[WEB]13-VM-1'
+  - '[WEB]14-VM'
+  - '[WEB]17-VM'
+  - '[WEB]18-VM'
+  - '[WEB]43-VM'
+  - '[WEB]44-VM'
+  - '[WEB]78-VM'
+  - '[WEB]84-VM-1'
+  - '[WEB]112-VM'
+  - '[WEB]116-VM'
+  - '[WEB]117-VM'
+  - '[WEB]118-VM'
+  - '[WEB]123-VM'
+  - '[WEB]128-VM'
+  - '[WEB]129-VM'
+  - '[WEB]134-VM'
+  - '[WEB]140-VM'
+  - '[WEB]141-VM'
+  - '[WEB]142-VM'
+  - '[WEB]149-VM'
+  - '[WEB]150-VM'
+  - '[WEB]152-VM'
+  - '[WEB]153-VM'
+  - '[WEB]154-VM'
+  - '[WEB]5-VM-1'
+  - '[WEB]26-VM-1'
+  - '[WEB]130-VL'
   - '[WEB]2-SS'
   - '[WEB]3-SS'
-  - '[WEB]7-SS'
-  - '[WEB]8-SS'
-  - '[WEB]9-SS'
-  - '[WEB]10-SS'
-  - '[WEB]12-SS'
-  - '[WEB]13-SS'
-  - '[WEB]14-SS'
-  - '[WEB]15-SS'
-  - '[WEB]16-SS'
-  - '[WEB]22-SS'
   - '[WEB]23-SS'
   - '[WEB]24-SS'
   - '[WEB]25-SS'
-  - '[WEB]30-SS'
-  - '[WEB]32-SS'
-  - '[WEB]37-SS'
-  - '[WEB]38-SS'
-  - '[WEB]44-SS'
-  - '[WEB]46-SS'
-  - '[WEB]50-SS'
-  - '[WEB]51-SS'
-  - '[WEB]52-SS'
-  - '[WEB]53-SS'
+  - '[WEB]29-SS'
   tolerance: 50
   type: url-test
   url: https://myip.ipip.net/json
 - name: '[GEO] Select'
   proxies:
   - '[START] Auto'
-  - '[WEB]5-VM'
-  - 🇹🇭1-VL
-  - '[WEB]39-HY2'
-  - '[WEB]42-HY2'
-  - '[WEB]21-VL'
-  - '[WEB]79-VL'
-  - '[WEB]19-VL'
-  - '[WEB]24-VL'
-  - '[WEB]54-VL'
-  - '[WEB]76-VL'
-  - '[WEB]84-VL'
-  - 🇳🇱1-VL
-  - 🇬🇧1-VL
-  - 🇷🇺2-VL
-  - '[WEB]2-VL'
-  - 🇷🇺3-VL
-  - 🇷🇺4-VL
-  - 🇷🇺5-VL
-  - '[WEB]8-VL'
+  - '[WEB]1-VL'
+  - '[WEB]62-VM'
+  - '[WEB]48-VL'
+  - '[WEB]42-VL'
+  - '[WEB]46-VL'
+  - '[WEB]60-VL'
   - '[WEB]10-VL'
-  - '[WEB]17-VL'
-  - '[WEB]18-VL'
-  - '[WEB]25-VL'
-  - '[WEB]28-VL'
-  - '[WEB]29-VL'
-  - '[WEB]30-VL'
-  - '[WEB]33-VL'
-  - '[WEB]34-VL'
-  - '[WEB]44-VL'
-  - '[WEB]47-VL'
-  - '[WEB]68-VL'
-  - '[WEB]87-VL'
-  - '[WEB]90-VL'
-  - '[WEB]92-VL'
-  - '[WEB]95-VL'
-  - '[WEB]98-VL'
-  - 🇷🇺2-VL-1
-  - '[WEB]67-VL'
-  - '[WEB]3-VL'
-  - '[WEB]9-VL'
-  - '[WEB]15-VL'
-  - '[WEB]15-VL-1'
-  - '[WEB]19-VL-1'
-  - '[WEB]20-VL'
-  - '[WEB]21-VL-1'
   - '[WEB]27-VL'
-  - '[WEB]31-VL'
-  - '[WEB]33-VL-1'
-  - '[WEB]34-VL-1'
-  - '[WEB]43-VL'
+  - '[WEB]54-VL'
   - '[WEB]55-VL'
+  - 🇷🇺1-VL
+  - 🇷🇺2-VL
+  - 🇷🇺3-VL
+  - 🇮🇷5-VL
+  - 🇷🇺5-VL
+  - '[WEB]6-VL'
+  - 🇮🇷9-VL
+  - 🇮🇷13-VL
+  - '[WEB]15-VL'
+  - '[WEB]23-VL'
+  - '[WEB]30-VL'
+  - '[WEB]32-VL'
+  - '[WEB]44-VL'
+  - '[WEB]50-VL'
+  - '[WEB]53-VL'
   - '[WEB]58-VL'
-  - '[WEB]59-VL'
-  - '[WEB]62-VL'
-  - '[WEB]70-VL'
+  - '[WEB]89-VL'
+  - '[WEB]94-VL'
+  - 🇮🇷3-VL
+  - '[WEB]5-VL'
+  - 🇮🇷6-VL
+  - 🇮🇷6-VL-1
+  - '[WEB]9-VL'
+  - 🇮🇷16-VL
+  - '[WEB]34-VL'
+  - '[WEB]38-VL'
+  - 🇮🇷8-VL
+  - '[WEB]71-VL'
   - '[WEB]72-VL'
-  - '[WEB]73-VL'
+  - '[WEB]4-VL'
+  - '[WEB]6-VL-1'
+  - '[WEB]14-VL'
+  - '[WEB]16-VL'
+  - '[WEB]17-VL'
+  - '[WEB]19-VL'
+  - '[WEB]21-VL'
+  - '[WEB]21-VL-1'
+  - '[WEB]22-VL'
+  - '[WEB]32-VL-1'
+  - '[WEB]35-VL'
+  - '[WEB]38-VL-1'
+  - '[WEB]39-VL'
+  - '[WEB]47-VL'
+  - '[WEB]48-VL-1'
+  - '[WEB]49-VL'
+  - '[WEB]52-VL'
+  - '[WEB]56-VL'
+  - '[WEB]57-VL'
+  - '[WEB]69-VL'
   - '[WEB]75-VL'
   - '[WEB]77-VL'
   - '[WEB]78-VL'
-  - '[WEB]80-VL'
-  - '[WEB]82-VL'
-  - '[WEB]84-VL-1'
-  - '[WEB]85-VL'
-  - '[WEB]86-VL'
-  - '[WEB]87-VL-1'
-  - '[WEB]90-VL-1'
-  - '[WEB]94-VL'
-  - '[WEB]97-VL'
-  - 🇷🇺1-VL
-  - '[WEB]2-VL-1'
-  - '[WEB]12-VL'
-  - '[WEB]16-VL'
-  - '[WEB]20-VL-1'
-  - '[WEB]25-VL-1'
-  - '[WEB]40-VL'
-  - '[WEB]42-VL'
-  - '[WEB]43-VL-1'
-  - '[WEB]46-VL'
-  - '[WEB]48-VL'
-  - '[WEB]49-VL'
-  - '[WEB]62-VL-1'
-  - '[WEB]75-VL-1'
-  - '[WEB]93-VL'
-  - '[WEB]26-VL'
-  - '[WEB]28-VL-1'
-  - '[WEB]30-VL-1'
-  - '[WEB]71-VL'
-  - '[WEB]102-VL'
-  - '[WEB]102-VL-1'
-  - '[WEB]106-VL'
-  - '[WEB]108-VL'
-  - '[WEB]111-VL'
-  - '[WEB]112-VL'
-  - '[WEB]114-VL'
-  - '[WEB]116-VL'
-  - '[WEB]117-VL'
-  - '[WEB]118-VL'
-  - '[WEB]123-VL'
-  - '[WEB]11-VL'
-  - '[WEB]60-VL'
-  - '[WEB]81-VL'
-  - '[WEB]57-VL'
-  - '[WEB]77-VL-1'
-  - '[WEB]54-VL-1'
-  - '[WEB]56-VL'
-  - '[WEB]56-VL-1'
+  - '[WEB]79-VL'
+  - 🇷🇺1-VL-1
+  - 🇮🇷1-VL
+  - 🇮🇷5-VL-1
+  - 🇮🇷7-VL
+  - '[WEB]8-VL'
+  - 🇮🇷8-VL-1
+  - 🇮🇷9-VL-1
+  - 🇮🇷12-VL
+  - 🇮🇷15-VL
+  - 🇮🇷17-VL
+  - 🇮🇷18-VL
+  - 🇮🇷20-VL
+  - 🇮🇷21-VL
+  - 🇮🇷22-VL
+  - '[WEB]29-VL'
+  - '[WEB]39-VL-1'
+  - '[WEB]49-VL-1'
   - '[WEB]63-VL'
-  - '[WEB]64-VL'
-  - '[WEB]96-VL'
-  - '[WEB]16-VL-1'
-  - '[WEB]20-VL-2'
-  - '[WEB]70-VL-1'
-  - '[WEB]6-VL'
-  - '[WEB]11-VL-1'
-  - '[WEB]31-VL-1'
+  - '[WEB]76-VL'
+  - '[WEB]101-VL'
+  - '[WEB]102-VL'
+  - '[WEB]103-VL'
+  - '[WEB]104-VL'
+  - '[WEB]105-VL'
+  - '[WEB]106-VL'
+  - '[WEB]107-VL'
+  - '[WEB]108-VL'
+  - '[WEB]109-VL'
+  - '[WEB]110-VL'
+  - '[WEB]111-VL'
+  - '[WEB]113-VL'
+  - '[WEB]114-VL'
+  - '[WEB]115-VL'
+  - '[WEB]119-VL'
+  - '[WEB]120-VL'
+  - '[WEB]121-VL'
+  - '[WEB]122-VL'
+  - '[WEB]124-VL'
+  - '[WEB]125-VL'
+  - '[WEB]126-VL'
+  - '[WEB]127-VL'
+  - '[WEB]131-VL'
+  - '[WEB]132-VL'
+  - '[WEB]133-VL'
+  - '[WEB]135-VL'
+  - '[WEB]136-VL'
+  - '[WEB]137-VL'
+  - '[WEB]138-VL'
+  - '[WEB]139-VL'
+  - '[WEB]143-VL'
+  - '[WEB]144-VL'
+  - '[WEB]145-VL'
+  - '[WEB]146-VL'
+  - '[WEB]147-VL'
+  - '[WEB]148-VL'
+  - '[WEB]151-VL'
+  - '[WEB]155-VL'
+  - 🇮🇷1-VL-1
+  - 🇮🇷2-VL
+  - '[WEB]22-VL-1'
+  - '[WEB]25-VL'
+  - '[WEB]31-VL'
+  - '[WEB]45-VL'
+  - '[WEB]87-VL'
+  - '[WEB]90-VL'
+  - '[WEB]95-VL'
+  - '[WEB]28-VL'
+  - '[WEB]36-VL'
+  - 🇮🇷4-VL
+  - 🇮🇷12-VL-1
+  - '[WEB]33-VL'
+  - '[WEB]34-VL-1'
+  - '[WEB]35-VL-1'
+  - '[WEB]36-VL-1'
+  - '[WEB]37-VL'
+  - '[WEB]40-VL'
+  - '[WEB]42-VL-1'
+  - 🇮🇷23-VL
+  - '[WEB]6-VL-2'
+  - 🇬🇧1-VL
+  - 🇩🇪1-VL
+  - '[WEB]2-VL'
   - 🇬🇧2-VL
-  - '[WEB]69-VL'
-  - '[WEB]83-VL'
-  - '[WEB]6-TR'
-  - '[WEB]27-TR'
-  - '[WEB]37-TR'
-  - '[WEB]63-TR'
-  - '[WEB]1-VL'
-  - '[WEB]82-VL-1'
+  - 🇮🇷3-VL-1
+  - 🇮🇷4-VL-1
+  - 🇮🇷7-VL-1
+  - 🇮🇷10-VL
+  - '[WEB]19-VL-1'
+  - 🇮🇷19-VL
+  - '[WEB]31-VL-1'
+  - '[WEB]54-VL-1'
+  - '[WEB]57-VL-1'
+  - '[WEB]24-VL'
+  - '[WEB]4-TR'
+  - '[WEB]28-TR'
+  - '[WEB]1-TR'
+  - '[WEB]4-TR-1'
+  - '[WEB]10-TR'
+  - '[WEB]11-TR'
+  - '[WEB]16-TR'
+  - '[WEB]59-TR'
+  - '[WEB]64-TR'
+  - '[WEB]65-TR'
+  - '[WEB]67-TR'
   - '[WEB]68-TR'
-  - '[WEB]4-VM'
+  - '[WEB]70-TR'
+  - '[WEB]75-TR'
+  - '[WEB]79-TR'
+  - '[WEB]81-TR'
+  - '[WEB]82-TR'
+  - '[WEB]83-TR'
+  - '[WEB]86-TR'
+  - '[WEB]91-TR'
+  - '[WEB]92-TR'
+  - 🇮🇷2-VL-1
+  - '[WEB]41-VL'
+  - '[WEB]66-TR'
+  - '[WEB]2-VM'
+  - '[WEB]11-TR-1'
+  - '[WEB]45-VM'
+  - '[WEB]46-VM'
+  - '[WEB]47-VM'
+  - '[WEB]56-VM'
+  - '[WEB]61-VM'
+  - '[WEB]85-VM'
+  - '[WEB]88-VM'
+  - '[WEB]93-VM'
+  - '[WEB]26-VM'
+  - '[WEB]8-TR'
+  - '[WEB]77-TR'
+  - '[WEB]33-VL-1'
+  - '[WEB]37-VL-1'
+  - '[WEB]41-VL-1'
+  - '[WEB]43-VL'
+  - '[WEB]3-VL'
+  - 🇮🇷14-VL
+  - '[WEB]18-VL'
+  - '[WEB]40-VL-1'
+  - '[WEB]27-VL-1'
+  - '[WEB]3-VM'
+  - '[WEB]5-VM'
+  - '[WEB]7-VM'
+  - '[WEB]7-VM-1'
   - '[WEB]8-VM'
+  - '[WEB]9-VM'
+  - '[WEB]9-VM-1'
   - '[WEB]10-VM'
+  - '[WEB]11-VM'
   - '[WEB]12-VM'
   - '[WEB]13-VM'
-  - '[WEB]14-VM'
-  - '[WEB]14-VM-1'
-  - '[WEB]24-VM'
-  - '[WEB]26-VM'
-  - '[WEB]57-VM'
-  - '[WEB]58-VM'
-  - '[WEB]61-VM'
-  - '[WEB]64-VM'
-  - '[WEB]65-VM'
-  - '[WEB]73-VM'
-  - '[WEB]85-VM'
-  - '[WEB]103-VL'
-  - '[WEB]1-VL-1'
-  - 🇹🇱1-VL
-  - '[WEB]61-VL'
-  - '[WEB]101-VL'
-  - '[WEB]35-VL'
-  - '[WEB]9-VL-1'
-  - '[WEB]52-VL'
-  - '[WEB]35-VL-1'
-  - '[WEB]17-VM'
-  - '[WEB]18-VM'
-  - '[WEB]19-VM'
-  - '[WEB]21-VM'
-  - '[WEB]23-VM'
-  - '[WEB]26-VM-1'
-  - '[WEB]27-VM'
-  - '[WEB]28-VM'
-  - '[WEB]29-VM'
-  - '[WEB]31-VM'
-  - '[WEB]66-VM'
-  - '[WEB]66-VM-1'
-  - '[WEB]71-VM'
-  - '[WEB]74-VM'
-  - '[WEB]74-VM-1'
-  - '[WEB]78-VM'
-  - '[WEB]80-VM'
-  - '[WEB]81-VM'
-  - '[WEB]83-VM'
-  - '[WEB]88-VM'
-  - '[WEB]91-VM'
-  - '[WEB]91-VM-1'
-  - '[WEB]92-VM'
-  - '[WEB]93-VM'
-  - '[WEB]97-VM'
-  - '[WEB]1-VM'
-  - '[WEB]4-VM-1'
-  - '[WEB]13-VM-1'
-  - '[WEB]17-VM-1'
-  - '[WEB]18-VM-1'
-  - '[WEB]22-VM'
-  - '[WEB]22-VM-1'
-  - '[WEB]29-VM-1'
-  - '[WEB]33-VM'
-  - '[WEB]34-VM'
-  - '[WEB]36-VM'
-  - '[WEB]36-VM-1'
-  - '[WEB]39-VM'
-  - '[WEB]45-VM'
-  - '[WEB]45-VM-1'
+  - '[WEB]15-VM'
+  - '[WEB]20-VM'
+  - '[WEB]20-VM-1'
   - '[WEB]50-VM'
   - '[WEB]51-VM'
+  - '[WEB]52-VM'
   - '[WEB]53-VM'
   - '[WEB]55-VM'
-  - '[WEB]65-VM-1'
-  - '[WEB]67-VM'
-  - '[WEB]69-VM'
-  - '[WEB]76-VM'
-  - '[WEB]79-VM'
-  - '[WEB]86-VM'
-  - '[WEB]88-VM-1'
-  - '[WEB]94-VM'
-  - '[WEB]96-VM'
-  - '[WEB]98-VM'
-  - '[WEB]99-VM'
-  - '[WEB]99-VM-1'
-  - '[WEB]100-VM'
-  - '[WEB]100-VM-1'
-  - '[WEB]5-VM-1'
-  - '[WEB]23-VM-1'
-  - '[WEB]32-VM'
-  - '[WEB]32-VM-1'
-  - '[WEB]89-VM'
-  - '[WEB]95-VM'
-  - '[WEB]47-VL-1'
-  - '[WEB]5-VL'
-  - '[WEB]41-VL'
-  - '[WEB]7-VM'
-  - 🇷🇺1-VM
-  - '[WEB]3-VM'
-  - '[WEB]4-VM-2'
-  - '[WEB]6-VM'
-  - '[WEB]38-VM'
+  - '[WEB]58-VM'
   - '[WEB]59-VM'
   - '[WEB]60-VM'
+  - '[WEB]61-VM-1'
+  - '[WEB]62-VM-1'
+  - '[WEB]63-VM'
+  - '[WEB]64-VM'
+  - '[WEB]65-VM'
+  - '[WEB]66-VM'
+  - '[WEB]67-VM'
+  - '[WEB]68-VM'
+  - '[WEB]69-VM'
+  - '[WEB]70-VM'
+  - '[WEB]71-VM'
   - '[WEB]72-VM'
-  - '[WEB]41-HY2'
-  - '[WEB]104-VM'
-  - '[WEB]110-VM'
-  - '[WEB]113-VM'
-  - '[WEB]115-VM'
-  - '[WEB]125-VM'
-  - '[WEB]126-VM'
-  - '[WEB]101-VM'
-  - '[WEB]103-VM'
-  - '[WEB]104-VM-1'
-  - '[WEB]105-VM'
-  - '[WEB]107-VM'
-  - '[WEB]109-VM'
-  - '[WEB]119-VM'
-  - '[WEB]121-VM'
-  - '[WEB]122-VM'
-  - '[WEB]124-VM'
-  - '[WEB]127-VM'
-  - '[WEB]120-VM'
-  - '[WEB]7-VM-1'
-  - '[WEB]40-VM'
-  - '[WEB]49-VM'
-  - '[WEB]11-VM'
-  - '[WEB]89-VM-1'
-  - '[WEB]48-VM'
+  - '[WEB]73-VM'
+  - '[WEB]73-VM-1'
+  - '[WEB]74-VM'
+  - '[WEB]74-VM-1'
+  - '[WEB]76-VM'
+  - '[WEB]80-VM'
+  - '[WEB]80-VM-1'
+  - '[WEB]81-VM'
+  - '[WEB]82-VM'
+  - '[WEB]83-VM'
+  - '[WEB]84-VM'
+  - '[WEB]85-VM-1'
+  - '[WEB]86-VM'
+  - '[WEB]87-VM'
+  - '[WEB]88-VM-1'
+  - '[WEB]89-VM'
+  - '[WEB]90-VM'
+  - '[WEB]91-VM'
+  - '[WEB]92-VM'
+  - '[WEB]93-VM-1'
+  - '[WEB]94-VM'
+  - '[WEB]95-VM'
+  - '[WEB]96-VM'
+  - '[WEB]97-VM'
+  - '[WEB]98-VM'
+  - '[WEB]99-VM'
+  - '[WEB]100-VM'
+  - '[WEB]30-VL-1'
+  - '[WEB]51-VL'
+  - 🇮🇷11-VL
+  - 🇮🇷11-VL-1
+  - 🇮🇷10-VL-1
+  - '[WEB]12-VL'
+  - '[WEB]1-VM'
+  - 🇷🇺4-VM
+  - '[WEB]7-VM-2'
+  - '[WEB]13-VM-1'
+  - '[WEB]14-VM'
+  - '[WEB]17-VM'
+  - '[WEB]18-VM'
+  - '[WEB]43-VM'
+  - '[WEB]44-VM'
+  - '[WEB]78-VM'
+  - '[WEB]84-VM-1'
+  - '[WEB]112-VM'
+  - '[WEB]116-VM'
+  - '[WEB]117-VM'
+  - '[WEB]118-VM'
+  - '[WEB]123-VM'
+  - '[WEB]128-VM'
+  - '[WEB]129-VM'
+  - '[WEB]134-VM'
+  - '[WEB]140-VM'
+  - '[WEB]141-VM'
+  - '[WEB]142-VM'
+  - '[WEB]149-VM'
+  - '[WEB]150-VM'
+  - '[WEB]152-VM'
+  - '[WEB]153-VM'
+  - '[WEB]154-VM'
+  - '[WEB]5-VM-1'
+  - '[WEB]26-VM-1'
+  - '[WEB]130-VL'
   - '[WEB]2-SS'
   - '[WEB]3-SS'
-  - '[WEB]7-SS'
-  - '[WEB]8-SS'
-  - '[WEB]9-SS'
-  - '[WEB]10-SS'
-  - '[WEB]12-SS'
-  - '[WEB]13-SS'
-  - '[WEB]14-SS'
-  - '[WEB]15-SS'
-  - '[WEB]16-SS'
-  - '[WEB]22-SS'
   - '[WEB]23-SS'
   - '[WEB]24-SS'
   - '[WEB]25-SS'
-  - '[WEB]30-SS'
-  - '[WEB]32-SS'
-  - '[WEB]37-SS'
-  - '[WEB]38-SS'
-  - '[WEB]44-SS'
-  - '[WEB]46-SS'
-  - '[WEB]50-SS'
-  - '[WEB]51-SS'
-  - '[WEB]52-SS'
-  - '[WEB]53-SS'
+  - '[WEB]29-SS'
   type: select
 rules:
 - DOMAIN-SUFFIX,cn,DIRECT

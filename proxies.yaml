@@ -1,35 +1,7 @@
 proxies:
 - client-fingerprint: chrome
-  name: 🇯🇵1-VL
-  network: grpc
-  port: 33843
-  reality-opts:
-    public-key: TL1CK8WVdpIj9WBX6I79EItHrgUy4Gb9qQ31EKr8sww
-  server: 88.216.73.74
-  skip-cert-verify: true
-  sni: blogs.nvidia.co.jp
-  tls: true
-  type: vless
-  udp: true
-  uuid: 493024a4-2da7-4ff9-9bc7-fdd5543141d2
-- client-fingerprint: chrome
-  name: 🇭🇰2-VL
-  network: ws
-  port: 443
-  server: icook.hk
-  skip-cert-verify: true
-  sni: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[WEB]153-VL'
+  name: '[WEB]1-VL'
   port: 10000
   reality-opts:
     public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
@@ -41,2319 +13,13 @@ proxies:
   type: vless
   udp: true
   uuid: 327b1113-049e-4256-8d72-8815643dbb65
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]159-VL'
-  port: 443
-  reality-opts:
-    public-key: JZppw-ux1-GsHY6eN1B-sFcVjXNVvb1D6-qKBKCrxAo
-    short-id: 89c7866901c21bce
-  server: 185.191.118.33
-  skip-cert-verify: true
-  sni: de.moktana.app
-  tls: true
-  type: vless
-  udp: true
-  uuid: 696915f2-5ad4-452b-987c-d83d29d0503a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[WEB]160-VL'
-  port: 443
-  reality-opts:
-    public-key: 7yQK1JaLgbVQN0SK9RsE_nlawfYE3L3NPjGqJMTZBRQ
-    short-id: f8f4b284
-  server: 162.208.127.102
-  skip-cert-verify: true
-  sni: addons.mozilla.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
-- client-fingerprint: chrome
-  name: '[WEB]7-VL'
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  skip-cert-verify: true
-  sni: dev.twistsparrow.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: fef4a93d-eb4f-4657-b56b-32a0dc060045
-  ws-opts:
-    headers:
-      Host: dev.twistsparrow.xyz
-    path: /
 - alpn:
   - http/1.1
-  name: 🇮🇩1-TR
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 2053
-  server: 159.69.25.32
-  skip-cert-verify: true
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  tls: true
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '[WEB]148-VL'
+  client-fingerprint: chrome
+  name: 🇭🇰1-VL
   network: ws
   port: 443
-  server: 188.114.99.0
-  skip-cert-verify: true
-  sni: hhlfy.twiladaphne.ndjp.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: e5cc16a6-ea42-46b2-82ae-ad2157e1641b
-  ws-opts:
-    headers:
-      Host: hhlfy.twiladaphne.ndjp.net
-    path: /sg-melbi
-- alterId: 1
-  cipher: auto
-  name: '[WEB]49-VM'
-  network: ws
-  port: 443
-  server: 188.114.96.58
-  skip-cert-verify: true
-  sni: ophelia.mom
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: ophelia.mom
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰1-VM
-  network: ws
-  port: 80
   server: icook.hk
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 3eb05cb6-d2e1-4a31-9f82-514cfa98fe15
-  ws-opts:
-    headers:
-      Host: icook.hk
-    path: /ray?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[WEB]151-VM'
-  network: ws
-  port: 443
-  server: fake.id.workers.dev
-  skip-cert-verify: true
-  sni: fake.id.workers.dev
-  tls: true
-  type: vmess
-  udp: true
-  uuid: F591CE71-33F8-4B12-824A-0167FA839ED9
-  ws-opts:
-    headers:
-      Host: fake.id.workers.dev
-    path: /speedtest
-- client-fingerprint: chrome
-  name: '[WEB]6-VL'
-  network: ws
-  port: 80
-  server: 104.16.171.121
-  skip-cert-verify: true
-  type: vless
-  udp: true
-  uuid: a3875c94-e968-404c-b62d-5a292d20e6d8
-  ws-opts:
-    headers:
-      Host: polished-limit-deb9-ppal03.latopi8673.workers.dev
-    path: /?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]48-VL'
-  network: ws
-  port: 2082
-  server: 172.64.150.28
-  skip-cert-verify: true
-  type: vless
-  udp: true
-  uuid: e5cc16a6-ea42-46b2-82ae-ad2157e1641b
-  ws-opts:
-    headers:
-      Host: hhlfy.twiladaphne.ndjp.net
-    path: /fp
-- client-fingerprint: chrome
-  name: '[WEB]85-VL'
-  network: ws
-  port: 80
-  server: 185.146.173.59
-  skip-cert-verify: true
-  type: vless
-  udp: true
-  uuid: Telegram-ipV2Ray
-  ws-opts:
-    headers:
-      Host: www.cafebazaar.ir.www.myket.ir.免费上网69.site.
-    path: /Telegram-ipV2Ray?ed=2048
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[WEB]132-TR'
-  password: mitivpn
-  port: 443
-  server: 188.114.97.6
-  skip-cert-verify: true
-  sni: www.ssl.global.digi.my.mitivpn.xyz
-  tls: true
-  type: trojan
-  udp: true
-- name: '[WEB]1-VL'
-  network: ws
-  port: 8880
-  server: 74.49.214.188
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]2-VL'
-  network: ws
-  port: 8880
-  server: 25.25.25.29
-  servername: hk.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: hk.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /TelegramU0001F1E8U0001F1F3
-- name: '[WEB]3-VL'
-  network: ws
-  port: 8880
-  server: 185.148.104.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/48.0.2564.116 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]4-VL'
-  network: ws
-  port: 8880
-  server: 66.235.200.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]5-VL'
-  network: ws
-  port: 8880
-  server: 46.202.30.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.7
-        (KHTML, like Gecko) Chrome/7.0.517.44 Safari/534.7
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]8-VL'
-  network: ws
-  port: 8880
-  server: 5.10.215.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]9-VL'
-  network: ws
-  port: 8880
-  server: 45.131.4.63
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.89 Safari/537.36
-    path: /Telegram🇨🇳
-- name: '[WEB]10-VL'
-  network: ws
-  port: 8880
-  server: 216.205.52.29
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: hk.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /
-- name: '[WEB]11-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.53
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/56.0.2924.87 Safari/537.36
-    path: TelegramрЯЗ®рЯЗ≥
-- name: '[WEB]12-VL'
-  network: ws
-  port: 8880
-  server: 45.131.208.213
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /
-- name: '[WEB]13-VL'
-  network: ws
-  port: 8880
-  server: 66.81.247.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]14-VL'
-  network: ws
-  port: 8880
-  server: 192.200.160.63
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]15-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.76
-  servername: cs.laoyoutiao.link
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: cs.laoyoutiao.link
-    path: /TelegramU0001F1E8U0001F1F3
-- name: '[WEB]16-VL'
-  network: ws
-  port: 8880
-  server: 193.9.49.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]17-VL'
-  network: ws
-  port: 8880
-  server: 45.131.209.63
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/41.0.2272.104 Safari/537.36
-    path: /---@External_Net---@External_Net---@External_Net---@External_Net---@External_Net/
-- name: '[WEB]18-VL'
-  network: ws
-  port: 8880
-  server: 216.24.57.177
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/58.0.3029.110 Safari/537.36
-    path: /Telegram🇨🇳
-- name: '[WEB]19-VL'
-  network: ws
-  port: 8880
-  server: 185.148.104.177
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; MYA-L22 Build/HUAWEIMYA-L22) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]20-VL'
-  network: ws
-  port: 8880
-  server: 185.162.230.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610M) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]21-VL'
-  network: ws
-  port: 8880
-  server: 62.72.166.63
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]22-VL'
-  network: ws
-  port: 8880
-  server: 199.34.229.63
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]23-VL'
-  network: ws
-  port: 8880
-  server: 5.10.214.213
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /?ed=2560
-- name: '[WEB]24-VL'
-  network: ws
-  port: 8880
-  server: 14.102.229.188
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]25-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.114
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-    path: Telegram🇨🇳 @MxlShare+@WangCai2+/?ed=2560
-- name: '[WEB]26-VL'
-  network: ws
-  port: 8880
-  server: 14.102.229.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]27-VL'
-  network: ws
-  port: 8880
-  server: 185.148.106.168
-  servername: kjgx.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/533.4
-        (KHTML, like Gecko) Chrome/5.0.375.99 Safari/533.4
-    max-early-data: 2560
-    path: /Telegram@freecodes/
-- name: '[WEB]28-VL'
-  network: ws
-  port: 8880
-  server: 66.81.247.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/32.0.1700.107 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]29-VL'
-  network: ws
-  port: 8880
-  server: 160.79.105.213
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-- client-fingerprint: chrome
-  name: '[WEB]30-VL'
-  network: ws
-  port: 8880
-  server: 194.152.44.177
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]31-VL'
-  network: ws
-  port: 8880
-  server: 45.131.211.213
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/68.0.3440.1805 Safari/537.36 MVisionPlayer/1.0.0.0
-- name: '[WEB]32-VL'
-  network: ws
-  port: 8880
-  server: 185.162.228.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]33-VL'
-  network: ws
-  port: 8880
-  server: 185.238.228.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.101 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]34-VL'
-  network: ws
-  port: 8880
-  server: 185.193.28.168
-  servername: kjgx.laoyoutiao.link
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-    path: /Telegram@WangCai2/?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]35-VL'
-  network: ws
-  port: 8880
-  server: 62.72.166.177
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]36-VL'
-  network: ws
-  port: 8880
-  server: 45.80.110.177
-  servername: ip.langmanshanxi.top
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/69.0.3497.100 Safari/537.36
-    path: /Telegram@WangCai2/?ed=2560
-- name: '[WEB]37-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.12
-  servername: cs.laoyoutiao.link
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: cs.laoyoutiao.link
-    path: /TelegramU0001F1E8U0001F1F3
-- name: '[WEB]38-VL'
-  network: ws
-  port: 8880
-  server: 185.148.107.213
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /?ed=2560
-- name: '[WEB]39-VL'
-  network: ws
-  port: 8880
-  server: 199.181.197.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/56.0.2924.87 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]40-VL'
-  network: ws
-  port: 8880
-  server: 188.42.88.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/61.0.3163.79 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]41-VL'
-  network: ws
-  port: 8880
-  server: 216.205.52.168
-  servername: kjgx.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram@freecodes/
-- name: '[WEB]42-VL'
-  network: ws
-  port: 8880
-  server: 63.141.128.188
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/36.0.1985.125 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]43-VL'
-  network: ws
-  port: 8880
-  server: 89.116.180.63
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /Telegram🇨🇳
-- name: '[WEB]44-VL'
-  network: ws
-  port: 8880
-  server: 66.81.247.188
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML,
-        like Gecko) Chrome/5.0.342.1 Safari/533.2
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]45-VL'
-  network: ws
-  port: 8880
-  server: 194.76.18.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/43.0.2357.65 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]46-VL'
-  network: ws
-  port: 8880
-  server: 31.43.179.29
-  servername: hk.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: hk.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /TelegramU0001F1E8U0001F1F3
-- name: '[WEB]47-VL'
-  network: ws
-  port: 8880
-  server: 216.205.52.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/68.0.3440.106 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]50-VL'
-  network: ws
-  port: 8880
-  server: 45.12.30.168
-  servername: kjgx.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
-    max-early-data: 2560
-    path: /Telegram@WangCai2/
-- name: '[WEB]51-VL'
-  network: ws
-  port: 8880
-  server: 45.12.31.213
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.75 Safari/537.36
-- name: '[WEB]52-VL'
-  network: ws
-  port: 8880
-  server: 5.10.215.177
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/34.0.1847.131 Safari/537.36
-    path: /Telegram@WangCai2/?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]53-VL'
-  network: ws
-  port: 8880
-  server: 139.64.235.63
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]54-VL'
-  network: ws
-  port: 8880
-  server: 185.148.105.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]55-VL'
-  network: ws
-  port: 8880
-  server: 135.84.79.177
-  servername: ip.langmanshanxi.top
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX2 Build/HUAWEITRT-LX2; wv)
-        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/59.0.3071.125 Mobile
-        Safari/537.36
-    path: /TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI?ed=512
-- name: '[WEB]56-VL'
-  network: ws
-  port: 8880
-  server: 199.181.197.29
-  servername: hk.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: hk.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/69.0.3497.100 Safari/537.36
-    path: /TelegramU0001F1E8U0001F1F3
-- name: '[WEB]57-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.128
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/534.24 (KHTML, like
-        Gecko) Chrome/11.0.696.3 Safari/534.24
-    path: TelegramрЯЗ
-- name: '[WEB]58-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.108
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: TelegramрЯЗ
-- client-fingerprint: chrome
-  name: '[WEB]59-VL'
-  network: ws
-  port: 8880
-  server: 147.78.140.177
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]60-VL'
-  network: ws
-  port: 8880
-  server: 66.45.118.87
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; MYA-L22 Build/HUAWEIMYA-L22) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]61-VL'
-  network: ws
-  port: 8880
-  server: 193.9.49.188
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi Note 5A Build/N2G47H; wv)
-        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile
-        Safari/537.36
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]62-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.92
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/59.0.3071.115 Safari/537.36
-    path: /TelegramрЯЗ®рЯЗ≥
-- name: '[WEB]63-VL'
-  network: ws
-  port: 8880
-  server: 185.148.107.87
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi Note 5A Build/N2G47H; wv)
-        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile
-        Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]64-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.253
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi Note 5A Build/N2G47H; wv)
-        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile
-        Safari/537.36
-    path: /Telegram🇨🇳
-- name: '[WEB]65-VL'
-  network: ws
-  port: 8880
-  server: 130.250.137.168
-  servername: kjgx.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram@WangCai2/
-- name: '[WEB]66-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.135
-  servername: us.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.117 Safari/537.36
-    path: /TelegramU0001F1E8U0001F1F3
-- name: '[WEB]67-VL'
-  network: ws
-  port: 8880
-  server: 185.159.247.87
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]68-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.126
-  servername: cs.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: cs.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /TelegramU0001F1E8U0001F1F3
-- name: '[WEB]69-VL'
-  network: ws
-  port: 8880
-  server: 92.53.188.188
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Unknown; Linux) AppleWebKit/538.1 (KHTML, like Gecko)
-        Chrome/v1.0.0 Safari/538.1
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]70-VL'
-  network: ws
-  port: 8880
-  server: 141.193.27.29
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: hk.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /
-- name: '[WEB]71-VL'
-  network: ws
-  port: 8880
-  server: 185.133.35.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/47.0.2526.106 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]72-VL'
-  network: ws
-  port: 8880
-  server: 185.18.184.156
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]73-VL'
-  network: ws
-  port: 8880
-  server: 205.233.181.213
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /?ed=2560
-- name: '[WEB]74-VL'
-  network: ws
-  port: 8880
-  server: 167.68.4.168
-  servername: kjgx.laoyoutiao.link
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-    path: /Telegram@WangCai2/?ed=2560
-- name: '[WEB]75-VL'
-  network: ws
-  port: 8880
-  server: 103.133.1.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]76-VL'
-  network: ws
-  port: 8880
-  server: 159.112.235.168
-  servername: kjgx.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A1601 Build/LMY47I) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36
-    path: Telegram@WangCai2/?ed=2560
-- name: '[WEB]77-VL'
-  network: ws
-  port: 8880
-  server: 159.246.55.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/53.0.2785.143 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]78-VL'
-  network: ws
-  port: 8880
-  server: 46.202.30.177
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/45.0.2454.101 Safari/537.36
-    path: /Telegram@WangCai2/?ed=2560
-- name: '[WEB]79-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.175
-  servername: us.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.94 Safari/537.36
-    path: Telegram🇨🇳@WangCai2/?ed
-- name: '[WEB]80-VL'
-  network: ws
-  port: 8880
-  server: 80.93.202.186
-  servername: Telegram-channel-WangCai2
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]81-VL'
-  network: ws
-  port: 8880
-  server: 185.148.106.177
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]82-VL'
-  network: ws
-  port: 8880
-  server: 209.94.90.63
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /Telegram🇨🇳
-- name: '[WEB]83-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.20
-  servername: cs.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: cs.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/61.0.3163.100 Safari/537.36
-    path: Telegram🇨🇳@WangCai2/?ed=2560
-- name: '[WEB]84-VL'
-  network: ws
-  port: 8880
-  server: 188.42.88.213
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /Telegram@V2ray_Alpha/?ed=2048
-- name: '[WEB]86-VL'
-  network: ws
-  port: 8880
-  server: 45.85.119.213
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-- name: '[WEB]87-VL'
-  network: ws
-  port: 8880
-  server: 89.116.46.213
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/70.0.3538.110 Safari/537.36
-- name: '[WEB]88-VL'
-  network: ws
-  port: 8880
-  server: 74.49.215.63
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/49.0.2623.112 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]89-VL'
-  network: ws
-  port: 8880
-  server: 194.152.44.213
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /?ed=2560
-- name: '[WEB]90-VL'
-  network: ws
-  port: 8880
-  server: 185.238.228.29
-  servername: hk.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: hk.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    path: /TelegramU0001F1E8U0001F1F3
-- name: '[WEB]91-VL'
-  network: ws
-  port: 8880
-  server: 192.65.217.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/44.0.2403.157 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]92-VL'
-  network: ws
-  port: 8880
-  server: 45.131.5.63
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Redmi Note 4 Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]93-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.174
-  servername: us.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/65.0.3325.181 Safari/537.36
-    path: Telegram🇨🇳@WangCai2/?ed
-- name: '[WEB]94-VL'
-  network: ws
-  port: 8880
-  server: 160.79.104.188
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]95-VL'
-  network: ws
-  port: 8880
-  server: 139.64.235.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532G Build/MMB29T) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.83 Mobile Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]96-VL'
-  network: ws
-  port: 8880
-  server: 185.176.26.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/52.0.2743.116 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]97-VL'
-  network: ws
-  port: 8880
-  server: 194.76.18.87
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1; vivo 1716 Build/N2G47H) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]98-VL'
-  network: ws
-  port: 8880
-  server: 185.176.26.188
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]99-VL'
-  network: ws
-  port: 8880
-  server: 45.81.58.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.89 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]100-VL'
-  network: ws
-  port: 8880
-  server: 188.42.88.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- alterId: 0
-  cipher: auto
-  name: '[WEB]157-VM'
-  network: ws
-  port: 443
-  server: tw.xlkjjs.top
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 0a6b7226-2f9c-393c-bc94-5a34859250c0
-  ws-opts:
-    headers:
-      Host: tw.xlkjjs.top
-    path: /
-- alterId: 1
-  cipher: auto
-  name: '[WEB]123-VM'
-  network: ws
-  port: 443
-  server: 188.114.96.2
-  skip-cert-verify: true
-  sni: ophelia.mom
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: ophelia.mom
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: '[WEB]107-VM'
-  network: ws
-  port: 2095
-  server: singapore.com
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  ws-opts:
-    headers:
-      Host: ip20.6016725.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: '[WEB]152-VM'
-  network: ws
-  port: 2082
-  server: singapore.com
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- client-fingerprint: chrome
-  name: '[WEB]162-VL'
-  port: 443
-  server: holikp.myddns.me
-  skip-cert-verify: true
-  type: vless
-  udp: true
-  uuid: fc3db1f4-4717-48bf-81f8-73b3a13f65ea
-- alterId: 0
-  cipher: auto
-  name: 🇮🇩2-VM
-  network: ws
-  port: 80
-  server: lms.uin-antasari.ac.id
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 46bfdb59-83c6-4710-877e-c809b5a90dff
-  ws-opts:
-    headers:
-      Host: exa.nextvpn.cc
-    path: /
-- name: '[WEB]101-VL'
-  network: ws
-  port: 8880
-  server: 104.254.140.213
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /?ed=2560
-- name: '[WEB]102-VL'
-  network: ws
-  port: 8880
-  server: 167.68.4.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1; Mi A1 Build/N2G47H) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]103-VL'
-  network: ws
-  port: 8880
-  server: 185.162.229.177
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /Telegram🇨🇳@WangCai2/?ed=2560
-- name: '[WEB]104-VL'
-  network: ws
-  port: 8880
-  server: 94.247.142.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/43.0.2357.65 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]105-VL'
-  network: ws
-  port: 8880
-  server: 185.193.31.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/48.0.2564.109 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]106-VL'
-  network: ws
-  port: 8880
-  server: 89.116.161.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]108-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.37
-  tls: false
-  type: vless
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-    path: Telegram🇨🇳 @MxlShare+@WangCai2+/?ed=2560
-- name: '[WEB]109-VL'
-  network: ws
-  port: 8880
-  server: 188.164.248.213
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /Telegram@V2ray_Alpha/?ed=2048
-- name: '[WEB]110-VL'
-  network: ws
-  port: 8880
-  server: 159.246.55.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]111-VL'
-  network: ws
-  port: 8880
-  server: 14.102.229.63
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.76 Safari/537.36
-    path: /Telegram🇨🇳
-- name: '[WEB]112-VL'
-  network: ws
-  port: 8880
-  server: 193.9.49.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.87 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]113-VL'
-  network: ws
-  port: 8880
-  server: 188.164.248.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]114-VL'
-  network: ws
-  port: 8880
-  server: 199.34.229.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.77 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]115-VL'
-  network: ws
-  port: 8880
-  server: 209.46.30.29
-  servername: hk.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: hk.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi 4X Build/N2G47H) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /
-- name: '[WEB]117-VL'
-  network: ws
-  port: 8880
-  server: 195.85.23.213
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /?ed=2560
-- name: '[WEB]118-VL'
-  network: ws
-  port: 8880
-  server: 31.43.179.177
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/43.0.2357.65 Safari/537.36
-    path: /Telegram@WangCai2/?ed=2560
-- name: '[WEB]119-VL'
-  network: ws
-  port: 8880
-  server: 185.193.29.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/46.0.2490.71 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]120-VL'
-  network: ws
-  port: 8880
-  server: 199.34.230.63
-  servername: sg.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: sg.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /Telegram🇨🇳
-- client-fingerprint: chrome
-  name: '[WEB]121-VL'
-  network: ws
-  port: 8880
-  server: 212.183.88.177
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]122-VL'
-  network: ws
-  port: 8880
-  server: 160.79.104.177
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]124-VL'
-  network: ws
-  port: 8880
-  server: 45.12.31.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (X11; U; Linux i586; en-US) AppleWebKit/533.2 (KHTML,
-        like Gecko) Chrome/5.0.342.1 Safari/533.2
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]125-VL'
-  network: ws
-  port: 8880
-  server: 135.84.76.63
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/44.0.2403.157 Safari/537.36
-    path: /Telegram🇨🇳
-- client-fingerprint: chrome
-  name: '[WEB]126-VL'
-  network: ws
-  port: 8880
-  server: 185.16.110.63
-  servername: sg.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: sg.laoyoutiao.link
-    path: /Telegram🇨🇳
-- name: '[WEB]127-VL'
-  network: ws
-  port: 8880
-  server: 147.78.140.63
-  servername: jp.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /Telegram🇨🇳
-- name: '[WEB]128-VL'
-  network: ws
-  port: 8880
-  server: 205.233.181.168
-  servername: kjgx.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/534.24 (KHTML, like
-        Gecko) Chrome/11.0.696.3 Safari/534.24
-    path: Telegram@WangCai2/?ed=2560
-- name: '[WEB]129-VL'
-  network: ws
-  port: 8880
-  server: 185.193.29.186
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/59.0.3071.115 Safari/537.36
-    path: /Telegram @WangCai2 /?ed=2560
-- name: '[WEB]130-VL'
-  network: ws
-  port: 8880
-  server: 185.162.229.168
-  servername: kjgx.laoyoutiao.link
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/58.0.3029.110 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram@WangCai2/
-- name: '[WEB]131-VL'
-  network: ws
-  port: 8880
-  server: 195.85.23.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/39.0.2171.95 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]133-VL'
-  network: ws
-  port: 8880
-  server: 45.131.210.63
-  servername: sg.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: sg.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.75 Safari/537.36
-    path: /Telegram🇨🇳
-- name: '[WEB]134-VL'
-  network: ws
-  port: 8880
-  server: 89.116.180.186
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]135-VL'
-  network: ws
-  port: 8880
-  server: 164.38.155.177
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]136-VL'
-  network: ws
-  port: 8880
-  server: 192.200.160.177
-  servername: ip.langmanshanxi.top
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /Telegram
-- client-fingerprint: chrome
-  name: '[WEB]137-VL'
-  network: ws
-  port: 8880
-  server: 192.65.217.177
-  servername: Telegram-channel-WangCai2
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    headers:
-      Host: ip.langmanshanxi.top
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- client-fingerprint: chrome
-  name: '[WEB]138-VL'
-  network: ws
-  port: 8880
-  server: 205.233.181.63
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
-- name: '[WEB]139-VL'
-  network: ws
-  port: 8880
-  server: 188.244.122.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/46.0.2490.86 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]140-VL'
-  network: ws
-  port: 8880
-  server: 192.0.54.213
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /
-- name: '[WEB]141-VL'
-  network: ws
-  port: 8880
-  server: 141.11.203.213
-  servername: jp.laoyoutiao.link
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: jp.laoyoutiao.link
-    path: /?ed=2560
-- name: '[WEB]142-VL'
-  network: ws
-  port: 8880
-  server: 45.131.4.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/49.0.2623.110 Safari/537.36
-    path: /Telegram🇨🇳 @WangCai2 /?ed=2560
-- name: '[WEB]143-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.152
-  servername: us.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: Telegram@WangCai2/?ed
-- name: '[WEB]144-VL'
-  network: ws
-  port: 8880
-  server: 5.175.141.156
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: kjgx.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/63.0.3239.132 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]145-VL'
-  network: ws
-  port: 80
-  server: 141.193.213.26
-  servername: us.laoyoutiao.link
-  type: vless
-  udp: true
-  uuid: fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf
-  ws-opts:
-    headers:
-      Host: us.laoyoutiao.link
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX3 Build/HUAWEITRT-LX3) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /Telegram@WangCai2/?ed
-- name: '[WEB]146-VL'
-  network: ws
-  port: 8880
-  server: 63.141.128.87
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/68.0.3440.106 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- name: '[WEB]147-VL'
-  network: ws
-  port: 8880
-  server: 135.84.73.87
-  servername: Telegram-channel-WangCai2
-  type: vless
-  udp: true
-  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
-  ws-opts:
-    early-data-header-name: Sec-WebSocket-Protocol
-    headers:
-      Host: ip.langmanshanxi.top
-      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/49.0.2623.112 Safari/537.36
-    max-early-data: 2560
-    path: /Telegram🇨🇳 @WangCai2 /
-- alterId: 0
-  cipher: auto
-  name: '[WEB]155-VM'
-  network: ws
-  port: 2082
-  server: malaysia.com
-  skip-cert-verify: true
-  type: vmess
-  udp: true
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip26.6929198.xyz
-    path: github.com/Alvin9999
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺1-VL
-  port: 443
-  reality-opts:
-    public-key: NvvQrD-Febpqip-6DM7al1RrjlwMzlEJzxCjtlgcu3Y
-    short-id: b9ab7b4fadce963c
-  server: 23.237.192.18
-  skip-cert-verify: true
-  sni: edge-us2.mystatic-cdn.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 252f7811-d86f-4dc2-97e0-83d3172ef4b8
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺2-VL
-  port: 443
-  reality-opts:
-    public-key: TC8D2edifNXaro0S31ZiC9izi8tAmXJyxdOHptwNUTw
-    short-id: 660c1badc77a422b
-  server: 31.77.170.110
-  skip-cert-verify: true
-  sni: edge-nl.mystatic-cdn.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: efd400cd-98e1-4a9b-a98c-6f4a3b7cce7f
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇷🇺3-VL
-  port: 443
-  reality-opts:
-    public-key: 4HizFUAIvYp3wzM4p1_VcbhLWsRVHzG53XZG4f7oWiY
-    short-id: b21f41e79ecbac55
-  server: 185.189.47.107
-  skip-cert-verify: true
-  sni: edge-se.mystatic-cdn.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 252f7811-d86f-4dc2-97e0-83d3172ef4b8
-- client-fingerprint: chrome
-  name: 🇮🇷2-VL
-  port: 2087
-  server: 94.103.168.62
-  skip-cert-verify: true
-  sni: r4rer3.iddns.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-- client-fingerprint: chrome
-  name: 🇮🇷3-VL
-  port: 2087
-  server: 94.103.168.94
-  skip-cert-verify: true
-  sni: wdefrer.iddns.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-- name: '[WEB]150-VL'
-  network: ws
-  port: 443
-  server: www.getlucky.com
-  servername: vp60.cc.cd
-  tls: true
-  type: vless
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  ws-opts:
-    headers:
-      Host: vp60.cc.cd
-    path: /Telegram🇨🇳+@WangCai2fp=chrome
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[WEB]154-VL'
-  network: ws
-  port: 443
-  server: quasarzone.com
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -2362,10 +28,627 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
+- client-fingerprint: chrome
+  name: '[WEB]17-VL'
+  port: 443
+  server: 81.163.22.114
+  skip-cert-verify: true
+  sni: oecxdhvdfbmwptoldi.fcloudservices.lat
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00000000-0000-0001-0000-000000000000
+- client-fingerprint: chrome
+  name: '[WEB]20-VL'
+  port: 443
+  server: 136.148.83.69
+  skip-cert-verify: true
+  sni: szqbx-ru-77dc.my-fade.cloud
+  tls: true
+  type: vless
+  udp: true
+  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+- alterId: 1
+  cipher: auto
+  name: '[WEB]69-VM'
+  network: ws
+  port: 443
+  server: ophelia.mom
+  skip-cert-verify: true
+  sni: ophelia.mom
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: ophelia.mom
+    path: linkvws
+- name: 🇹🇭1-VL
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  servername: aisplay.ais.co.th
+  tls: false
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  ws-opts:
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+    path: /put
+- alterId: 0
+  cipher: auto
+  name: '[WEB]64-VM'
+  network: ws
+  port: 80
+  server: 081d1aad-rwcsg0-1n7jq.bn.p5pv.com
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 4a75c3ba-f2e9-11ed-bf1b-f23c91369f2d
+  ws-opts:
+    headers:
+      Host: 081d1aad-rwcsg0-1n7jq.bn.p5pv.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[WEB]1-VM'
+  port: 443
+  server: hl33.thugiping.com
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: ffa7b2ef-fffe-4643-b67c-f9fb9fa65766
+- client-fingerprint: chrome
+  name: '[WEB]53-VL'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: XBfCioniAKXgKYBUVnvBXu80AIaIa4SpAB3w8qeF7Gk
+    short-id: 1be1bd931c98c84a
+  server: bg3.univesalsrv.com
+  skip-cert-verify: true
+  sni: bg3.univesalsrv.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2f35965a-9a9b-45fd-ba32-987296dfb6be
+- client-fingerprint: chrome
+  name: 🇷🇺1-VL
+  network: grpc
+  port: 2087
+  reality-opts:
+    public-key: JfuItzJ81sJehx1PbxyliWSJvuBMKoa9ahNgPO3R7R4
+    short-id: c226283c4de5b1ad
+  server: 31.76.91.138
+  skip-cert-verify: true
+  sni: ads.x5.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 309b0ce3-09a8-4883-bfe4-bd56e215be44
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇬🇧1-VL
+  port: 443
+  reality-opts:
+    public-key: VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo
+    short-id: 4a1fc9b79d8314d4
+  server: uk5c.0a0.uk
+  skip-cert-verify: true
+  sni: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
+- client-fingerprint: chrome
+  name: 🇷🇺2-VL
+  port: 443
+  reality-opts:
+    public-key: MiyOBOmkjV9uSx-oM1Aoq9JgIXKjAgvXceTNgSeBvRk
+    short-id: d8c870848236fa69
+  server: 5.129.198.223
+  skip-cert-verify: true
+  sni: cdn-tw-msk-mishka.attention-game.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 57ae2ef6-2aef-0002-b0c1-b8c9d4dfc233
+- client-fingerprint: chrome
+  name: '[WEB]7-VL'
+  port: 443
+  reality-opts:
+    public-key: BvR2i3CJEL9QwNAWKqkkHY3rnqJdOFLyKw5DZ9sA2C8
+    short-id: 812609fa663c57fb
+  server: 213.130.137.40
+  skip-cert-verify: true
+  sni: panel.freesavesafe.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b5ca5ab3-8cbc-4ac3-89da-9cd360589ecb
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇮🇷7-VL
+  port: 443
+  reality-opts:
+    public-key: 1lMHY_oEqthg10oDrHSq9gSwYdqqNb6ZQc9JEewyzVk
+    short-id: bc7c4660adb53714
+  server: de.lesss.ir
+  skip-cert-verify: true
+  sni: play.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f23fb93e-7668-49f4-935e-dc18b9e18f8e
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]12-VL'
+  port: 443
+  reality-opts:
+    public-key: 7LSzvilTVKGMtBDuKGeMrLtlhY7tQf5YcG566dEgO0I
+    short-id: b390e0a721d242b0
+  server: 137.74.16.237
+  skip-cert-verify: true
+  sni: www.icloud.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: aaec4e42-a095-44b6-a239-f16d234a0798
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]19-VL'
+  port: 443
+  reality-opts:
+    public-key: 6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do
+    short-id: 3c6fc84d
+  server: 80.74.24.31
+  skip-cert-verify: true
+  sni: stats.vk-portal.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: ea3aea03-9b34-4e4f-b65a-c6845db78b46
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]25-VL'
+  port: 443
+  reality-opts:
+    public-key: pU7ElcbPMVObHoWqGThioVD4i5ux_phWFwElN97aDSQ
+    short-id: 0f4dacf89993e21f
+  server: 84.32.106.178
+  skip-cert-verify: true
+  sni: sw.api-yandex.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4928c901-be72-4f81-8d59-091ce9e01692
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]29-VL'
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 31.172.71.141
+  skip-cert-verify: true
+  sni: anytype.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: chrome
+  name: '[WEB]35-VL'
+  port: 443
+  reality-opts:
+    public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
+    short-id: c71118d9399fb8c2
+  server: 153.52.85.198
+  skip-cert-verify: true
+  sni: 15d7fft.nl11.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]38-VL'
+  port: 443
+  reality-opts:
+    public-key: z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo
+    short-id: 9c2378562188c3cb
+  server: slowkd.sadiepinki.com
+  skip-cert-verify: true
+  sni: slowkd.sadiepinki.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 71091100-c6ed-41fa-84ac-acf7ff9eeb7f
+- client-fingerprint: chrome
+  name: '[WEB]43-VL'
+  port: 443
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  server: 164.5.225.144
+  skip-cert-verify: true
+  sni: 55661dt.nl9.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]45-VL'
+  port: 443
+  reality-opts:
+    public-key: 0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck
+  server: 77.92.157.140
+  skip-cert-verify: true
+  sni: wwwqa.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 07d78cd3-611b-45d9-a6fe-f167f4376940
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]46-VL'
+  port: 443
+  reality-opts:
+    public-key: Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc
+    short-id: c28fef206ef396db
+  server: 85.234.84.227
+  skip-cert-verify: true
+  sni: wargaming.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]50-VL'
+  port: 443
+  reality-opts:
+    public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
+    short-id: ebd1708404ef1393
+  server: 82.38.129.56
+  skip-cert-verify: true
+  sni: www.ubuntu.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]55-VL'
+  port: 443
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  server: 5.161.29.23
+  skip-cert-verify: true
+  sni: www.python.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+- client-fingerprint: chrome
+  name: '[WEB]66-VL'
+  port: 443
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  server: 71b840t.de40.hopnode.icu
+  skip-cert-verify: true
+  sni: 71b840t.de40.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]67-VL'
+  port: 443
+  reality-opts:
+    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
+    short-id: ba451acdec853fb8
+  server: 3635cct.nl20.h1clayd.shop
+  skip-cert-verify: true
+  sni: 3635cct.nl20.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]68-VL'
+  port: 443
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  server: c739cet.pl6.hopnode.icu
+  skip-cert-verify: true
+  sni: c739cet.pl6.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+- client-fingerprint: chrome
+  name: 🇮🇷6-VL
+  port: 8443
+  reality-opts:
+    public-key: nF3z4aJfhgxDF1_O4S912pY8jF-lKJwZ_U82j0Yt8Sw
+    short-id: 4d0e66a8
+  server: usa.rehan-iogsar.ir
+  skip-cert-verify: true
+  sni: USA.rehan-iogsar.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: eab90eed-4f0f-4160-baac-f9e64fbb5a35
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]18-VL'
+  port: 2053
+  reality-opts:
+    public-key: DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms
+    short-id: 3c4041d3
+  server: 47.80.19.173
+  skip-cert-verify: true
+  sni: gateway.icloud.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]18-VL-1'
+  port: 8443
+  reality-opts:
+    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+    short-id: 7da3ba09a037e956
+  server: 45.131.184.173
+  skip-cert-verify: true
+  sni: de8.devtalks.pro
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5f2ed397-c31b-47c0-bc99-6301526de308
+- client-fingerprint: chrome
+  name: '[WEB]22-VL'
+  port: 2053
+  reality-opts:
+    public-key: Ej2H5ucT7qKegYcT8wODdlxa-cLHr7F4hDVUHzAhcnc
+    short-id: 5b8a942318178e7b
+  server: 57.131.38.163
+  skip-cert-verify: true
+  sni: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d4b08cd6-0903-411a-9dac-45dbdf5c9712
+- client-fingerprint: chrome
+  name: 🇮🇷2-VL
+  port: 8080
+  reality-opts:
+    public-key: ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA
+    short-id: 5ba803414e918143
+  server: 46648a4a077414db46648a4a077414db46648a4a077414db.ssdhdd.org
+  skip-cert-verify: true
+  sni: telewebion.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: f22caf15-29f0-48d6-8e2e-f46bec47f682
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇮🇷8-VL
+  port: 8080
+  reality-opts:
+    public-key: VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis
+  server: drink.qirvud.ir
+  skip-cert-verify: true
+  sni: tgju.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5565d325-4c89-4854-6002-c1f9f7141149
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]1-VL-1'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.152.192.65
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]4-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.152.192.58
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: '[WEB]5-VL'
+  port: 21527
+  reality-opts:
+    public-key: SsIiRnSI27T6_EU71nUXgFfE0NmJhsA2UwhR5WC25UY
+    short-id: 823ec0b7b5084ffe
+  server: 185.168.195.211
+  skip-cert-verify: true
+  sni: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 32ed7262-74d2-40ea-a038-6bf074bc463e
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]6-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 217.217.212.43
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]9-VL'
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+  server: 51.158.206.34
+  skip-cert-verify: true
+  sni: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: chrome
+  name: 🇮🇷11-VL
+  port: 8022
+  reality-opts:
+    public-key: 3VKs9HG9EgsB69ppfvFEJcXiO5MDOvvQOByDD2HceXQ
+    short-id: b7e45d3a65bfc319
+  server: tun203.appii.ir
+  skip-cert-verify: true
+  sni: amp-api-edge.apps.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0c96c537-ecdd-4bf4-b150-3ab1b8ee2af2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]14-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.23.165.25
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]16-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.82.61.52
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]20-VL-1'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.153.62.16
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]37-VL'
+  port: 9543
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  server: 176.98.176.86
+  skip-cert-verify: true
+  sni: storage.yandexcloud.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: ff6d2dda-7b90-404e-9951-34b3124bfdfa
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]44-VL'
+  port: 2058
+  reality-opts:
+    public-key: lJBsn9ndieTIUBzXkJUhf6O0OE8pm29_z1fUtARwL0s
+    short-id: 937255313d6ce673
+  server: 109.172.114.57
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4ad9f982-b56a-444a-9684-35ce51307a36
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]48-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.16
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]54-VL'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 142.202.49.93
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: '[WEB]62-VL'
+  port: 25945
+  reality-opts:
+    public-key: KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U
+    short-id: 022706ea9525069e
+  server: pl9.h1cloud.net
+  skip-cert-verify: true
+  sni: cdn-pl.floweb.club
+  tls: true
+  type: vless
+  udp: true
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '[WEB]158-VL'
+  name: '[WEB]2-VL'
   network: ws
   port: 443
   server: www.hltv.org
@@ -2378,10 +661,135 @@ proxies:
       Host: xx.jimobenpao.com
     path: /
 - client-fingerprint: chrome
-  name: '[WEB]156-VL'
+  name: '[WEB]83-VL'
   network: ws
   port: 443
-  server: www.garmin.com
+  server: imaginary-warren.video-streams.org
+  servername: imaginary-warren.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: imaginary-warren.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
+  name: '[WEB]3-VL'
+  network: ws
+  port: 443
+  server: 149.202.58.99
+  skip-cert-verify: true
+  sni: bab-6.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: b585dc5e-55bf-4a8b-913a-27c9ccac05c3
+  ws-opts:
+    path: /vws/
+- client-fingerprint: chrome
+  name: 🇮🇷5-VL
+  network: ws
+  port: 443
+  server: wwww.qarvian.ir
+  skip-cert-verify: true
+  sni: firefox.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 153900df-5824-4b55-98c4-418c5baea523
+  ws-opts:
+    headers:
+      Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
+- client-fingerprint: chrome
+  name: '[WEB]17-VL-1'
+  network: ws
+  port: 443
+  server: 81.95.4.189
+  skip-cert-verify: true
+  sni: bab-6.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: b585dc5e-55bf-4a8b-913a-27c9ccac05c3
+  ws-opts:
+    headers:
+      Host: bab-6.site
+    path: /vws/
+- client-fingerprint: chrome
+  name: '[WEB]21-VL'
+  network: ws
+  port: 443
+  server: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  skip-cert-verify: true
+  sni: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 39fb741d-6d6f-404a-8d30-74a36bfb5fd6
+  ws-opts:
+    headers:
+      Host: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+    path: /vless
+- client-fingerprint: chrome
+  name: '[WEB]24-VL'
+  network: ws
+  port: 443
+  server: 151.101.56.6
+  skip-cert-verify: true
+  sni: ssl.fastly.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cc3ec459-8d76-4066-ab4b-2614608f1afb
+  ws-opts:
+    headers:
+      Host: c12.com
+    path: /?TELEGRAM--KANAL--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray--@mainv2ray
+- client-fingerprint: chrome
+  name: '[WEB]26-VL'
+  network: ws
+  port: 443
+  server: 13.63.224.148
+  skip-cert-verify: true
+  sni: aws20-a6b4.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+- client-fingerprint: chrome
+  name: '[WEB]27-VL'
+  network: ws
+  port: 443
+  server: 13.61.204.146
+  skip-cert-verify: true
+  sni: aws92-a1f3.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
+- client-fingerprint: chrome
+  name: '[WEB]28-VL'
+  network: ws
+  port: 443
+  server: 3.69.57.134
+  skip-cert-verify: true
+  sni: aws100-e525.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a5842ead-4a3a-48fb-8bf8-40b8cabcb948
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
+- client-fingerprint: chrome
+  name: '[WEB]42-VL'
+  network: ws
+  port: 443
+  server: 104.16.180.112
   skip-cert-verify: true
   sni: xx.jimobenpao.com
   tls: true
@@ -2393,102 +801,677 @@ proxies:
       Host: xx.jimobenpao.com
     path: /
 - client-fingerprint: chrome
-  name: 🇮🇷5-VL
-  port: 9443
-  server: s.vnexjet.ir
+  name: '[WEB]42-VL-1'
+  network: ws
+  port: 443
+  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
   skip-cert-verify: true
-  sni: s.vnexjet.ir
+  sni: xray-fqer2v7f-workspace-v5kuc1.cloady.io
   tls: true
   type: vless
   udp: true
-  uuid: VnexVpn
+  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
+  ws-opts:
+    headers:
+      Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+    path: /ffeb22b7540ede98
+- client-fingerprint: chrome
+  name: '[WEB]52-VL'
+  network: ws
+  port: 443
+  server: 100.55.118.73
+  skip-cert-verify: true
+  sni: aws17-c3e7.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2785c8cb-a8c9-4233-a59f-ce43cf9b3a91
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=t2pbubf3irftgbja1x7eh2o9i52nh6mi8z19uoz5p4jo5423x8550yywrdf3yove
+- client-fingerprint: chrome
+  name: '[WEB]56-VL'
+  network: ws
+  port: 443
+  server: lay-prairie-corporation-lines.trycloudflare.com
+  skip-cert-verify: true
+  sni: lay-prairie-corporation-lines.trycloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  ws-opts:
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
+    path: /AXiiovrXQp
+- client-fingerprint: chrome
+  name: '[WEB]58-VL'
+  network: ws
+  port: 443
+  server: 18.227.189.119
+  skip-cert-verify: true
+  sni: aws52-f20e.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=ia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q
+- client-fingerprint: chrome
+  name: '[WEB]71-VL'
+  network: ws
+  port: 443
+  server: 3.96.230.43
+  skip-cert-verify: true
+  sni: aws93-89e0.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 01a020fd-22a3-4684-9022-3df41b6b17ef
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc
+- client-fingerprint: chrome
+  name: '[WEB]76-VL'
+  network: ws
+  port: 443
+  server: cdn2.plumstatic.com
+  skip-cert-verify: true
+  sni: cdn2.plumstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  ws-opts:
+    headers:
+      Host: cdn2.plumstatic.com
+    path: /ws
+- client-fingerprint: chrome
+  name: '[WEB]78-VL'
+  network: ws
+  port: 443
+  server: aws30-0e86.ir-learn.com
+  skip-cert-verify: true
+  sni: aws30-0e86.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e1332474-ccd2-4d25-a847-a9f5a8ee9b15
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62
+- client-fingerprint: chrome
+  name: '[WEB]79-VL'
+  network: ws
+  port: 443
+  server: 44.227.253.200
+  skip-cert-verify: true
+  sni: aws99-11a7.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1439cc9b-8906-45fc-aff0-205df9826cdf
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=lnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0
+- client-fingerprint: chrome
+  name: '[WEB]84-VL'
+  network: ws
+  port: 443
+  server: 54.77.118.105
+  skip-cert-verify: true
+  sni: aws50-3e74.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 23edfcca-b804-4fbf-a284-f54ca645192c
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai
+- client-fingerprint: chrome
+  name: '[WEB]86-VL'
+  network: ws
+  port: 443
+  server: 63.33.112.153
+  skip-cert-verify: true
+  sni: aws95-03d6.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
+- client-fingerprint: chrome
+  name: '[WEB]91-VL'
+  network: ws
+  port: 443
+  server: 3.248.159.87
+  skip-cert-verify: true
+  sni: aws14-9484.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50a6b5fc-c9f5-47f3-a419-d5f130afc5d9
+  ws-opts:
+    headers:
+      Host: aws14-9484.ir-learn.com
+    path: /Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji
 - client-fingerprint: chrome
   name: 🇮🇷1-VL
   network: ws
-  port: 2052
-  server: sourceforge.net
+  port: 8443
+  server: 104.17.145.43
   skip-cert-verify: true
+  sni: uk.safebridge.ir
+  tls: true
   type: vless
   udp: true
-  uuid: 18161878-c749-40fe-8146-8b061a41bd4f
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
   ws-opts:
     headers:
-      Host: v2cityv2raygmsix6.6.6.6.ir.com.site.列列男事的事列上赛男.科斯涅過濾器斯.mobileiraniii.ir
-    path: /telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----hameV2rayGmSix6.6.6.6.ir.Com.Site.xn--fhq0la447aac5504dea701axr1g
-- name: '[WEB]149-TR'
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  tls: true
-  type: trojan
-  udp: true
+      Host: uk.safebridge.ir
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
 - client-fingerprint: chrome
-  name: '[WEB]163-TR'
-  password: F3NzMNuYnG7akU2mSlBY
-  port: 8443
-  server: 193.123.160.109
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: true
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '[WEB]161-VM'
+  name: 🇺🇸1-VL
   network: ws
-  port: 443
-  server: 172.104.78.98
+  port: 2096
+  server: news.zoom.us
   skip-cert-verify: true
-  sni: 172.104.78.98
+  sni: specialforces.asia
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 927094d3-d678-4763-8591-e240d0bcae87
-  ws-opts:
-    path: /chat
-- alterId: 0
-  cipher: auto
-  name: '[WEB]165-VM'
-  network: ws
-  port: 443
-  server: 172.105.223.136
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 8964ea79-1422-460e-b6e2-a16e83a22aab
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
   ws-opts:
     headers:
-      Host: www.microsoft.com
-    path: /
+      Host: specialforces.asia
+- client-fingerprint: chrome
+  name: 🇮🇷9-VL
+  network: grpc
+  port: 443
+  server: www.zula.ir
+  skip-cert-verify: true
+  sni: V2ray-Napsternet-Irancell-Iran-Fair.Varzesh3-CDN.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58ea8326-65e1-4848-9ee6-cb6bc8753ba5
+- client-fingerprint: chrome
+  name: '[WEB]10-VL'
+  network: grpc
+  port: 443
+  server: 89.105.195.149
+  skip-cert-verify: true
+  sni: data.mediacorphub.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1653818d-532e-46be-b825-384107fb7c3a
+- client-fingerprint: chrome
+  name: '[WEB]43-VL-1'
+  network: ws
+  port: 2083
+  server: 188.114.99.137
+  skip-cert-verify: true
+  sni: site.check-looks.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+- client-fingerprint: chrome
+  name: '[WEB]46-VL-1'
+  network: ws
+  port: 2096
+  server: 141.193.213.21
+  skip-cert-verify: true
+  sni: specialforces.asia
+  tls: true
+  type: vless
+  udp: true
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  ws-opts:
+    headers:
+      Host: specialforces.asia
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+- client-fingerprint: chrome
+  name: '[WEB]40-VL'
+  network: ws
+  port: 8443
+  server: 81.200.158.206
+  servername: kejiland.freewarp.eu.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: b65f4df7-f6af-42b2-877a-cef33f21675e
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: kejiland.freewarp.eu.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/64.0.3282.186 Safari/537.36
+    max-early-data: 2560
+    path: /snippets/ip=proxyip.fxxk.dedyn.io:443
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]55-VL-1'
+  port: 443
+  server: 130.94.36.68
+  skip-cert-verify: true
+  sni: www.ubuntu.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]60-VL'
+  port: 443
+  server: 107.149.188.183
+  skip-cert-verify: true
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+- client-fingerprint: chrome
+  name: 🇮🇷1-VL-1
+  port: 443
+  server: cnam.avngshop.ir
+  skip-cert-verify: true
+  sni: decdn1.gymyoga.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪1-VL
+  port: 443
+  server: static.107.217.233.167.clients.your-server.de
+  skip-cert-verify: true
+  sni: static.29.149.13.49.clients.your-server.de
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8a723566-5ff9-4b26-bc76-0409f129f889
+- client-fingerprint: chrome
+  name: 🇬🇧2-VL
+  port: 443
+  server: api.ferrin.uk
+  skip-cert-verify: true
+  sni: 7d1a74fd.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
+- client-fingerprint: chrome
+  name: '[WEB]15-VL'
+  port: 443
+  server: 94.241.172.107
+  skip-cert-verify: true
+  sni: 94.241.172.107
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+- client-fingerprint: chrome
+  name: '[WEB]33-VL'
+  port: 443
+  server: fetch.onecloudtraining.com
+  skip-cert-verify: true
+  sni: fetch.onecloudtraining.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
+- client-fingerprint: chrome
+  name: '[WEB]39-VL'
+  port: 443
+  server: onhit.shalanax.com
+  skip-cert-verify: true
+  sni: teams.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 59413788-5d3f-4860-8fbb-d411b82cb4eb
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]49-VL'
+  port: 443
+  server: app.streamru19.net
+  skip-cert-verify: true
+  sni: app.streamru19.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+- client-fingerprint: chrome
+  name: '[WEB]57-VL'
+  port: 443
+  server: 66.163.113.9
+  skip-cert-verify: true
+  sni: kuruish.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[WEB]61-VL'
+  port: 443
+  server: 5.180.52.135
+  skip-cert-verify: true
+  sni: kz1.yndx-game.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+- client-fingerprint: chrome
+  name: '[WEB]71-VL-1'
+  port: 443
+  server: v2kingshop.cfd
+  skip-cert-verify: true
+  sni: v2kingshop.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0dfbc01e-db05-4db8-b7ec-dbfa82ec5c78
 - client-fingerprint: chrome
   name: 🇮🇷4-VL
-  port: 2052
-  server: s.vnexjet.ir
+  port: 2083
+  server: cdn83.valdino.ir
+  skip-cert-verify: true
+  sni: cdn.altheora.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 65dc1429-1d09-4392-8480-008f72b1a8e2
+- name: '[WEB]38-TR'
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  port: 443
+  server: 47.250.84.25
+  skip-cert-verify: true
+  sni: 47.250.84.25
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]58-TR'
+  password: UX82473651
+  port: 443
+  server: 45.135.228.80
+  skip-cert-verify: true
+  sni: faithful-lemming.otter826.click
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]23-VL'
+  port: 52014
+  server: 64.204.147.25
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[WEB]39-VL-1'
+  port: 52014
+  server: 151.244.213.34
+  skip-cert-verify: true
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: 🇮🇷3-VL
+  port: 18409
+  server: 5.57.38.116
+  skip-cert-verify: true
+  sni: access.dastanacloud.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 58478558-ea65-460a-8eee-6c1534e39357
+- name: '[WEB]72-TR'
+  password: dHv013vydkcElOjBP24jhj
+  port: 8443
+  server: 107.174.218.92
+  skip-cert-verify: true
+  sni: 107.174.218.92
+  tls: true
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '[WEB]44-VM'
+  network: ws
+  port: 443
+  server: 188.114.96.1
+  skip-cert-verify: true
+  sni: www.windowsmsidownloads.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  ws-opts:
+    headers:
+      Host: www.windowsmsidownloads.com
+    path: /truth
+- alterId: 0
+  cipher: auto
+  name: '[WEB]48-VM'
+  network: ws
+  port: 443
+  server: surongwei.eu.org
+  skip-cert-verify: true
+  sni: surongwei.eu.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6093eefb-7ab6-41df-aba0-d5fa58147e10
+  ws-opts:
+    headers:
+      Host: surongwei.eu.org
+    path: /reffs7y26g0ua
+- alterId: 0
+  cipher: auto
+  name: '[WEB]54-VM'
+  network: ws
+  port: 443
+  server: oplg1.cfcdn2.xyz
+  skip-cert-verify: true
+  sni: oplg1.cfcdn2.xyz
+  tls: true
+  type: vmess
+  udp: true
+  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+  ws-opts:
+    headers:
+      Host: oplg1.cfcdn2.xyz
+    path: /AUIKN8AU
+- alterId: 0
+  cipher: auto
+  name: '[WEB]63-VM'
+  network: ws
+  port: 443
+  server: 217.76.64.195
+  skip-cert-verify: true
+  sni: skuone.serveminecraft.net
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 4abdf58e-0516-468d-9571-fe25cb4897ef
+  ws-opts:
+    headers:
+      Host: skuone.serveminecraft.net
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[WEB]70-VM'
+  network: ws
+  port: 443
+  server: uk01a.anyco.vip
+  skip-cert-verify: true
+  sni: uk01a.anyco.vip
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /ccLS/fsldse_192.m3u8
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[WEB]47-TR'
+  password: zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk=
+  port: 2127
+  server: lm10.ehsanazizi-speed-server.com
+  skip-cert-verify: true
+  sni: lm10.ehsanazizi-speed-server.com
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '[WEB]85-TR'
+  password: 7791bb300c8e7840b29e95b062148425
+  port: 8444
+  server: 154.23.160.126
+  skip-cert-verify: true
+  sni: 154.23.160.126
+  tls: true
+  type: trojan
+  udp: true
+- name: '[WEB]36-VL'
+  network: ws
+  port: 443
+  server: 213.35.126.38
+  tls: false
+  type: vless
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  ws-opts:
+    headers:
+      Host: 213.35.126.38
+    path: /
+- name: '[WEB]68-VL-1'
+  network: ws
+  port: 443
+  server: 152.67.255.223
+  tls: false
+  type: vless
+  uuid: 21c3e20d-f0e2-4d6c-b489-bc8801686fed
+  ws-opts:
+    headers:
+      Host: 152.67.255.223
+    path: /
+- name: '[WEB]35-VL-1'
+  network: ws
+  port: 8443
+  server: 168.110.215.172
+  tls: false
+  type: vless
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+  ws-opts:
+    headers:
+      Host: 168.110.215.172
+    path: /
+- name: '[WEB]37-VL-1'
+  network: ws
+  port: 2053
+  server: 217.142.185.237
+  tls: false
+  type: vless
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  ws-opts:
+    headers:
+      Host: 217.142.185.237
+    path: /
+- name: '[WEB]56-VL-1'
+  network: ws
+  port: 8443
+  server: 203.57.51.177
+  tls: false
+  type: vless
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  ws-opts:
+    headers:
+      Host: 203.57.51.177
+    path: /
+- client-fingerprint: chrome
+  name: 🇬🇧3-VL
+  network: ws
+  port: 80
+  server: smarty.co.uk.smarty.uk.faresbazedsmarty.co.uk
   skip-cert-verify: true
   type: vless
   udp: true
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-- name: '[WEB]116-VL'
-  network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
-  tls: false
-  type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  uuid: d964cd56-8b23-4af9-9dba-34e0ea8c4fa9
   ws-opts:
     headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: /xiron
+      Host: 2F
+    path: /ragnar-vless
+- name: '[WEB]21-VL-1'
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
 - alterId: 0
   cipher: auto
-  name: '[WEB]166-VM'
+  name: '[WEB]8-VM'
   port: 1270
-  server: 136.176.200.8
+  server: 64.204.147.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]34-VM'
+  port: 1270
+  server: 151.244.213.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]74-VM'
+  port: 11371
+  server: 188.208.49.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]2-VM'
+  port: 11371
+  server: 82.152.192.223
+  skip-cert-verify: true
+  sni: 82.152.192.223
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]11-VM'
+  port: 11371
+  server: 91.134.35.19
   skip-cert-verify: true
   sni: xmfhlpy.com
   tls: true
@@ -2497,7 +1480,532 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[WEB]164-VM'
+  name: '[WEB]13-VM'
+  port: 1270
+  server: 82.153.62.144
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]23-VM'
+  port: 1270
+  server: 87.83.171.8
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]26-VM'
+  port: 11371
+  server: 149.88.106.70
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]27-VM'
+  port: 1270
+  server: 149.88.107.41
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]28-VM'
+  port: 11371
+  server: 91.124.168.6
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]30-VM'
+  port: 1270
+  server: 164.37.216.17
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]30-VM-1'
+  port: 11371
+  server: 202.50.253.33
+  skip-cert-verify: true
+  sni: 202.50.253.33
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]31-VM'
+  port: 1270
+  server: 62.93.166.174
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]32-VM'
+  port: 11371
+  server: 82.22.99.6
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]45-VM'
+  port: 1270
+  server: 38.128.66.212
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]47-VM'
+  port: 1270
+  server: 162.211.120.108
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]49-VM'
+  port: 11371
+  server: 173.232.182.78
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]50-VM'
+  port: 1270
+  server: 173.232.182.80
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]51-VM'
+  port: 11371
+  server: 173.232.182.123
+  skip-cert-verify: true
+  sni: 173.232.182.123
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]51-VM-1'
+  port: 1270
+  server: 158.173.18.208
+  skip-cert-verify: true
+  sni: 158.173.18.208
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]53-VM'
+  port: 1270
+  server: 38.64.138.148
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]59-VM'
+  port: 1270
+  server: 162.251.61.46
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]60-VM'
+  port: 11371
+  server: 76.9.109.24
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]61-VM'
+  port: 1270
+  server: 176.116.33.8
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]62-VM'
+  port: 1270
+  server: 45.86.51.17
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]63-VM-1'
+  port: 11371
+  server: 40.160.12.168
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]64-VM-1'
+  port: 11371
+  server: 173.232.186.24
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]65-VM'
+  port: 11371
+  server: 185.230.230.15
+  skip-cert-verify: true
+  sni: xmflhpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]66-VM'
+  port: 1270
+  server: 67.220.95.24
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]67-VM'
+  port: 1270
+  server: 68.67.199.62
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]69-VM-1'
+  port: 11371
+  server: 178.93.212.168
+  skip-cert-verify: true
+  sni: 178.93.212.168
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]70-VM-1'
+  port: 1270
+  server: 38.86.135.210
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]73-VM'
+  port: 1270
+  server: 169.197.141.95
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]75-VM'
+  port: 11371
+  server: 40.27.216.60
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]77-VM'
+  port: 1270
+  server: 151.242.20.26
+  skip-cert-verify: true
+  sni: 151.242.20.26
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]80-VM'
+  port: 1270
+  server: 23.175.145.21
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]81-VM'
+  port: 1270
+  server: 45.43.192.62
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]82-VM'
+  port: 11371
+  server: 69.33.238.6
+  skip-cert-verify: true
+  sni: 69.33.238.6
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]87-VM'
+  port: 1270
+  server: 149.7.16.30
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]88-VM'
+  port: 11371
+  server: 95.155.131.114
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]89-VM'
+  port: 11371
+  server: 188.191.111.36
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]92-VM'
+  port: 11371
+  server: 82.152.192.108
+  skip-cert-verify: true
+  sni: 82.152.192.108
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]93-VM'
+  port: 1270
+  server: 147.90.31.17
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[WEB]94-VM'
+  port: 1270
+  server: 188.191.111.38
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[WEB]40-VL-1'
+  port: 2086
+  server: 150.95.109.109
+  tls: false
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+- client-fingerprint: chrome
+  name: 🇹🇷1-VL
+  port: 8080
+  server: nokia.samesung.tr
+  skip-cert-verify: true
+  type: vless
+  udp: true
+  uuid: 4eb6facf-58d3-4fd9-8fe7-e98f24e47c55
+- client-fingerprint: chrome
+  name: '[WEB]41-VL'
+  port: 24
+  server: 188.132.174.14
+  skip-cert-verify: true
+  type: vless
+  udp: true
+  uuid: 7d5cdbb1-9632-483a-9b50-27932cfa9390
+- name: '[WEB]90-VL'
+  port: 4443
+  server: 57.129.131.200
+  tls: false
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- alterId: 0
+  cipher: auto
+  name: '[WEB]36-VM'
+  network: ws
+  port: 80
+  server: 65.109.134.191
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 91698747-92b3-4a07-b5da-22694edbea82
+  ws-opts:
+    path: /graphql
+- alterId: 0
+  cipher: auto
+  name: '[WEB]52-VM'
+  network: ws
+  port: 80
+  server: 145.239.55.210
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 9315d5cd-56fd-40c9-83c8-d5a26aaded8f
+  ws-opts:
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[WEB]57-VM'
+  network: ws
+  port: 80
+  server: 54.37.131.126
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  ws-opts:
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+    path: /
+- alterId: 2
+  cipher: auto
+  name: '[WEB]59-VM-1'
+  network: ws
+  port: 80
+  server: 0218tw02.fans8.xyz
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 5c70da5d-e641-3bf8-b7dc-5babd843ff3c
+  ws-opts:
+    headers:
+      Host: 0218tw02.fans8.xyz
+    path: /v2ray
+- alterId: 0
+  cipher: auto
+  name: '[WEB]65-VM-1'
+  network: ws
+  port: 80
+  server: jp2.1vpn.sbs
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: df4a2a93-6717-4f90-9856-36d7a44639cc
+  ws-opts:
+    headers:
+      Host: jp2.1vpn.sbs
+    path: /kiulujunuqs
+- alterId: 0
+  cipher: auto
+  name: '[WEB]4-VM'
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -2507,542 +2015,551 @@ proxies:
   uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
   ws-opts:
     path: /vless
+- alterId: 0
+  cipher: auto
+  name: 🇮🇷10-VM
+  network: ws
+  port: 1122
+  server: tunel-lxxn.povrak.ir
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 3ce657b3-57bd-48ff-b402-3a9ed91583a7
+  ws-opts:
+    headers:
+      Host: tunel-lxxn.povrak.ir
+    path: /api
+- alterId: 0
+  cipher: auto
+  name: '[WEB]24-VM'
+  network: ws
+  port: 35043
+  server: 156.245.232.239
+  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  ws-opts:
+    path: /
 - cipher: aes-256-gcm
-  name: '[WEB]167-SS'
-  password: '123456'
-  port: 5555
-  server: 8.209.245.25
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]168-SS'
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]169-SS'
-  password: '123456'
-  port: 5555
-  server: 8.211.174.60
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]170-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.16.102
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]171-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]172-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]173-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.14.94
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]174-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.189
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]175-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]176-SS'
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]177-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.151
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]178-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.167
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]179-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.217
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]180-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]181-SS'
-  password: '123456'
-  port: 5555
-  server: 47.74.17.125
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]182-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]183-SS'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-- cipher: aes-256-gcm
-  name: '[WEB]184-SS'
+  name: '[WEB]3-SS'
   password: '123456'
   port: 5555
   server: 47.74.18.249
   type: ss
 - cipher: aes-256-gcm
-  name: '[WEB]185-SS'
+  name: '[WEB]5-SS'
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]6-SS'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]7-SS'
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]8-SS'
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]9-SS'
+  password: '123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]10-SS'
   password: '123456'
   port: 5555
   server: 8.216.9.42
   type: ss
 - cipher: aes-256-gcm
-  name: '[WEB]186-SS'
+  name: '[WEB]11-SS'
   password: '123456'
-  port: 5555
-  server: 8.216.6.223
+  port: 6666
+  server: 8.216.7.10
   type: ss
 - cipher: aes-256-gcm
-  name: '[WEB]187-SS'
+  name: '[WEB]12-SS'
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]13-SS'
   password: '123456'
   port: 5555
   server: 8.216.17.189
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]14-SS'
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]15-SS'
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]16-SS'
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]19-SS'
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]22-SS'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]25-SS'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]29-SS'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]31-SS'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.134.118.18
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]32-SS'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]33-SS'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[WEB]34-SS'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.3.33
+  type: ss
+- cipher: aes-256-gcm
+  name: '[WEB]41-SS'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 123.31.38.177
   type: ss
 proxy-groups:
 - interval: 300
   name: '[START] Auto'
   proxies:
-  - 🇯🇵1-VL
-  - 🇭🇰2-VL
-  - '[WEB]153-VL'
-  - '[WEB]159-VL'
-  - '[WEB]160-VL'
-  - '[WEB]7-VL'
-  - 🇮🇩1-TR
-  - '[WEB]148-VL'
-  - '[WEB]49-VM'
-  - 🇭🇰1-VM
-  - '[WEB]151-VM'
-  - '[WEB]6-VL'
-  - '[WEB]48-VL'
-  - '[WEB]85-VL'
-  - '[WEB]132-TR'
   - '[WEB]1-VL'
-  - '[WEB]2-VL'
-  - '[WEB]3-VL'
-  - '[WEB]4-VL'
-  - '[WEB]5-VL'
-  - '[WEB]8-VL'
-  - '[WEB]9-VL'
-  - '[WEB]10-VL'
-  - '[WEB]11-VL'
-  - '[WEB]12-VL'
-  - '[WEB]13-VL'
-  - '[WEB]14-VL'
-  - '[WEB]15-VL'
-  - '[WEB]16-VL'
+  - 🇭🇰1-VL
   - '[WEB]17-VL'
-  - '[WEB]18-VL'
-  - '[WEB]19-VL'
   - '[WEB]20-VL'
-  - '[WEB]21-VL'
-  - '[WEB]22-VL'
-  - '[WEB]23-VL'
-  - '[WEB]24-VL'
+  - '[WEB]69-VM'
+  - 🇹🇭1-VL
+  - '[WEB]64-VM'
+  - '[WEB]1-VM'
+  - '[WEB]53-VL'
+  - 🇷🇺1-VL
+  - 🇬🇧1-VL
+  - 🇷🇺2-VL
+  - '[WEB]7-VL'
+  - 🇮🇷7-VL
+  - '[WEB]12-VL'
+  - '[WEB]19-VL'
   - '[WEB]25-VL'
-  - '[WEB]26-VL'
-  - '[WEB]27-VL'
-  - '[WEB]28-VL'
   - '[WEB]29-VL'
-  - '[WEB]30-VL'
-  - '[WEB]31-VL'
-  - '[WEB]32-VL'
-  - '[WEB]33-VL'
-  - '[WEB]34-VL'
   - '[WEB]35-VL'
-  - '[WEB]36-VL'
-  - '[WEB]37-VL'
   - '[WEB]38-VL'
-  - '[WEB]39-VL'
-  - '[WEB]40-VL'
-  - '[WEB]41-VL'
-  - '[WEB]42-VL'
   - '[WEB]43-VL'
-  - '[WEB]44-VL'
   - '[WEB]45-VL'
   - '[WEB]46-VL'
-  - '[WEB]47-VL'
   - '[WEB]50-VL'
-  - '[WEB]51-VL'
-  - '[WEB]52-VL'
-  - '[WEB]53-VL'
-  - '[WEB]54-VL'
   - '[WEB]55-VL'
-  - '[WEB]56-VL'
-  - '[WEB]57-VL'
-  - '[WEB]58-VL'
-  - '[WEB]59-VL'
-  - '[WEB]60-VL'
-  - '[WEB]61-VL'
-  - '[WEB]62-VL'
-  - '[WEB]63-VL'
-  - '[WEB]64-VL'
-  - '[WEB]65-VL'
   - '[WEB]66-VL'
   - '[WEB]67-VL'
   - '[WEB]68-VL'
-  - '[WEB]69-VL'
-  - '[WEB]70-VL'
+  - 🇮🇷6-VL
+  - '[WEB]18-VL'
+  - '[WEB]18-VL-1'
+  - '[WEB]22-VL'
+  - 🇮🇷2-VL
+  - 🇮🇷8-VL
+  - '[WEB]1-VL-1'
+  - '[WEB]4-VL'
+  - '[WEB]5-VL'
+  - '[WEB]6-VL'
+  - '[WEB]9-VL'
+  - 🇮🇷11-VL
+  - '[WEB]14-VL'
+  - '[WEB]16-VL'
+  - '[WEB]20-VL-1'
+  - '[WEB]37-VL'
+  - '[WEB]44-VL'
+  - '[WEB]48-VL'
+  - '[WEB]54-VL'
+  - '[WEB]62-VL'
+  - '[WEB]2-VL'
+  - '[WEB]83-VL'
+  - '[WEB]3-VL'
+  - 🇮🇷5-VL
+  - '[WEB]17-VL-1'
+  - '[WEB]21-VL'
+  - '[WEB]24-VL'
+  - '[WEB]26-VL'
+  - '[WEB]27-VL'
+  - '[WEB]28-VL'
+  - '[WEB]42-VL'
+  - '[WEB]42-VL-1'
+  - '[WEB]52-VL'
+  - '[WEB]56-VL'
+  - '[WEB]58-VL'
   - '[WEB]71-VL'
-  - '[WEB]72-VL'
-  - '[WEB]73-VL'
-  - '[WEB]74-VL'
-  - '[WEB]75-VL'
   - '[WEB]76-VL'
-  - '[WEB]77-VL'
   - '[WEB]78-VL'
   - '[WEB]79-VL'
-  - '[WEB]80-VL'
-  - '[WEB]81-VL'
-  - '[WEB]82-VL'
-  - '[WEB]83-VL'
   - '[WEB]84-VL'
   - '[WEB]86-VL'
-  - '[WEB]87-VL'
-  - '[WEB]88-VL'
-  - '[WEB]89-VL'
-  - '[WEB]90-VL'
   - '[WEB]91-VL'
-  - '[WEB]92-VL'
-  - '[WEB]93-VL'
-  - '[WEB]94-VL'
-  - '[WEB]95-VL'
-  - '[WEB]96-VL'
-  - '[WEB]97-VL'
-  - '[WEB]98-VL'
-  - '[WEB]99-VL'
-  - '[WEB]100-VL'
-  - '[WEB]157-VM'
-  - '[WEB]123-VM'
-  - '[WEB]107-VM'
-  - '[WEB]152-VM'
-  - '[WEB]162-VL'
-  - 🇮🇩2-VM
-  - '[WEB]101-VL'
-  - '[WEB]102-VL'
-  - '[WEB]103-VL'
-  - '[WEB]104-VL'
-  - '[WEB]105-VL'
-  - '[WEB]106-VL'
-  - '[WEB]108-VL'
-  - '[WEB]109-VL'
-  - '[WEB]110-VL'
-  - '[WEB]111-VL'
-  - '[WEB]112-VL'
-  - '[WEB]113-VL'
-  - '[WEB]114-VL'
-  - '[WEB]115-VL'
-  - '[WEB]117-VL'
-  - '[WEB]118-VL'
-  - '[WEB]119-VL'
-  - '[WEB]120-VL'
-  - '[WEB]121-VL'
-  - '[WEB]122-VL'
-  - '[WEB]124-VL'
-  - '[WEB]125-VL'
-  - '[WEB]126-VL'
-  - '[WEB]127-VL'
-  - '[WEB]128-VL'
-  - '[WEB]129-VL'
-  - '[WEB]130-VL'
-  - '[WEB]131-VL'
-  - '[WEB]133-VL'
-  - '[WEB]134-VL'
-  - '[WEB]135-VL'
-  - '[WEB]136-VL'
-  - '[WEB]137-VL'
-  - '[WEB]138-VL'
-  - '[WEB]139-VL'
-  - '[WEB]140-VL'
-  - '[WEB]141-VL'
-  - '[WEB]142-VL'
-  - '[WEB]143-VL'
-  - '[WEB]144-VL'
-  - '[WEB]145-VL'
-  - '[WEB]146-VL'
-  - '[WEB]147-VL'
-  - '[WEB]155-VM'
-  - 🇷🇺1-VL
-  - 🇷🇺2-VL
-  - 🇷🇺3-VL
-  - 🇮🇷2-VL
-  - 🇮🇷3-VL
-  - '[WEB]150-VL'
-  - '[WEB]154-VL'
-  - '[WEB]158-VL'
-  - '[WEB]156-VL'
-  - 🇮🇷5-VL
   - 🇮🇷1-VL
-  - '[WEB]149-TR'
-  - '[WEB]163-TR'
-  - '[WEB]161-VM'
-  - '[WEB]165-VM'
+  - 🇺🇸1-VL
+  - 🇮🇷9-VL
+  - '[WEB]10-VL'
+  - '[WEB]43-VL-1'
+  - '[WEB]46-VL-1'
+  - '[WEB]40-VL'
+  - '[WEB]55-VL-1'
+  - '[WEB]60-VL'
+  - 🇮🇷1-VL-1
+  - 🇩🇪1-VL
+  - 🇬🇧2-VL
+  - '[WEB]15-VL'
+  - '[WEB]33-VL'
+  - '[WEB]39-VL'
+  - '[WEB]49-VL'
+  - '[WEB]57-VL'
+  - '[WEB]61-VL'
+  - '[WEB]71-VL-1'
   - 🇮🇷4-VL
-  - '[WEB]116-VL'
-  - '[WEB]166-VM'
-  - '[WEB]164-VM'
-  - '[WEB]167-SS'
-  - '[WEB]168-SS'
-  - '[WEB]169-SS'
-  - '[WEB]170-SS'
-  - '[WEB]171-SS'
-  - '[WEB]172-SS'
-  - '[WEB]173-SS'
-  - '[WEB]174-SS'
-  - '[WEB]175-SS'
-  - '[WEB]176-SS'
-  - '[WEB]177-SS'
-  - '[WEB]178-SS'
-  - '[WEB]179-SS'
-  - '[WEB]180-SS'
-  - '[WEB]181-SS'
-  - '[WEB]182-SS'
-  - '[WEB]183-SS'
-  - '[WEB]184-SS'
-  - '[WEB]185-SS'
-  - '[WEB]186-SS'
-  - '[WEB]187-SS'
+  - '[WEB]38-TR'
+  - '[WEB]58-TR'
+  - '[WEB]23-VL'
+  - '[WEB]39-VL-1'
+  - 🇮🇷3-VL
+  - '[WEB]72-TR'
+  - '[WEB]44-VM'
+  - '[WEB]48-VM'
+  - '[WEB]54-VM'
+  - '[WEB]63-VM'
+  - '[WEB]70-VM'
+  - '[WEB]47-TR'
+  - '[WEB]85-TR'
+  - '[WEB]36-VL'
+  - '[WEB]68-VL-1'
+  - '[WEB]35-VL-1'
+  - '[WEB]37-VL-1'
+  - '[WEB]56-VL-1'
+  - 🇬🇧3-VL
+  - '[WEB]21-VL-1'
+  - '[WEB]8-VM'
+  - '[WEB]34-VM'
+  - '[WEB]74-VM'
+  - '[WEB]2-VM'
+  - '[WEB]11-VM'
+  - '[WEB]13-VM'
+  - '[WEB]23-VM'
+  - '[WEB]26-VM'
+  - '[WEB]27-VM'
+  - '[WEB]28-VM'
+  - '[WEB]30-VM'
+  - '[WEB]30-VM-1'
+  - '[WEB]31-VM'
+  - '[WEB]32-VM'
+  - '[WEB]45-VM'
+  - '[WEB]47-VM'
+  - '[WEB]49-VM'
+  - '[WEB]50-VM'
+  - '[WEB]51-VM'
+  - '[WEB]51-VM-1'
+  - '[WEB]53-VM'
+  - '[WEB]59-VM'
+  - '[WEB]60-VM'
+  - '[WEB]61-VM'
+  - '[WEB]62-VM'
+  - '[WEB]63-VM-1'
+  - '[WEB]64-VM-1'
+  - '[WEB]65-VM'
+  - '[WEB]66-VM'
+  - '[WEB]67-VM'
+  - '[WEB]69-VM-1'
+  - '[WEB]70-VM-1'
+  - '[WEB]73-VM'
+  - '[WEB]75-VM'
+  - '[WEB]77-VM'
+  - '[WEB]80-VM'
+  - '[WEB]81-VM'
+  - '[WEB]82-VM'
+  - '[WEB]87-VM'
+  - '[WEB]88-VM'
+  - '[WEB]89-VM'
+  - '[WEB]92-VM'
+  - '[WEB]93-VM'
+  - '[WEB]94-VM'
+  - '[WEB]40-VL-1'
+  - 🇹🇷1-VL
+  - '[WEB]41-VL'
+  - '[WEB]90-VL'
+  - '[WEB]36-VM'
+  - '[WEB]52-VM'
+  - '[WEB]57-VM'
+  - '[WEB]59-VM-1'
+  - '[WEB]65-VM-1'
+  - '[WEB]4-VM'
+  - 🇮🇷10-VM
+  - '[WEB]24-VM'
+  - '[WEB]3-SS'
+  - '[WEB]5-SS'
+  - '[WEB]6-SS'
+  - '[WEB]7-SS'
+  - '[WEB]8-SS'
+  - '[WEB]9-SS'
+  - '[WEB]10-SS'
+  - '[WEB]11-SS'
+  - '[WEB]12-SS'
+  - '[WEB]13-SS'
+  - '[WEB]14-SS'
+  - '[WEB]15-SS'
+  - '[WEB]16-SS'
+  - '[WEB]19-SS'
+  - '[WEB]22-SS'
+  - '[WEB]25-SS'
+  - '[WEB]29-SS'
+  - '[WEB]31-SS'
+  - '[WEB]32-SS'
+  - '[WEB]33-SS'
+  - '[WEB]34-SS'
+  - '[WEB]41-SS'
   tolerance: 50
   type: url-test
   url: https://myip.ipip.net/json
 - name: '[GEO] Select'
   proxies:
   - '[START] Auto'
-  - 🇯🇵1-VL
-  - 🇭🇰2-VL
-  - '[WEB]153-VL'
-  - '[WEB]159-VL'
-  - '[WEB]160-VL'
-  - '[WEB]7-VL'
-  - 🇮🇩1-TR
-  - '[WEB]148-VL'
-  - '[WEB]49-VM'
-  - 🇭🇰1-VM
-  - '[WEB]151-VM'
-  - '[WEB]6-VL'
-  - '[WEB]48-VL'
-  - '[WEB]85-VL'
-  - '[WEB]132-TR'
   - '[WEB]1-VL'
-  - '[WEB]2-VL'
-  - '[WEB]3-VL'
-  - '[WEB]4-VL'
-  - '[WEB]5-VL'
-  - '[WEB]8-VL'
-  - '[WEB]9-VL'
-  - '[WEB]10-VL'
-  - '[WEB]11-VL'
-  - '[WEB]12-VL'
-  - '[WEB]13-VL'
-  - '[WEB]14-VL'
-  - '[WEB]15-VL'
-  - '[WEB]16-VL'
+  - 🇭🇰1-VL
   - '[WEB]17-VL'
-  - '[WEB]18-VL'
-  - '[WEB]19-VL'
   - '[WEB]20-VL'
-  - '[WEB]21-VL'
-  - '[WEB]22-VL'
-  - '[WEB]23-VL'
-  - '[WEB]24-VL'
+  - '[WEB]69-VM'
+  - 🇹🇭1-VL
+  - '[WEB]64-VM'
+  - '[WEB]1-VM'
+  - '[WEB]53-VL'
+  - 🇷🇺1-VL
+  - 🇬🇧1-VL
+  - 🇷🇺2-VL
+  - '[WEB]7-VL'
+  - 🇮🇷7-VL
+  - '[WEB]12-VL'
+  - '[WEB]19-VL'
   - '[WEB]25-VL'
-  - '[WEB]26-VL'
-  - '[WEB]27-VL'
-  - '[WEB]28-VL'
   - '[WEB]29-VL'
-  - '[WEB]30-VL'
-  - '[WEB]31-VL'
-  - '[WEB]32-VL'
-  - '[WEB]33-VL'
-  - '[WEB]34-VL'
   - '[WEB]35-VL'
-  - '[WEB]36-VL'
-  - '[WEB]37-VL'
   - '[WEB]38-VL'
-  - '[WEB]39-VL'
-  - '[WEB]40-VL'
-  - '[WEB]41-VL'
-  - '[WEB]42-VL'
   - '[WEB]43-VL'
-  - '[WEB]44-VL'
   - '[WEB]45-VL'
   - '[WEB]46-VL'
-  - '[WEB]47-VL'
   - '[WEB]50-VL'
-  - '[WEB]51-VL'
-  - '[WEB]52-VL'
-  - '[WEB]53-VL'
-  - '[WEB]54-VL'
   - '[WEB]55-VL'
-  - '[WEB]56-VL'
-  - '[WEB]57-VL'
-  - '[WEB]58-VL'
-  - '[WEB]59-VL'
-  - '[WEB]60-VL'
-  - '[WEB]61-VL'
-  - '[WEB]62-VL'
-  - '[WEB]63-VL'
-  - '[WEB]64-VL'
-  - '[WEB]65-VL'
   - '[WEB]66-VL'
   - '[WEB]67-VL'
   - '[WEB]68-VL'
-  - '[WEB]69-VL'
-  - '[WEB]70-VL'
+  - 🇮🇷6-VL
+  - '[WEB]18-VL'
+  - '[WEB]18-VL-1'
+  - '[WEB]22-VL'
+  - 🇮🇷2-VL
+  - 🇮🇷8-VL
+  - '[WEB]1-VL-1'
+  - '[WEB]4-VL'
+  - '[WEB]5-VL'
+  - '[WEB]6-VL'
+  - '[WEB]9-VL'
+  - 🇮🇷11-VL
+  - '[WEB]14-VL'
+  - '[WEB]16-VL'
+  - '[WEB]20-VL-1'
+  - '[WEB]37-VL'
+  - '[WEB]44-VL'
+  - '[WEB]48-VL'
+  - '[WEB]54-VL'
+  - '[WEB]62-VL'
+  - '[WEB]2-VL'
+  - '[WEB]83-VL'
+  - '[WEB]3-VL'
+  - 🇮🇷5-VL
+  - '[WEB]17-VL-1'
+  - '[WEB]21-VL'
+  - '[WEB]24-VL'
+  - '[WEB]26-VL'
+  - '[WEB]27-VL'
+  - '[WEB]28-VL'
+  - '[WEB]42-VL'
+  - '[WEB]42-VL-1'
+  - '[WEB]52-VL'
+  - '[WEB]56-VL'
+  - '[WEB]58-VL'
   - '[WEB]71-VL'
-  - '[WEB]72-VL'
-  - '[WEB]73-VL'
-  - '[WEB]74-VL'
-  - '[WEB]75-VL'
   - '[WEB]76-VL'
-  - '[WEB]77-VL'
   - '[WEB]78-VL'
   - '[WEB]79-VL'
-  - '[WEB]80-VL'
-  - '[WEB]81-VL'
-  - '[WEB]82-VL'
-  - '[WEB]83-VL'
   - '[WEB]84-VL'
   - '[WEB]86-VL'
-  - '[WEB]87-VL'
-  - '[WEB]88-VL'
-  - '[WEB]89-VL'
-  - '[WEB]90-VL'
   - '[WEB]91-VL'
-  - '[WEB]92-VL'
-  - '[WEB]93-VL'
-  - '[WEB]94-VL'
-  - '[WEB]95-VL'
-  - '[WEB]96-VL'
-  - '[WEB]97-VL'
-  - '[WEB]98-VL'
-  - '[WEB]99-VL'
-  - '[WEB]100-VL'
-  - '[WEB]157-VM'
-  - '[WEB]123-VM'
-  - '[WEB]107-VM'
-  - '[WEB]152-VM'
-  - '[WEB]162-VL'
-  - 🇮🇩2-VM
-  - '[WEB]101-VL'
-  - '[WEB]102-VL'
-  - '[WEB]103-VL'
-  - '[WEB]104-VL'
-  - '[WEB]105-VL'
-  - '[WEB]106-VL'
-  - '[WEB]108-VL'
-  - '[WEB]109-VL'
-  - '[WEB]110-VL'
-  - '[WEB]111-VL'
-  - '[WEB]112-VL'
-  - '[WEB]113-VL'
-  - '[WEB]114-VL'
-  - '[WEB]115-VL'
-  - '[WEB]117-VL'
-  - '[WEB]118-VL'
-  - '[WEB]119-VL'
-  - '[WEB]120-VL'
-  - '[WEB]121-VL'
-  - '[WEB]122-VL'
-  - '[WEB]124-VL'
-  - '[WEB]125-VL'
-  - '[WEB]126-VL'
-  - '[WEB]127-VL'
-  - '[WEB]128-VL'
-  - '[WEB]129-VL'
-  - '[WEB]130-VL'
-  - '[WEB]131-VL'
-  - '[WEB]133-VL'
-  - '[WEB]134-VL'
-  - '[WEB]135-VL'
-  - '[WEB]136-VL'
-  - '[WEB]137-VL'
-  - '[WEB]138-VL'
-  - '[WEB]139-VL'
-  - '[WEB]140-VL'
-  - '[WEB]141-VL'
-  - '[WEB]142-VL'
-  - '[WEB]143-VL'
-  - '[WEB]144-VL'
-  - '[WEB]145-VL'
-  - '[WEB]146-VL'
-  - '[WEB]147-VL'
-  - '[WEB]155-VM'
-  - 🇷🇺1-VL
-  - 🇷🇺2-VL
-  - 🇷🇺3-VL
-  - 🇮🇷2-VL
-  - 🇮🇷3-VL
-  - '[WEB]150-VL'
-  - '[WEB]154-VL'
-  - '[WEB]158-VL'
-  - '[WEB]156-VL'
-  - 🇮🇷5-VL
   - 🇮🇷1-VL
-  - '[WEB]149-TR'
-  - '[WEB]163-TR'
-  - '[WEB]161-VM'
-  - '[WEB]165-VM'
+  - 🇺🇸1-VL
+  - 🇮🇷9-VL
+  - '[WEB]10-VL'
+  - '[WEB]43-VL-1'
+  - '[WEB]46-VL-1'
+  - '[WEB]40-VL'
+  - '[WEB]55-VL-1'
+  - '[WEB]60-VL'
+  - 🇮🇷1-VL-1
+  - 🇩🇪1-VL
+  - 🇬🇧2-VL
+  - '[WEB]15-VL'
+  - '[WEB]33-VL'
+  - '[WEB]39-VL'
+  - '[WEB]49-VL'
+  - '[WEB]57-VL'
+  - '[WEB]61-VL'
+  - '[WEB]71-VL-1'
   - 🇮🇷4-VL
-  - '[WEB]116-VL'
-  - '[WEB]166-VM'
-  - '[WEB]164-VM'
-  - '[WEB]167-SS'
-  - '[WEB]168-SS'
-  - '[WEB]169-SS'
-  - '[WEB]170-SS'
-  - '[WEB]171-SS'
-  - '[WEB]172-SS'
-  - '[WEB]173-SS'
-  - '[WEB]174-SS'
-  - '[WEB]175-SS'
-  - '[WEB]176-SS'
-  - '[WEB]177-SS'
-  - '[WEB]178-SS'
-  - '[WEB]179-SS'
-  - '[WEB]180-SS'
-  - '[WEB]181-SS'
-  - '[WEB]182-SS'
-  - '[WEB]183-SS'
-  - '[WEB]184-SS'
-  - '[WEB]185-SS'
-  - '[WEB]186-SS'
-  - '[WEB]187-SS'
+  - '[WEB]38-TR'
+  - '[WEB]58-TR'
+  - '[WEB]23-VL'
+  - '[WEB]39-VL-1'
+  - 🇮🇷3-VL
+  - '[WEB]72-TR'
+  - '[WEB]44-VM'
+  - '[WEB]48-VM'
+  - '[WEB]54-VM'
+  - '[WEB]63-VM'
+  - '[WEB]70-VM'
+  - '[WEB]47-TR'
+  - '[WEB]85-TR'
+  - '[WEB]36-VL'
+  - '[WEB]68-VL-1'
+  - '[WEB]35-VL-1'
+  - '[WEB]37-VL-1'
+  - '[WEB]56-VL-1'
+  - 🇬🇧3-VL
+  - '[WEB]21-VL-1'
+  - '[WEB]8-VM'
+  - '[WEB]34-VM'
+  - '[WEB]74-VM'
+  - '[WEB]2-VM'
+  - '[WEB]11-VM'
+  - '[WEB]13-VM'
+  - '[WEB]23-VM'
+  - '[WEB]26-VM'
+  - '[WEB]27-VM'
+  - '[WEB]28-VM'
+  - '[WEB]30-VM'
+  - '[WEB]30-VM-1'
+  - '[WEB]31-VM'
+  - '[WEB]32-VM'
+  - '[WEB]45-VM'
+  - '[WEB]47-VM'
+  - '[WEB]49-VM'
+  - '[WEB]50-VM'
+  - '[WEB]51-VM'
+  - '[WEB]51-VM-1'
+  - '[WEB]53-VM'
+  - '[WEB]59-VM'
+  - '[WEB]60-VM'
+  - '[WEB]61-VM'
+  - '[WEB]62-VM'
+  - '[WEB]63-VM-1'
+  - '[WEB]64-VM-1'
+  - '[WEB]65-VM'
+  - '[WEB]66-VM'
+  - '[WEB]67-VM'
+  - '[WEB]69-VM-1'
+  - '[WEB]70-VM-1'
+  - '[WEB]73-VM'
+  - '[WEB]75-VM'
+  - '[WEB]77-VM'
+  - '[WEB]80-VM'
+  - '[WEB]81-VM'
+  - '[WEB]82-VM'
+  - '[WEB]87-VM'
+  - '[WEB]88-VM'
+  - '[WEB]89-VM'
+  - '[WEB]92-VM'
+  - '[WEB]93-VM'
+  - '[WEB]94-VM'
+  - '[WEB]40-VL-1'
+  - 🇹🇷1-VL
+  - '[WEB]41-VL'
+  - '[WEB]90-VL'
+  - '[WEB]36-VM'
+  - '[WEB]52-VM'
+  - '[WEB]57-VM'
+  - '[WEB]59-VM-1'
+  - '[WEB]65-VM-1'
+  - '[WEB]4-VM'
+  - 🇮🇷10-VM
+  - '[WEB]24-VM'
+  - '[WEB]3-SS'
+  - '[WEB]5-SS'
+  - '[WEB]6-SS'
+  - '[WEB]7-SS'
+  - '[WEB]8-SS'
+  - '[WEB]9-SS'
+  - '[WEB]10-SS'
+  - '[WEB]11-SS'
+  - '[WEB]12-SS'
+  - '[WEB]13-SS'
+  - '[WEB]14-SS'
+  - '[WEB]15-SS'
+  - '[WEB]16-SS'
+  - '[WEB]19-SS'
+  - '[WEB]22-SS'
+  - '[WEB]25-SS'
+  - '[WEB]29-SS'
+  - '[WEB]31-SS'
+  - '[WEB]32-SS'
+  - '[WEB]33-SS'
+  - '[WEB]34-SS'
+  - '[WEB]41-SS'
   type: select
 rules:
 - DOMAIN-SUFFIX,cn,DIRECT
